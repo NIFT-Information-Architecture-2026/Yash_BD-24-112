@@ -1,0 +1,1600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>FieldScribe / Ethnix — Research Companion</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Newsreader & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'dyn-black': '#121212',
+            'surface-dark': '#1C1C1E',
+            'surface-elevated': '#262629',
+            'border-subtle': '#2C2C2E',
+            'honey-beige': '#F7EEDB',
+            'egg-liqueur': '#D8C8B0',
+            'apoc-orange': '#F04E23',
+            'chalk': '#FDFCFA',
+            'muted-grey': '#8E8E93',
+            'active-green': '#34C759'
+          },
+          fontFamily: {
+            newsreader: ['Newsreader', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"Space Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Smooth Dropdown Notification Animation */
+    .notif-dropdown {
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+      transform: translateY(-130%);
+      opacity: 0;
+    }
+    .notif-dropdown.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Screen Fade */
+    .screen-view {
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .screen-view.hidden {
+      display: none;
+      opacity: 0;
+    }
+
+    /* Scrollbars */
+    ::-webkit-scrollbar {
+      width: 4px;
+      height: 4px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #3A3A3C;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="bg-[#080808] text-chalk font-sans antialiased flex justify-center min-h-screen select-none">
+
+  <!-- Mobile Frame Container -->
+  <main class="w-full max-w-md bg-dyn-black min-h-screen flex flex-col shadow-2xl relative overflow-hidden border-x border-[#1E1E1E]">
+
+    <!-- ======================================================== -->
+    <!-- GLOBAL NOTIFICATION BANNER (Drops down from the very top) -->
+    <!-- ======================================================== -->
+    <div id="global-notification" class="notif-dropdown absolute top-3 inset-x-3 z-50 bg-surface-elevated border border-apoc-orange/40 shadow-2xl rounded-2xl p-3.5 flex items-start gap-3 backdrop-blur-md">
+      <div class="w-7 h-7 rounded-xl bg-apoc-orange/15 text-apoc-orange flex items-center justify-center shrink-0">
+        <svg class="w-4 h-4 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><path d="M12 9v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      </div>
+      <div class="flex-1">
+        <h5 id="notif-title" class="text-xs font-mono uppercase tracking-wider text-apoc-orange font-bold">Checklist Reminder</h5>
+        <p id="notif-body" class="text-xs text-honey-beige font-newsreader mt-0.5 leading-snug">Missing macro photo of reed teeth. Snap before moving to dye vat.</p>
+      </div>
+      <button onclick="dismissNotification()" class="text-muted-grey hover:text-chalk p-1">
+        <svg class="w-4 h-4 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- SCREEN 1: CLUSTER SELECTOR                 -->
+    <!-- ========================================== -->
+    <section id="screen-1" class="screen-view flex flex-col flex-1 p-5">
+      <header class="flex items-center justify-between pb-4 border-b border-border-subtle">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full bg-honey-beige text-dyn-black font-bold flex items-center justify-center text-xs">
+            FC
+          </div>
+          <span class="text-sm font-semibold tracking-tight text-honey-beige">Yash • NIFT</span>
+        </div>
+        <button onclick="triggerNotification('Settings', 'Local Storage • On-Device Bhashini Indic Engine Active')" class="text-muted-grey hover:text-chalk p-1.5">
+          <svg class="w-5 h-5 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+        </button>
+      </header>
+
+      <div class="mt-6 mb-3">
+        <h1 class="text-3xl font-newsreader font-normal text-honey-beige italic">Databases</h1>
+        <p class="text-xs text-muted-grey mt-0.5">Select project folder</p>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="relative my-3">
+        <input type="text" placeholder="Search..." 
+          class="w-full bg-surface-dark border border-border-subtle rounded-xl px-4 py-2.5 text-xs text-chalk placeholder-zinc-500 focus:outline-none focus:border-apoc-orange">
+        <svg class="w-4 h-4 stroke-zinc-500 fill-none stroke-2 absolute right-3.5 top-3" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      </div>
+
+      <!-- Cluster Folders -->
+      <div id="cluster-list-container" class="flex-1 overflow-y-auto space-y-3 pr-1 my-2">
+        <div onclick="openProject('Pochampally Ikat')" 
+          class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle hover:border-apoc-orange/60 rounded-2xl p-4 transition-all">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-newsreader text-honey-beige">Pochampally Ikat</h3>
+            <span class="text-[10px] font-mono text-apoc-orange font-bold uppercase">Active</span>
+          </div>
+          <div class="flex items-center gap-3 mt-3 pt-2.5 border-t border-border-subtle text-[11px] font-mono text-muted-grey">
+            <span>audio.ikat</span>
+            <span>•</span>
+            <span>gallery.ikat</span>
+            <span>•</span>
+            <span>notes.ikat</span>
+          </div>
+        </div>
+
+        <div onclick="openProject('Cheriyal Painting')" 
+          class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle rounded-2xl p-4 transition-all opacity-80">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-newsreader text-zinc-300">Cheriyal Painting</h3>
+            <span class="text-[10px] font-mono text-muted-grey">Archived</span>
+          </div>
+          <div class="flex items-center gap-3 mt-3 pt-2.5 border-t border-border-subtle text-[11px] font-mono text-zinc-500">
+            <span>audio.cheriyal</span>
+            <span>•</span>
+            <span>gallery.cheriyal</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add New Repository / Database Button -->
+      <div class="pt-2">
+        <button onclick="openNewDatabaseModal()" 
+          class="w-full py-3 rounded-2xl bg-surface-dark hover:bg-surface-elevated border border-border-subtle hover:border-honey-beige/60 text-xs font-mono text-honey-beige flex items-center justify-center gap-2 transition-all">
+          <svg class="w-4 h-4 stroke-honey-beige fill-none stroke-2" viewBox="0 0 24 24"><path d="M12 5v14m-7-7h14"/></svg>
+          <span>+ Add New Repository / Database</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- NEW DATABASE CREATION MODAL (Screen 1 Preview) -->
+    <div id="new-db-modal" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4">
+      <div class="bg-surface-elevated border border-border-subtle rounded-2xl w-full max-w-sm p-5 space-y-4 shadow-2xl">
+        <div class="flex justify-between items-center border-b border-border-subtle pb-3">
+          <h4 class="text-xs font-mono uppercase text-honey-beige font-bold">New Cluster Database</h4>
+          <button onclick="closeNewDatabaseModal()" class="text-xs font-mono text-muted-grey hover:text-chalk">✕</button>
+        </div>
+        <div class="space-y-3 text-xs font-mono">
+          <div>
+            <label class="text-muted-grey text-[10px] uppercase block mb-1">Database Title / Cluster</label>
+            <input type="text" id="new-db-name" placeholder="e.g. Kalamkari Machilipatnam" 
+              class="w-full bg-dyn-black border border-border-subtle rounded-xl px-3 py-2 text-chalk focus:outline-none focus:border-apoc-orange">
+          </div>
+          <div>
+            <label class="text-muted-grey text-[10px] uppercase block mb-1">Craft Focus / Technique</label>
+            <input type="text" id="new-db-craft" placeholder="e.g. Natural Block Print & Mordants" 
+              class="w-full bg-dyn-black border border-border-subtle rounded-xl px-3 py-2 text-chalk focus:outline-none focus:border-apoc-orange">
+          </div>
+          <div>
+            <label class="text-muted-grey text-[10px] uppercase block mb-1">Geographic Region</label>
+            <input type="text" id="new-db-region" placeholder="e.g. Krishna District, Andhra Pradesh" 
+              class="w-full bg-dyn-black border border-border-subtle rounded-xl px-3 py-2 text-chalk focus:outline-none focus:border-apoc-orange">
+          </div>
+        </div>
+        <div class="pt-2 flex gap-2">
+          <button onclick="closeNewDatabaseModal()" class="flex-1 py-2.5 rounded-xl bg-surface-dark border border-border-subtle text-xs font-mono text-muted-grey">
+            Cancel
+          </button>
+          <button onclick="submitNewDatabase()" class="flex-1 py-2.5 rounded-xl bg-apoc-orange text-dyn-black font-mono text-xs font-bold uppercase">
+            Create Database
+          </button>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ======================================================== -->
+    <!-- SCREEN 2: COMMAND HUB (ENLARGED STATUS BAR + 4 QUADRANTS) -->
+    <!-- ======================================================== -->
+    <section id="screen-2" class="screen-view hidden flex-col flex-1 p-5">
+      
+      <!-- Enlarged Top Bar -->
+      <header class="bg-surface-dark border border-border-subtle rounded-2xl p-3.5 flex items-center justify-between">
+        <button onclick="navTo('screen-1')" class="flex items-center gap-2 text-xs font-mono text-muted-grey hover:text-honey-beige">
+          <svg class="w-4 h-4 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+          <span class="text-chalk font-semibold">Databases</span>
+        </button>
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-active-green"></span>
+          <span class="text-xs font-mono font-bold text-honey-beige uppercase tracking-wider">Offline Local</span>
+        </div>
+      </header>
+
+      <!-- Project Name Heading -->
+      <div class="my-5">
+        <span class="text-[10px] font-mono uppercase text-muted-grey tracking-wider">Cluster Project</span>
+        <h1 id="active-cluster-title" class="text-2xl font-newsreader text-honey-beige italic">Pochampally Ikat</h1>
+      </div>
+
+      <!-- 4 Archival Quadrants (Clean Minimalist Vector Icons) -->
+      <div class="grid grid-cols-2 gap-3.5 flex-1 pb-4">
+        
+        <!-- Q1: Visual Directory -->
+        <div onclick="navTo('screen-camera')" 
+          class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle hover:border-apoc-orange rounded-2xl p-4 flex flex-col justify-between transition-all group">
+          <div class="flex justify-between items-start">
+            <svg class="w-6 h-6 stroke-honey-beige fill-none stroke-2 group-hover:stroke-apoc-orange transition-colors" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            <span class="text-[10px] font-mono text-muted-grey">Q1</span>
+          </div>
+          <div>
+            <h3 class="text-base font-newsreader text-honey-beige">Visual Bank</h3>
+            <p class="text-[11px] text-muted-grey mt-0.5">3x3 Grid • Checklist</p>
+          </div>
+          <div class="pt-2 border-t border-border-subtle text-[10px] font-mono text-apoc-orange">
+            gallery.ikat
+          </div>
+        </div>
+
+        <!-- Q2: Audio Directory -->
+        <div onclick="navTo('screen-audio')" 
+          class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle hover:border-apoc-orange rounded-2xl p-4 flex flex-col justify-between transition-all group">
+          <div class="flex justify-between items-start">
+            <svg class="w-6 h-6 stroke-honey-beige fill-none stroke-2 group-hover:stroke-apoc-orange transition-colors" viewBox="0 0 24 24"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2M12 19v4m-4 0h8"/></svg>
+            <span class="text-[10px] font-mono text-muted-grey">Q2</span>
+          </div>
+          <div>
+            <h3 class="text-base font-newsreader text-honey-beige">Audio & Prompter</h3>
+            <p class="text-[11px] text-muted-grey mt-0.5">Pixel View • Teleprompter</p>
+          </div>
+          <div class="pt-2 border-t border-border-subtle text-[10px] font-mono text-active-green">
+            audio.ikat
+          </div>
+        </div>
+
+        <!-- Q3: File Directory -->
+        <div onclick="navTo('screen-files')" 
+          class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle hover:border-apoc-orange rounded-2xl p-4 flex flex-col justify-between transition-all group">
+          <div class="flex justify-between items-start">
+            <svg class="w-6 h-6 stroke-honey-beige fill-none stroke-2 group-hover:stroke-apoc-orange transition-colors" viewBox="0 0 24 24"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            <span class="text-[10px] font-mono text-muted-grey">Q3</span>
+          </div>
+          <div>
+            <h3 class="text-base font-newsreader text-honey-beige">File Directory</h3>
+            <p class="text-[11px] text-muted-grey mt-0.5">Folders • PDF Archive</p>
+          </div>
+          <div class="pt-2 border-t border-border-subtle text-[10px] font-mono text-muted-grey">
+            files.ikat
+          </div>
+        </div>
+
+        <!-- Q4: Notes & Spreadsheets -->
+        <div onclick="navTo('screen-notes')" 
+          class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle hover:border-apoc-orange rounded-2xl p-4 flex flex-col justify-between transition-all group">
+          <div class="flex justify-between items-start">
+            <svg class="w-6 h-6 stroke-honey-beige fill-none stroke-2 group-hover:stroke-apoc-orange transition-colors" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8m8 4H8m2-8H8"/></svg>
+            <span class="text-[10px] font-mono text-muted-grey">Q4</span>
+          </div>
+          <div>
+            <h3 class="text-base font-newsreader text-honey-beige">Notes & Data</h3>
+            <p class="text-[11px] text-muted-grey mt-0.5">Word • Excel • Text</p>
+          </div>
+          <div class="pt-2 border-t border-border-subtle text-[10px] font-mono text-honey-beige">
+            notes.ikat
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ======================================================== -->
+    <!-- SCREEN 2-A: AUDIO DIRECTORY (PIXEL RECORDER STYLE)       -->
+    <!-- ======================================================== -->
+    <section id="screen-audio" class="screen-view hidden flex flex-col flex-1 p-5 relative">
+      
+      <!-- Header -->
+      <header class="flex items-center justify-between pb-3 border-b border-border-subtle">
+        <button onclick="navTo('screen-2')" class="text-xs font-mono text-muted-grey hover:text-honey-beige flex items-center gap-1">
+          <svg class="w-4 h-4 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+          <span>Hub</span>
+        </button>
+        <span class="text-xs font-mono text-chalk font-semibold">audio.ikat</span>
+        <button onclick="saveAndPreviewAudio()" class="text-xs font-mono font-bold text-apoc-orange hover:underline">
+          Save
+        </button>
+      </header>
+
+      <!-- Google Pixel Switcher: Waveform vs Transcription -->
+      <div class="grid grid-cols-2 bg-surface-dark p-1 rounded-xl border border-border-subtle my-3">
+        <button id="pixel-btn-wave" onclick="togglePixelView('wave')" 
+          class="py-1.5 text-xs font-mono font-semibold rounded-lg bg-honey-beige text-dyn-black transition-all">
+          Waveform
+        </button>
+        <button id="pixel-btn-trans" onclick="togglePixelView('trans')" 
+          class="py-1.5 text-xs font-mono font-semibold rounded-lg text-muted-grey hover:text-chalk transition-all">
+          Transcription
+        </button>
+      </div>
+
+      <!-- VIEW A: WAVEFORM -->
+      <div id="pixel-view-wave" class="bg-surface-dark border border-border-subtle rounded-2xl p-4 my-1 flex flex-col items-center justify-center h-48 relative overflow-hidden">
+        <div id="audio-waveform-bars" class="flex items-center justify-center gap-1.5 h-20 w-full transition-all">
+          <div class="waveform-element w-1.5 bg-apoc-orange rounded-full h-4 animate-pulse"></div>
+          <div class="waveform-element w-1.5 bg-apoc-orange rounded-full h-8 animate-pulse" style="animation-delay: 0.2s"></div>
+          <div class="waveform-element w-1.5 bg-honey-beige rounded-full h-14 animate-pulse" style="animation-delay: 0.1s"></div>
+          <div class="waveform-element w-1.5 bg-apoc-orange rounded-full h-6 animate-pulse" style="animation-delay: 0.3s"></div>
+          <div class="waveform-element w-1.5 bg-apoc-orange rounded-full h-12 animate-pulse" style="animation-delay: 0.15s"></div>
+          <div class="waveform-element w-1.5 bg-honey-beige rounded-full h-16 animate-pulse" style="animation-delay: 0.25s"></div>
+          <div class="waveform-element w-1.5 bg-apoc-orange rounded-full h-7 animate-pulse" style="animation-delay: 0.35s"></div>
+          <div class="waveform-element w-1.5 bg-apoc-orange rounded-full h-10 animate-pulse" style="animation-delay: 0.05s"></div>
+        </div>
+        <div class="w-full flex justify-between items-center mt-3 pt-2 border-t border-border-subtle text-[11px] font-mono text-muted-grey">
+          <span id="pixel-timer" class="text-apoc-orange font-bold">REC 04:32</span>
+          <span id="pixel-state-indicator">44.1 kHz • Active</span>
+        </div>
+      </div>
+
+      <!-- VIEW B: TRANSCRIPTION (With Timestamps Only, No Quotes) -->
+      <div id="pixel-view-trans" class="hidden bg-surface-dark border border-border-subtle rounded-2xl p-4 my-1 flex-1 overflow-y-auto space-y-2 font-mono text-xs">
+        <div id="transcription-entries" class="space-y-2">
+          <div class="border-b border-border-subtle pb-2">
+            <span class="text-apoc-orange font-bold">00:15</span>
+            <p class="text-zinc-300 font-sans text-xs mt-0.5">Warp yarns stretched on Asu frame for geometric marking.</p>
+          </div>
+          <div class="border-b border-border-subtle pb-2">
+            <span class="text-apoc-orange font-bold">01:42</span>
+            <p class="text-zinc-300 font-sans text-xs mt-0.5">Rubber strips wrapped for alizarin red dye resistance.</p>
+          </div>
+          <div class="border-b border-border-subtle pb-2">
+            <span class="text-apoc-orange font-bold">03:10</span>
+            <p class="text-zinc-300 font-sans text-xs mt-0.5">15 days labor required for 8 sarees of warp preparation.</p>
+          </div>
+          <div id="live-trans-pulse">
+            <span class="text-active-green font-bold">04:28</span>
+            <p class="text-chalk font-sans text-xs mt-0.5 animate-pulse">Live speech transcribing...</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teleprompter (Only < and > icons, no words Next/Prev) -->
+      <div class="bg-surface-elevated border border-border-subtle rounded-2xl p-3.5 my-2.5">
+        <div class="flex justify-between items-center text-[10px] font-mono text-muted-grey mb-1">
+          <span class="text-apoc-orange uppercase font-bold">Question 3 of 5</span>
+          <span>📷 Checklist linked</span>
+        </div>
+        <h4 id="audio-prompter-q" class="text-base font-newsreader text-honey-beige leading-snug">
+          How many cycles of indigo and red dipping are required before mounting on the loom?
+        </h4>
+        <div class="flex justify-between items-center mt-3 pt-2 border-t border-border-subtle">
+          <button onclick="prevPromptIcon()" class="w-8 h-8 rounded-full bg-surface-dark border border-border-subtle flex items-center justify-center hover:border-honey-beige">
+            <svg class="w-4 h-4 stroke-honey-beige fill-none stroke-2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <span class="text-[10px] font-mono text-muted-grey">Tap arrow to advance</span>
+          <button onclick="nextPromptIcon()" class="w-8 h-8 rounded-full bg-surface-dark border border-border-subtle flex items-center justify-center hover:border-honey-beige">
+            <svg class="w-4 h-4 stroke-honey-beige fill-none stroke-2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tactile Bottom Bar -->
+      <div class="mt-auto pt-2 grid grid-cols-3 gap-2">
+        <button onclick="openTimestampNoteModal()" class="h-14 rounded-xl bg-surface-dark hover:bg-surface-elevated border border-border-subtle flex flex-col items-center justify-center text-xs">
+          <svg class="w-5 h-5 stroke-honey-beige fill-none stroke-2" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          <span class="text-[9px] font-mono text-muted-grey mt-0.5">+ Timestamp Note</span>
+        </button>
+
+        <button id="pixel-rec-btn" onclick="toggleAudioRec()" 
+          class="h-14 rounded-xl bg-apoc-orange text-dyn-black font-bold flex items-center justify-center active:scale-95 transition-transform">
+          <svg id="pixel-rec-svg" class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        </button>
+
+        <button onclick="jumpToCameraFromAudio()" class="h-14 rounded-xl bg-surface-dark hover:bg-surface-elevated border border-border-subtle flex flex-col items-center justify-center text-xs">
+          <svg class="w-5 h-5 stroke-honey-beige fill-none stroke-2" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          <span class="text-[9px] font-mono text-muted-grey mt-0.5">Snap Photo ↗</span>
+        </button>
+      </div>
+
+    </section>
+
+    <!-- TIMESTAMP MINOR TEXT MODAL -->
+    <div id="timestamp-note-modal" class="hidden fixed inset-0 z-50 bg-black/85 flex items-end justify-center">
+      <div class="bg-surface-elevated border-t border-border-subtle rounded-t-3xl w-full max-w-md p-5 space-y-3">
+        <div class="flex justify-between items-center border-b border-border-subtle pb-2">
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-mono font-bold text-apoc-orange">[04:32]</span>
+            <h4 class="text-xs font-mono uppercase text-honey-beige font-bold">Add Note with Timestamp</h4>
+          </div>
+          <button onclick="closeTimestampNoteModal()" class="text-xs text-muted-grey hover:text-chalk">✕</button>
+        </div>
+        <textarea id="timestamp-note-input" rows="3" placeholder="Add minor observation or keyword..." 
+          class="w-full bg-dyn-black border border-border-subtle rounded-xl p-3 text-xs text-chalk placeholder-zinc-500 focus:outline-none focus:border-apoc-orange font-newsreader text-sm"></textarea>
+        <button onclick="saveTimestampNote()" class="w-full py-2.5 rounded-xl bg-honey-beige text-dyn-black font-mono text-xs font-bold uppercase">
+          Save Timestamped Note
+        </button>
+      </div>
+    </div>
+
+    <!-- AUDIO RENAME & SAVE PREVIEW MODAL -->
+    <div id="audio-preview-modal" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4">
+      <div class="bg-surface-elevated border border-border-subtle rounded-2xl w-full max-w-sm p-5 space-y-4 shadow-2xl">
+        <div class="flex justify-between items-center border-b border-border-subtle pb-3">
+          <h4 class="text-xs font-mono uppercase text-honey-beige font-bold">Rename & Save Preview</h4>
+          <button onclick="closeAudioPreview()" class="text-xs text-muted-grey hover:text-chalk">✕</button>
+        </div>
+        <div class="space-y-3 text-xs font-mono">
+          <div>
+            <label class="text-muted-grey text-[10px] uppercase block mb-1">Rename File</label>
+            <input type="text" id="rename-audio-input" value="Ramulu_TieDye_01.m4a" 
+              class="w-full bg-dyn-black border border-border-subtle rounded-xl px-3 py-2 text-honey-beige font-mono focus:outline-none focus:border-apoc-orange">
+          </div>
+          <!-- Audio player preview bar -->
+          <div class="bg-dyn-black rounded-xl p-3 flex items-center gap-3">
+            <button class="w-8 h-8 rounded-full bg-honey-beige text-dyn-black flex items-center justify-center">
+              <svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <div class="flex-1 bg-border-subtle h-1.5 rounded-full overflow-hidden">
+              <div class="bg-apoc-orange w-1/2 h-full"></div>
+            </div>
+            <span class="text-[10px] font-mono text-muted-grey">04:32</span>
+          </div>
+          <div class="bg-surface-dark p-3 rounded-xl space-y-1.5 text-zinc-300 text-[11px]">
+            <div class="flex justify-between"><span>Location DB:</span> <strong class="text-chalk">audio.ikat</strong></div>
+            <div class="flex justify-between"><span>Transcribed Segments:</span> <strong class="text-chalk">4</strong></div>
+            <div class="flex justify-between"><span>Timestamp Notes:</span> <strong id="preview-note-count" class="text-chalk">2</strong></div>
+          </div>
+        </div>
+        <div class="pt-1 flex gap-2">
+          <button onclick="closeAudioPreview()" class="flex-1 py-2.5 rounded-xl bg-surface-dark border border-border-subtle text-xs font-mono text-muted-grey">
+            Keep Recording
+          </button>
+          <button onclick="confirmSaveAudio()" class="flex-1 py-2.5 rounded-xl bg-apoc-orange text-dyn-black font-mono text-xs font-bold uppercase">
+            Save to Hub
+          </button>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ======================================================== -->
+    <!-- SCREEN 2-B: VISUAL DIRECTORY / CAMERA                    -->
+    <!-- ======================================================== -->
+    <section id="screen-camera" class="screen-view hidden flex flex-col flex-1 p-5 relative bg-black">
+      
+      <!-- Top Bar: Settings, Return-to-Audio indicator -->
+      <header class="flex items-center justify-between pb-2 text-xs font-mono text-zinc-300">
+        <button id="camera-back-btn" onclick="handleCameraBack()" class="text-muted-grey hover:text-honey-beige flex items-center gap-1">
+          <svg class="w-4 h-4 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+          <span id="camera-back-label">Hub</span>
+        </button>
+
+        <span id="camera-mode-badge" class="text-[11px] font-mono text-honey-beige uppercase tracking-wider font-bold">
+          ● Photo Mode
+        </span>
+
+        <button onclick="toggleCameraGrid()" class="text-muted-grey hover:text-chalk p-1">
+          <svg class="w-4 h-4 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+        </button>
+      </header>
+
+      <!-- Return to Audio Banner (Shown when navigated from Audio) -->
+      <div id="camera-return-banner" class="hidden my-1 bg-surface-elevated border border-apoc-orange/50 rounded-xl px-3 py-1.5 flex items-center justify-between text-xs font-mono">
+        <span class="text-apoc-orange font-bold text-[10px]">🎙️ Audio session paused in background</span>
+        <button onclick="returnToAudioSession()" class="text-[10px] text-honey-beige underline">Return ↩</button>
+      </div>
+
+      <!-- 3x3 Viewfinder Area -->
+      <div id="camera-viewfinder" class="relative flex-1 bg-zinc-950 rounded-2xl overflow-hidden border border-zinc-800 flex items-center justify-center my-2 transition-all duration-150">
+        <div id="vis-grid" class="absolute inset-0 grid grid-cols-3 grid-rows-3 pointer-events-none border border-white/20">
+          <div class="border-r border-b border-white/20"></div>
+          <div class="border-r border-b border-white/20"></div>
+          <div class="border-b border-white/20"></div>
+          <div class="border-r border-b border-white/20"></div>
+          <div class="border-r border-b border-white/20"></div>
+          <div class="border-b border-white/20"></div>
+          <div class="border-r border-b border-white/20"></div>
+          <div class="border-r border-b border-white/20"></div>
+          <div></div>
+        </div>
+
+        <div class="text-center p-4">
+          <div id="cam-subject-preview" class="w-24 h-24 rounded-full border border-dashed border-border-subtle mx-auto flex items-center justify-center">
+            <svg class="w-8 h-8 stroke-muted-grey fill-none stroke-1" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+          </div>
+          <p id="cam-subject-label" class="text-[11px] font-mono text-muted-grey mt-2">Subject: Loom Reed & Shuttle</p>
+        </div>
+      </div>
+
+      <!-- Bottom Camera Bar (Drawing Image 1: Side gallery, Center Shutter, Bottom-right switcher) -->
+      <div class="pt-2 flex items-center justify-between px-3">
+        
+        <!-- Gallery Preview Thumbnail (Side preview on click) -->
+        <button onclick="openGallerySlide()" class="w-12 h-12 rounded-xl bg-surface-dark border border-border-subtle flex flex-col items-center justify-center relative active:scale-95">
+          <svg class="w-5 h-5 stroke-honey-beige fill-none stroke-2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+          <span id="gallery-badge" class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-apoc-orange text-[9px] font-mono font-bold text-dyn-black flex items-center justify-center">
+            36
+          </span>
+        </button>
+
+        <!-- Center Shutter (Photo Mode: White circle) -->
+        <button id="camera-shutter-btn" onclick="snapPhotoVisual()" class="w-16 h-16 rounded-full border-4 border-chalk flex items-center justify-center active:scale-90 transition-transform">
+          <div id="shutter-inner" class="w-12 h-12 rounded-full bg-chalk transition-all"></div>
+        </button>
+
+        <!-- Bottom-Right Mode Toggle (Image 1: Switches to Camera icon when wanting photos, Video icon when wanting video) -->
+        <button onclick="toggleCamModeSwitch()" id="cam-mode-toggle-btn" 
+          class="w-12 h-12 rounded-xl bg-surface-dark hover:bg-surface-elevated border border-border-subtle flex items-center justify-center active:scale-95 transition-all">
+          <!-- Default in Photo Mode -> displays Video Icon to switch to video -->
+          <svg id="toggle-icon-video" class="w-5 h-5 stroke-honey-beige fill-none stroke-2" viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+          <!-- Hidden in Photo Mode -> displays Photo Icon to switch back to photos -->
+          <svg id="toggle-icon-photo" class="w-5 h-5 stroke-honey-beige fill-none stroke-2 hidden" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- GALLERY SIDE SLIDE-OVER MODAL -->
+    <div id="gallery-slide-modal" class="hidden fixed inset-0 z-50 bg-black/85 flex justify-end">
+      <div class="w-5/6 max-w-xs bg-dyn-black h-full p-4 flex flex-col border-l border-border-subtle">
+        <div class="flex items-center justify-between pb-3 border-b border-border-subtle">
+          <h4 class="text-xs font-mono uppercase text-honey-beige font-bold">gallery.ikat</h4>
+          <button onclick="closeGallerySlide()" class="text-xs text-muted-grey hover:text-chalk">✕</button>
+        </div>
+        <div class="flex-1 overflow-y-auto grid grid-cols-2 gap-2 my-3 pr-1">
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-2 text-center">
+            <div class="h-20 bg-zinc-900 rounded-lg flex items-center justify-center text-xs text-muted-grey font-mono">IMG_001</div>
+            <span class="text-[10px] font-mono text-zinc-400 mt-1 block">Warp Reed</span>
+          </div>
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-2 text-center">
+            <div class="h-20 bg-zinc-900 rounded-lg flex items-center justify-center text-xs text-muted-grey font-mono">IMG_002</div>
+            <span class="text-[10px] font-mono text-zinc-400 mt-1 block">Dye Vat</span>
+          </div>
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-2 text-center">
+            <div class="h-20 bg-zinc-900 rounded-lg flex items-center justify-center text-xs text-muted-grey font-mono">IMG_003</div>
+            <span class="text-[10px] font-mono text-zinc-400 mt-1 block">Asu Wheel</span>
+          </div>
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-2 text-center">
+            <div class="h-20 bg-zinc-900 rounded-lg flex items-center justify-center text-xs text-muted-grey font-mono">IMG_004</div>
+            <span class="text-[10px] font-mono text-zinc-400 mt-1 block">Pit Loom</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ======================================================== -->
+    <!-- SCREEN 3: FILE DIRECTORY (ALL IN FOLDERS - GOOGLE FILES) -->
+    <!-- ======================================================== -->
+    <section id="screen-files" class="screen-view hidden flex flex-col flex-1 p-5">
+      <header class="flex items-center justify-between pb-3 border-b border-border-subtle">
+        <button onclick="navTo('screen-2')" class="text-xs font-mono text-muted-grey hover:text-honey-beige flex items-center gap-1">
+          <svg class="w-4 h-4 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+          <span>Hub</span>
+        </button>
+        <span class="text-xs font-mono text-chalk font-semibold">files.ikat</span>
+        <button onclick="triggerNotification('File Action', 'New folder or document imported.')" class="text-xs font-mono text-apoc-orange">
+          + Add
+        </button>
+      </header>
+
+      <div class="my-4">
+        <h2 class="text-2xl font-newsreader text-honey-beige italic">File Directory</h2>
+        <p class="text-xs text-muted-grey mt-0.5">Google Files folder view</p>
+      </div>
+
+      <!-- Folder Grid (Based directly on Drawing Image 3) -->
+      <div class="grid grid-cols-2 gap-3.5 flex-1 overflow-y-auto pr-1">
+        
+        <!-- Folder 1: VISUAL GALL -->
+        <div onclick="openFolderContents('VISUAL GALLERY', 'visual')" 
+          class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle rounded-2xl p-4 flex flex-col justify-between transition-all">
+          <div class="w-10 h-10 rounded-xl bg-surface-elevated flex items-center justify-center">
+            <svg class="w-5 h-5 stroke-honey-beige fill-none stroke-2" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          </div>
+          <div class="mt-4">
+            <h4 class="text-sm font-mono font-bold text-chalk">VISUAL GALL</h4>
+            <span class="text-[10px] font-mono text-muted-grey">36 files</span>
+          </div>
+        </div>
+
+        <!-- Folder 2: NOTES -->
+        <div onclick="openFolderContents('NOTES ARCHIVE', 'notes')" 
+          class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle rounded-2xl p-4 flex flex-col justify-between transition-all">
+          <div class="w-10 h-10 rounded-xl bg-surface-elevated flex items-center justify-center">
+            <svg class="w-5 h-5 stroke-honey-beige fill-none stroke-2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8m8 4H8m2-8H8"/></svg>
+          </div>
+          <div class="mt-4">
+            <h4 class="text-sm font-mono font-bold text-chalk">NOTES</h4>
+            <span class="text-[10px] font-mono text-muted-grey">5 documents</span>
+          </div>
+        </div>
+
+        <!-- Folder 3: AUDIO FILES -->
+        <div onclick="openFolderContents('AUDIO FILES', 'audio')" 
+          class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle rounded-2xl p-4 flex flex-col justify-between transition-all">
+          <div class="w-10 h-10 rounded-xl bg-surface-elevated flex items-center justify-center">
+            <svg class="w-5 h-5 stroke-honey-beige fill-none stroke-2" viewBox="0 0 24 24"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2M12 19v4m-4 0h8"/></svg>
+          </div>
+          <div class="mt-4">
+            <h4 class="text-sm font-mono font-bold text-chalk">AUDIO FILES</h4>
+            <span class="text-[10px] font-mono text-muted-grey">4 recordings</span>
+          </div>
+        </div>
+
+        <!-- Folder 4: PRELOADED PDFS -->
+        <div onclick="openFolderContents('PDFS & REFERENCE', 'pdfs')" 
+          class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle rounded-2xl p-4 flex flex-col justify-between transition-all">
+          <div class="w-10 h-10 rounded-xl bg-surface-elevated flex items-center justify-center">
+            <svg class="w-5 h-5 stroke-honey-beige fill-none stroke-2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20M4 4.5A2.5 2.5 0 016.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15z"/></svg>
+          </div>
+          <div class="mt-4">
+            <h4 class="text-sm font-mono font-bold text-chalk">PDFS & REFS</h4>
+            <span class="text-[10px] font-mono text-muted-grey">2 PDFs</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FOLDER CONTENTS MODAL (With rich dummy preview files - Image 2) -->
+    <div id="folder-contents-modal" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4">
+      <div class="bg-surface-elevated border border-border-subtle rounded-2xl w-full max-w-sm max-h-[85vh] overflow-y-auto p-5 space-y-4 shadow-2xl">
+        <div class="flex justify-between items-center border-b border-border-subtle pb-3">
+          <h4 id="folder-modal-title" class="text-xs font-mono uppercase text-honey-beige font-bold">Folder View</h4>
+          <button onclick="closeFolderContents()" class="text-xs font-mono text-muted-grey hover:text-chalk">✕</button>
+        </div>
+        <div id="folder-modal-list" class="space-y-2.5 text-xs font-mono">
+          <!-- Populated dynamically with rich previews -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ARCHIVED AUDIO PLAYBACK MODAL (Strictly Playback, NO Save Option - Screen 3 File Directory) -->
+    <div id="archived-audio-modal" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4">
+      <div class="bg-surface-elevated border border-border-subtle rounded-2xl w-full max-w-sm p-5 space-y-4 shadow-2xl">
+        <div class="flex justify-between items-center border-b border-border-subtle pb-3">
+          <div class="flex items-center gap-2">
+            <div id="archived-audio-status-dot" class="w-2 h-2 rounded-full bg-active-green animate-pulse"></div>
+            <h4 id="archived-audio-title" class="text-xs font-mono uppercase text-honey-beige font-bold truncate max-w-[210px]">Session_01_Ramulu.m4a</h4>
+          </div>
+          <button onclick="closeArchivedAudioPlayer()" class="text-xs font-mono text-muted-grey hover:text-chalk p-1">✕</button>
+        </div>
+        
+        <!-- Audio waveform & scrubber player -->
+        <div class="bg-dyn-black rounded-2xl p-4 space-y-3 border border-border-subtle">
+          <div class="flex items-center justify-between text-[11px] font-mono text-muted-grey">
+            <span id="archived-audio-current-time">01:42</span>
+            <span id="archived-audio-duration">04:32</span>
+          </div>
+
+          <!-- Interactive Scrubber Bar -->
+          <div class="w-full bg-surface-dark h-2 rounded-full overflow-hidden relative cursor-pointer" onclick="scrubArchivedAudio(event)">
+            <div id="archived-audio-progress" class="bg-honey-beige h-full w-[38%] transition-all"></div>
+          </div>
+
+          <!-- Playback controls -->
+          <div class="flex items-center justify-center gap-6 pt-1">
+            <button onclick="skipArchivedAudio(-5)" class="text-muted-grey hover:text-chalk p-1 active:scale-95 transition-transform" title="Rewind 5s">
+              <svg class="w-5 h-5 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><path d="M11 19l-9-7 9-7v14zM22 19l-9-7 9-7v14z"/></svg>
+            </button>
+            <button id="archived-play-btn" onclick="toggleArchivedAudioPlay()" class="w-12 h-12 rounded-full bg-honey-beige text-dyn-black flex items-center justify-center active:scale-90 transition-transform shadow-lg">
+              <svg id="archived-play-icon" class="w-5 h-5 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              <svg id="archived-pause-icon" class="w-5 h-5 fill-current hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+            </button>
+            <button onclick="skipArchivedAudio(5)" class="text-muted-grey hover:text-chalk p-1 active:scale-95 transition-transform" title="Forward 5s">
+              <svg class="w-5 h-5 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><path d="M13 5l9 7-9 7V5zM2 5l9 7-9 7V5z"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Metadata & Context Box (Strictly playback / viewing, NO SAVE OPTION) -->
+        <div class="bg-surface-dark p-3.5 rounded-xl space-y-2 text-zinc-300 text-[11px] font-mono border border-border-subtle">
+          <div class="flex justify-between text-muted-grey text-[10px]">
+            <span>FORMAT / QUALITY</span>
+            <span id="archived-audio-format" class="text-honey-beige font-semibold">44.1 kHz • Dialect Tagged</span>
+          </div>
+          <div class="flex justify-between text-muted-grey text-[10px]">
+            <span>CLUSTER REPOSITORY</span>
+            <span class="text-chalk font-semibold">audio.ikat</span>
+          </div>
+          <div class="pt-2 border-t border-border-subtle">
+            <span class="text-[10px] text-muted-grey uppercase block mb-1">Transcript Reference:</span>
+            <p id="archived-audio-transcript" class="text-honey-beige/90 font-newsreader italic text-xs leading-relaxed">
+              "In our pit-loom tradition, tying the warp bundles requires measuring each centimetre precisely before dyeing..."
+            </p>
+          </div>
+        </div>
+
+        <!-- Modal Footer: ONLY Close / Done button, NO SAVE OPTION -->
+        <div class="pt-1">
+          <button onclick="closeArchivedAudioPlayer()" class="w-full py-2.5 rounded-xl bg-surface-dark hover:bg-surface-elevated border border-border-subtle text-xs font-mono text-honey-beige uppercase tracking-wider font-semibold transition-all">
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ======================================================== -->
+    <!-- SCREEN 4: NOTES (GOOGLE KEEP / FILE GRID STYLE)           -->
+    <!-- ======================================================== -->
+    <section id="screen-notes" class="screen-view hidden flex flex-col flex-1 p-5 relative">
+      <header class="flex items-center justify-between pb-3 border-b border-border-subtle">
+        <button onclick="navTo('screen-2')" class="text-xs font-mono text-muted-grey hover:text-honey-beige flex items-center gap-1">
+          <svg class="w-4 h-4 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+          <span>Hub</span>
+        </button>
+        <span class="text-xs font-mono text-chalk font-semibold">notes.ikat</span>
+        <button onclick="triggerNotification('Dossier Compiled', 'Exported notes to Ramulu_CaseStudy.pdf in files.ikat')" class="text-xs font-mono font-bold text-apoc-orange">
+          Export
+        </button>
+      </header>
+
+      <div class="my-3">
+        <h2 class="text-2xl font-newsreader text-honey-beige italic">Notes & Documents</h2>
+        <p class="text-xs text-muted-grey mt-0.5">Files, spreadsheets & field entries</p>
+      </div>
+
+      <!-- Notes Grid (Drawing Image 2: Cards with word.txt, xl, txt) -->
+      <div id="notes-grid-container" class="grid grid-cols-2 gap-3 flex-1 overflow-y-auto pr-1 pb-16">
+        
+        <!-- Note 1: Excel Sheet -->
+        <div onclick="openDocView('xl')" class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle rounded-2xl p-3 flex flex-col justify-between h-36 transition-all">
+          <div>
+            <div class="flex justify-between items-center">
+              <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-active-green/20 text-active-green font-bold">.xl</span>
+              <span class="text-[9px] font-mono text-muted-grey">Today</span>
+            </div>
+            <h4 class="text-xs font-mono font-bold text-chalk mt-2">Yarn_Count.xl</h4>
+            <p class="text-[11px] text-muted-grey mt-1 font-newsreader line-clamp-2">84 ends/in reed, ₹4800 silk cost, 42 hrs</p>
+          </div>
+          <span class="text-[9px] font-mono text-muted-grey">Spreadsheet</span>
+        </div>
+
+        <!-- Note 2: Word / Text -->
+        <div onclick="openDocView('word')" class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle rounded-2xl p-3 flex flex-col justify-between h-36 transition-all">
+          <div>
+            <div class="flex justify-between items-center">
+              <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-blue-500/20 text-blue-400 font-bold">word.txt</span>
+              <span class="text-[9px] font-mono text-muted-grey">11:20</span>
+            </div>
+            <h4 class="text-xs font-mono font-bold text-chalk mt-2">Ramulu_Interview</h4>
+            <p class="text-[11px] text-muted-grey mt-1 font-newsreader line-clamp-2">North lighting, flying shuttle clatters at 60 bpm</p>
+          </div>
+          <span class="text-[9px] font-mono text-muted-grey">Word Doc</span>
+        </div>
+
+        <!-- Note 3: Txt -->
+        <div onclick="openDocView('txt')" class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle rounded-2xl p-3 flex flex-col justify-between h-36 transition-all">
+          <div>
+            <div class="flex justify-between items-center">
+              <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-honey-beige/20 text-honey-beige font-bold">.txt</span>
+              <span class="text-[9px] font-mono text-muted-grey">Oct 12</span>
+            </div>
+            <h4 class="text-xs font-mono font-bold text-chalk mt-2">Dye_Formulas.txt</h4>
+            <p class="text-[11px] text-muted-grey mt-1 font-newsreader line-clamp-2">Myrobalan mordant, alizarin powder ratios</p>
+          </div>
+          <span class="text-[9px] font-mono text-muted-grey">Raw Text</span>
+        </div>
+
+        <!-- Note 4: Question Prompts -->
+        <div onclick="openDocView('txt')" class="cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle rounded-2xl p-3 flex flex-col justify-between h-36 transition-all">
+          <div>
+            <div class="flex justify-between items-center">
+              <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-apoc-orange/20 text-apoc-orange font-bold">.txt</span>
+              <span class="text-[9px] font-mono text-muted-grey">HUD</span>
+            </div>
+            <h4 class="text-xs font-mono font-bold text-chalk mt-2">Inquiry_Prompts</h4>
+            <p class="text-[11px] text-muted-grey mt-1 font-newsreader line-clamp-2">5 questions toggled for live teleprompter</p>
+          </div>
+          <span class="text-[9px] font-mono text-muted-grey">Teleprompter Source</span>
+        </div>
+
+      </div>
+
+      <!-- Floating (+) Create New Button (Drawing Image 2: + icon to create, edit, bold, save) -->
+      <button onclick="openNoteEditorModal()" 
+        class="absolute right-6 bottom-6 w-14 h-14 rounded-2xl bg-honey-beige text-dyn-black shadow-xl flex items-center justify-center font-bold active:scale-95 transition-transform">
+        <svg class="w-6 h-6 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><path d="M12 5v14m-7-7h14"/></svg>
+      </button>
+
+    </section>
+
+    <!-- LIVE NOTE EDITOR MODAL (Image 2: create new dummy note, edit, bold & save) -->
+    <div id="note-editor-modal" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4">
+      <div class="bg-surface-elevated border border-border-subtle rounded-2xl w-full max-w-sm max-h-[85vh] p-5 space-y-3 shadow-2xl flex flex-col">
+        <div class="flex justify-between items-center border-b border-border-subtle pb-2">
+          <h4 class="text-xs font-mono uppercase text-honey-beige font-bold">New Research Note</h4>
+          <button onclick="closeNoteEditorModal()" class="text-xs font-mono text-muted-grey hover:text-chalk">✕</button>
+        </div>
+
+        <!-- Format Tag Picker -->
+        <div class="flex gap-2">
+          <button id="editor-type-word" onclick="setEditorType('word')" class="px-2.5 py-1 text-[10px] font-mono rounded-lg bg-blue-500/20 text-blue-400 font-bold border border-blue-500/40">
+            word.txt
+          </button>
+          <button id="editor-type-txt" onclick="setEditorType('txt')" class="px-2.5 py-1 text-[10px] font-mono rounded-lg bg-surface-dark text-muted-grey border border-border-subtle">
+            .txt
+          </button>
+          <button id="editor-type-xl" onclick="setEditorType('xl')" class="px-2.5 py-1 text-[10px] font-mono rounded-lg bg-surface-dark text-muted-grey border border-border-subtle">
+            .xl
+          </button>
+        </div>
+
+        <!-- Title Input -->
+        <input type="text" id="note-input-title" placeholder="Note Title (e.g., Indigo Dye Ratio)" 
+          class="w-full bg-dyn-black border border-border-subtle rounded-xl px-3 py-2 text-xs font-mono text-honey-beige focus:outline-none focus:border-apoc-orange">
+
+        <!-- Toolbar with BOLD Button (Directive: bold it & save it) -->
+        <div class="flex items-center gap-2 bg-dyn-black p-1.5 rounded-xl border border-border-subtle">
+          <button type="button" onclick="formatEditorText('bold')" class="w-7 h-7 rounded-lg bg-surface-dark hover:bg-surface-elevated text-xs font-bold text-chalk flex items-center justify-center">
+            B
+          </button>
+          <button type="button" onclick="formatEditorText('italic')" class="w-7 h-7 rounded-lg bg-surface-dark hover:bg-surface-elevated text-xs italic text-chalk flex items-center justify-center font-serif">
+            I
+          </button>
+          <span class="text-[10px] font-mono text-muted-grey ml-auto">Highlight text & tap B to bold</span>
+        </div>
+
+        <!-- Content Area (Rich contenteditable div) -->
+        <div id="note-input-body" contenteditable="true" 
+          class="flex-1 min-h-[120px] max-h-[200px] overflow-y-auto bg-dyn-black border border-border-subtle rounded-xl p-3 text-xs text-chalk font-newsreader text-sm leading-relaxed focus:outline-none focus:border-apoc-orange">
+          Type field notes here... Select any word and click B above to bold it.
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="pt-2 flex gap-2">
+          <button onclick="closeNoteEditorModal()" class="flex-1 py-2.5 rounded-xl bg-surface-dark border border-border-subtle text-xs font-mono text-muted-grey">
+            Discard
+          </button>
+          <button onclick="saveCreatedNote()" class="flex-1 py-2.5 rounded-xl bg-apoc-orange text-dyn-black font-mono text-xs font-bold uppercase">
+            Save Note
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- DOCUMENT VIEW / EDIT MODAL -->
+    <div id="doc-modal" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
+      <div class="bg-surface-elevated border border-border-subtle rounded-2xl w-full max-w-sm max-h-[85vh] overflow-y-auto p-5 space-y-4 shadow-2xl">
+        <div class="flex justify-between items-center border-b border-border-subtle pb-3">
+          <h4 id="doc-modal-title" class="text-sm font-mono text-honey-beige font-bold">Document View</h4>
+          <button onclick="closeDocView()" class="text-xs font-mono text-muted-grey hover:text-chalk">✕</button>
+        </div>
+        <div id="doc-modal-body" class="text-xs font-mono text-zinc-300">
+          <!-- Dynamic content -->
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+
+  <!-- ========================================== -->
+  <!-- JAVASCRIPT CONTROLLER                      -->
+  <!-- ========================================== -->
+  <script>
+    // Navigation State
+    let fromAudioSession = false;
+
+    function navTo(screenId) {
+      const screens = ['screen-1', 'screen-2', 'screen-audio', 'screen-camera', 'screen-files', 'screen-notes'];
+      screens.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add('hidden');
+      });
+      const target = document.getElementById(screenId);
+      if (target) target.classList.remove('hidden');
+      window.scrollTo(0, 0);
+    }
+
+    function openProject(name) {
+      document.getElementById('active-cluster-title').innerText = name;
+      navTo('screen-2');
+    }
+
+    // Screen 1: New Database Modal
+    function openNewDatabaseModal() {
+      document.getElementById('new-db-modal').classList.remove('hidden');
+    }
+
+    function closeNewDatabaseModal() {
+      document.getElementById('new-db-modal').classList.add('hidden');
+    }
+
+    function submitNewDatabase() {
+      const name = document.getElementById('new-db-name').value.trim() || 'Kalamkari Machilipatnam';
+      const craft = document.getElementById('new-db-craft').value.trim() || 'Block Print & Mordants';
+      const region = document.getElementById('new-db-region').value.trim() || 'Andhra Pradesh';
+
+      const container = document.getElementById('cluster-list-container');
+      const newCard = document.createElement('div');
+      newCard.className = 'cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle hover:border-apoc-orange/60 rounded-2xl p-4 transition-all';
+      newCard.onclick = () => openProject(name);
+      newCard.innerHTML = `
+        <div class="flex items-center justify-between">
+          <h3 class="text-lg font-newsreader text-honey-beige">${name}</h3>
+          <span class="text-[10px] font-mono text-active-green font-bold uppercase">New</span>
+        </div>
+        <p class="text-xs text-muted-grey mt-0.5">${craft} • ${region}</p>
+        <div class="flex items-center gap-3 mt-3 pt-2.5 border-t border-border-subtle text-[11px] font-mono text-muted-grey">
+          <span>audio.local</span>
+          <span>•</span>
+          <span>gallery.local</span>
+          <span>•</span>
+          <span>notes.local</span>
+        </div>
+      `;
+      container.prepend(newCard);
+      closeNewDatabaseModal();
+      triggerNotification('Database Initialized', `Created new cluster database "${name}".`);
+    }
+
+    // Dropdown Notifications (Air -> Down)
+    let notifTimeout = null;
+    function triggerNotification(title, message) {
+      const el = document.getElementById('global-notification');
+      document.getElementById('notif-title').innerText = title;
+      document.getElementById('notif-body').innerText = message;
+      el.classList.add('show');
+
+      if (notifTimeout) clearTimeout(notifTimeout);
+      notifTimeout = setTimeout(() => {
+        dismissNotification();
+      }, 4000);
+    }
+
+    function dismissNotification() {
+      const el = document.getElementById('global-notification');
+      el.classList.remove('show');
+    }
+
+    // Audio HUD Pixel Switcher
+    function togglePixelView(view) {
+      const btnWave = document.getElementById('pixel-btn-wave');
+      const btnTrans = document.getElementById('pixel-btn-trans');
+      const viewWave = document.getElementById('pixel-view-wave');
+      const viewTrans = document.getElementById('pixel-view-trans');
+
+      if (view === 'wave') {
+        btnWave.classList.add('bg-honey-beige', 'text-dyn-black');
+        btnWave.classList.remove('text-muted-grey');
+        btnTrans.classList.remove('bg-honey-beige', 'text-dyn-black');
+        btnTrans.classList.add('text-muted-grey');
+        viewWave.classList.remove('hidden');
+        viewTrans.classList.add('hidden');
+      } else {
+        btnTrans.classList.add('bg-honey-beige', 'text-dyn-black');
+        btnTrans.classList.remove('text-muted-grey');
+        btnWave.classList.remove('bg-honey-beige', 'text-dyn-black');
+        btnWave.classList.add('text-muted-grey');
+        viewTrans.classList.remove('hidden');
+        viewWave.classList.add('hidden');
+      }
+    }
+
+    // Audio Prompter < > Stepper
+    const prompterList = [
+      "How many cycles of indigo and red dipping are required before mounting on the loom?",
+      "Can you demonstrate the Asu winding technique for motif repetitions?",
+      "What natural mordants do you mix with alizarin to achieve this specific deep crimson tone?",
+      "What is the daily wage split between warp prep and loom weaving?",
+      "Are your apprentices currently continuing the tie-dye craft?"
+    ];
+    let pIdx = 0;
+
+    function nextPromptIcon() {
+      if (pIdx < prompterList.length - 1) {
+        pIdx++;
+        document.getElementById('audio-prompter-q').innerText = prompterList[pIdx];
+      }
+    }
+
+    function prevPromptIcon() {
+      if (pIdx > 0) {
+        pIdx--;
+        document.getElementById('audio-prompter-q').innerText = prompterList[pIdx];
+      }
+    }
+
+    // Audio Rec / Pause (Directive: Colour / Motion stops when paused)
+    let isRec = true;
+    function toggleAudioRec() {
+      const btn = document.getElementById('pixel-rec-btn');
+      const timer = document.getElementById('pixel-timer');
+      const indicator = document.getElementById('pixel-state-indicator');
+      const waveformBars = document.querySelectorAll('.waveform-element');
+      const liveTrans = document.getElementById('live-trans-pulse');
+
+      if (isRec) {
+        // PAUSE: Motion & Color stops!
+        isRec = false;
+        btn.classList.remove('bg-apoc-orange');
+        btn.classList.add('bg-active-green');
+        btn.innerHTML = '<svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>';
+        timer.innerText = 'PAUSED 04:32';
+        timer.classList.remove('text-apoc-orange');
+        timer.classList.add('text-muted-grey');
+        indicator.innerText = 'Waveform Frozen';
+
+        waveformBars.forEach(bar => {
+          bar.classList.remove('animate-pulse', 'bg-apoc-orange', 'bg-honey-beige');
+          bar.classList.add('bg-zinc-600');
+        });
+
+        if (liveTrans) liveTrans.classList.add('opacity-40');
+        triggerNotification('Checklist Reminder', 'Session paused. Missing: Macro reed photo & wage log.');
+      } else {
+        // RESUME: Motion & Color resumes!
+        isRec = true;
+        btn.classList.remove('bg-active-green');
+        btn.classList.add('bg-apoc-orange');
+        btn.innerHTML = '<svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>';
+        timer.innerText = 'REC 04:32';
+        timer.classList.add('text-apoc-orange');
+        timer.classList.remove('text-muted-grey');
+        indicator.innerText = '44.1 kHz • Active';
+
+        waveformBars.forEach((bar, idx) => {
+          bar.classList.add('animate-pulse');
+          bar.classList.remove('bg-zinc-600');
+          if (idx === 2 || idx === 5) {
+            bar.classList.add('bg-honey-beige');
+          } else {
+            bar.classList.add('bg-apoc-orange');
+          }
+        });
+
+        if (liveTrans) liveTrans.classList.remove('opacity-40');
+      }
+    }
+
+    // Timestamp Note Modal (Directive: Timestamp is to add minor text with the time)
+    let timestampNotesCount = 2;
+    function openTimestampNoteModal() {
+      document.getElementById('timestamp-note-modal').classList.remove('hidden');
+      document.getElementById('timestamp-note-input').focus();
+    }
+
+    function closeTimestampNoteModal() {
+      document.getElementById('timestamp-note-modal').classList.add('hidden');
+    }
+
+    function saveTimestampNote() {
+      const text = document.getElementById('timestamp-note-input').value.trim();
+      if (text) {
+        timestampNotesCount++;
+        const entries = document.getElementById('transcription-entries');
+        const livePulse = document.getElementById('live-trans-pulse');
+        const newEntry = document.createElement('div');
+        newEntry.className = 'border-b border-border-subtle pb-2 bg-surface-elevated/40 p-2 rounded-lg';
+        newEntry.innerHTML = `
+          <div class="flex items-center gap-1.5">
+            <span class="text-apoc-orange font-bold">04:32</span>
+            <span class="text-[9px] font-mono text-honey-beige uppercase tracking-wider px-1 bg-honey-beige/10 rounded">User Note</span>
+          </div>
+          <p class="text-honey-beige font-sans text-xs mt-0.5">${text}</p>
+        `;
+        entries.insertBefore(newEntry, livePulse);
+        document.getElementById('preview-note-count').innerText = timestampNotesCount;
+        triggerNotification('Note Anchored', `Timestamped observation added at 04:32 in notes.ikat.`);
+      }
+      document.getElementById('timestamp-note-input').value = '';
+      closeTimestampNoteModal();
+    }
+
+    // Audio Snap Photo Flow (Directive: leads you to visual directory & once done go back to audio)
+    function jumpToCameraFromAudio() {
+      fromAudioSession = true;
+      document.getElementById('camera-back-label').innerText = 'Audio';
+      document.getElementById('camera-return-banner').classList.remove('hidden');
+      navTo('screen-camera');
+    }
+
+    function handleCameraBack() {
+      if (fromAudioSession) {
+        returnToAudioSession();
+      } else {
+        navTo('screen-2');
+      }
+    }
+
+    function returnToAudioSession() {
+      fromAudioSession = false;
+      document.getElementById('camera-back-label').innerText = 'Hub';
+      document.getElementById('camera-return-banner').classList.add('hidden');
+      navTo('screen-audio');
+    }
+
+    // Audio Save & Rename Preview (Directive: While saving file - Rename preview)
+    function saveAndPreviewAudio() {
+      document.getElementById('audio-preview-modal').classList.remove('hidden');
+    }
+
+    function closeAudioPreview() {
+      document.getElementById('audio-preview-modal').classList.add('hidden');
+    }
+
+    function confirmSaveAudio() {
+      const renamed = document.getElementById('rename-audio-input').value.trim() || 'Session_01_Ramulu.m4a';
+      closeAudioPreview();
+      triggerNotification('Session Saved', `Saved "${renamed}" to audio.ikat directory.`);
+      navTo('screen-2');
+    }
+
+    // Camera Section: Bottom-Right Mode Toggle (Image 1: Switch between photo & video icon)
+    let isVideoMode = false;
+    let isRecordingVideo = false;
+    let videoRecordTimer = null;
+    let videoSeconds = 0;
+
+    function toggleCamModeSwitch() {
+      if (isRecordingVideo) {
+        stopVideoRecording();
+      }
+      isVideoMode = !isVideoMode;
+      const iconVideo = document.getElementById('toggle-icon-video');
+      const iconPhoto = document.getElementById('toggle-icon-photo');
+      const badge = document.getElementById('camera-mode-badge');
+      const shutterBtn = document.getElementById('camera-shutter-btn');
+      const shutterInner = document.getElementById('shutter-inner');
+      const subject = document.getElementById('cam-subject-label');
+
+      if (isVideoMode) {
+        // Now in Video Mode -> button displays Photo camera icon to switch back
+        iconVideo.classList.add('hidden');
+        iconPhoto.classList.remove('hidden');
+        badge.innerText = '● Video Mode';
+        badge.classList.remove('text-honey-beige');
+        badge.classList.add('text-red-500');
+
+        shutterBtn.classList.remove('border-chalk');
+        shutterBtn.classList.add('border-red-500');
+
+        shutterInner.className = 'w-8 h-8 rounded-md bg-red-500 transition-all';
+        subject.innerText = 'Subject: Shuttle Motion & Weaving Rhythm';
+        triggerNotification('Mode Switched', 'Switched to Video Mode. Red button starts recording.');
+      } else {
+        // Now in Photo Mode -> button displays Video camera icon to switch
+        iconPhoto.classList.add('hidden');
+        iconVideo.classList.remove('hidden');
+        badge.innerText = '● Photo Mode';
+        badge.classList.remove('text-red-500');
+        badge.classList.add('text-honey-beige');
+
+        shutterBtn.classList.remove('border-red-500');
+        shutterBtn.classList.add('border-chalk');
+
+        shutterInner.className = 'w-12 h-12 rounded-full bg-chalk transition-all';
+        subject.innerText = 'Subject: Loom Reed & Shuttle';
+        triggerNotification('Mode Switched', 'Switched to Photo Mode. White button clicks photo.');
+      }
+    }
+
+    function toggleCameraGrid() {
+      document.getElementById('vis-grid').classList.toggle('hidden');
+    }
+
+    let visCount = 36;
+    function snapPhotoVisual() {
+      if (isVideoMode) {
+        // Video Mode: Red button starts/stops recording
+        if (!isRecordingVideo) {
+          startVideoRecording();
+        } else {
+          stopVideoRecording();
+        }
+      } else {
+        // Photo Mode: White button click snap
+        const shutterInner = document.getElementById('shutter-inner');
+        shutterInner.classList.add('scale-75');
+        setTimeout(() => shutterInner.classList.remove('scale-75'), 150);
+
+        // Flash viewfinder feedback
+        const viewfinder = document.getElementById('camera-viewfinder');
+        if (viewfinder) {
+          viewfinder.classList.add('brightness-150');
+          setTimeout(() => viewfinder.classList.remove('brightness-150'), 120);
+        }
+
+        visCount++;
+        document.getElementById('gallery-badge').innerText = visCount;
+        triggerNotification('Photo Captured', `Photo saved to gallery.ikat (${visCount} files).`);
+
+        if (fromAudioSession) {
+          setTimeout(() => {
+            triggerNotification('Return to Audio', 'Photo timestamp-bound to audio timeline at 04:32.');
+          }, 800);
+        }
+      }
+    }
+
+    function startVideoRecording() {
+      isRecordingVideo = true;
+      videoSeconds = 0;
+      const shutterInner = document.getElementById('shutter-inner');
+      shutterInner.className = 'w-6 h-6 rounded bg-red-500 transition-all animate-pulse';
+
+      const badge = document.getElementById('camera-mode-badge');
+      badge.innerText = '● REC 00:00';
+      badge.classList.add('animate-pulse');
+
+      triggerNotification('Recording Started', 'Recording 60fps video: Loom_Shuttle_Throw.mp4');
+
+      videoRecordTimer = setInterval(() => {
+        videoSeconds++;
+        const mins = String(Math.floor(videoSeconds / 60)).padStart(2, '0');
+        const secs = String(videoSeconds % 60).padStart(2, '0');
+        badge.innerText = `● REC ${mins}:${secs}`;
+      }, 1000);
+    }
+
+    function stopVideoRecording() {
+      isRecordingVideo = false;
+      clearInterval(videoRecordTimer);
+      const shutterInner = document.getElementById('shutter-inner');
+      shutterInner.className = 'w-8 h-8 rounded-md bg-red-500 transition-all';
+
+      const badge = document.getElementById('camera-mode-badge');
+      badge.innerText = '● Video Mode';
+      badge.classList.remove('animate-pulse');
+
+      visCount++;
+      document.getElementById('gallery-badge').innerText = visCount;
+      triggerNotification('Video Saved', `Clip (${videoSeconds}s) deposited into gallery.ikat (${visCount} files).`);
+    }
+
+    function openGallerySlide() {
+      document.getElementById('gallery-slide-modal').classList.remove('hidden');
+    }
+
+    function closeGallerySlide() {
+      document.getElementById('gallery-slide-modal').classList.add('hidden');
+    }
+
+    // Dedicated Archived Audio Player (Screen 3 File Directory - Strictly Playback, NO Save Option)
+    let isArchivedAudioPlaying = false;
+    let archivedAudioCurrentSec = 0;
+    let archivedAudioTotalSec = 272;
+    let archivedAudioTimer = null;
+
+    function openArchivedAudioPlayer(title, durationStr, formatStr, transcriptText) {
+      document.getElementById('archived-audio-title').innerText = title;
+      document.getElementById('archived-audio-duration').innerText = durationStr;
+      document.getElementById('archived-audio-format').innerText = formatStr;
+      document.getElementById('archived-audio-transcript').innerText = `"${transcriptText}"`;
+      
+      const parts = durationStr.split(':');
+      if (parts.length === 2) {
+        archivedAudioTotalSec = parseInt(parts[0], 10) * 60 + parseInt(parts[1], 10);
+      } else {
+        archivedAudioTotalSec = 272;
+      }
+      archivedAudioCurrentSec = 0;
+      updateArchivedAudioUI();
+
+      isArchivedAudioPlaying = false;
+      document.getElementById('archived-play-icon').classList.remove('hidden');
+      document.getElementById('archived-pause-icon').classList.add('hidden');
+      const dot = document.getElementById('archived-audio-status-dot');
+      dot.className = 'w-2 h-2 rounded-full bg-muted-grey';
+
+      document.getElementById('archived-audio-modal').classList.remove('hidden');
+    }
+
+    function closeArchivedAudioPlayer() {
+      if (archivedAudioTimer) clearInterval(archivedAudioTimer);
+      isArchivedAudioPlaying = false;
+      document.getElementById('archived-audio-modal').classList.add('hidden');
+    }
+
+    function toggleArchivedAudioPlay() {
+      isArchivedAudioPlaying = !isArchivedAudioPlaying;
+      const playIcon = document.getElementById('archived-play-icon');
+      const pauseIcon = document.getElementById('archived-pause-icon');
+      const dot = document.getElementById('archived-audio-status-dot');
+
+      if (isArchivedAudioPlaying) {
+        playIcon.classList.add('hidden');
+        pauseIcon.classList.remove('hidden');
+        dot.className = 'w-2 h-2 rounded-full bg-active-green animate-pulse';
+
+        if (archivedAudioCurrentSec >= archivedAudioTotalSec) {
+          archivedAudioCurrentSec = 0;
+        }
+
+        archivedAudioTimer = setInterval(() => {
+          if (archivedAudioCurrentSec < archivedAudioTotalSec) {
+            archivedAudioCurrentSec++;
+            updateArchivedAudioUI();
+          } else {
+            clearInterval(archivedAudioTimer);
+            isArchivedAudioPlaying = false;
+            playIcon.classList.remove('hidden');
+            pauseIcon.classList.add('hidden');
+            dot.className = 'w-2 h-2 rounded-full bg-muted-grey';
+          }
+        }, 1000);
+      } else {
+        if (archivedAudioTimer) clearInterval(archivedAudioTimer);
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+        dot.className = 'w-2 h-2 rounded-full bg-muted-grey';
+      }
+    }
+
+    function skipArchivedAudio(seconds) {
+      archivedAudioCurrentSec = Math.max(0, Math.min(archivedAudioTotalSec, archivedAudioCurrentSec + seconds));
+      updateArchivedAudioUI();
+    }
+
+    function scrubArchivedAudio(e) {
+      const rect = e.currentTarget.getBoundingClientRect();
+      const clickX = e.clientX - rect.left;
+      const pct = Math.max(0, Math.min(1, clickX / rect.width));
+      archivedAudioCurrentSec = Math.floor(pct * archivedAudioTotalSec);
+      updateArchivedAudioUI();
+    }
+
+    function updateArchivedAudioUI() {
+      const mins = String(Math.floor(archivedAudioCurrentSec / 60)).padStart(2, '0');
+      const secs = String(archivedAudioCurrentSec % 60).padStart(2, '0');
+      document.getElementById('archived-audio-current-time').innerText = `${mins}:${secs}`;
+
+      const pct = (archivedAudioCurrentSec / archivedAudioTotalSec) * 100;
+      document.getElementById('archived-audio-progress').style.width = `${pct}%`;
+    }
+
+    // File Directory: Rich Dummy Preview Files for File Deposit (Image 2)
+    function openFolderContents(name, folderType) {
+      document.getElementById('folder-modal-title').innerText = name;
+      const list = document.getElementById('folder-modal-list');
+
+      if (folderType === 'visual') {
+        list.innerHTML = `
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-honey-beige font-bold">IMG_Warp_Reed_Macro.jpg</span>
+              <span class="text-[10px] text-apoc-orange">8.4 MB</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 font-newsreader">Macro photo of 84 ends/in reed with silk warp threads.</p>
+            <div class="flex justify-between items-center pt-1 border-t border-border-subtle text-[10px] text-muted-grey">
+              <span>Today 11:20 AM</span>
+              <span class="text-chalk underline cursor-pointer" onclick="triggerNotification('Visual Preview', 'Opening full-resolution image lightbox.')">Preview Photo ↗</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-honey-beige font-bold">VID_Shuttle_Throw_60bpm.mp4</span>
+              <span class="text-[10px] text-apoc-orange">24.1 MB</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 font-newsreader">15-sec video recording of master weaver hand rhythm.</p>
+            <div class="flex justify-between items-center pt-1 border-t border-border-subtle text-[10px] text-muted-grey">
+              <span>Today 11:45 AM</span>
+              <span class="text-chalk underline cursor-pointer" onclick="triggerNotification('Video Preview', 'Streaming 4K video preview.')">Play Video ↗</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-honey-beige font-bold">IMG_Alizarin_Dye_Vat.jpg</span>
+              <span class="text-[10px] text-apoc-orange">6.2 MB</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 font-newsreader">Boiling red dye vat with rubber-bound skeins.</p>
+            <div class="flex justify-between items-center pt-1 border-t border-border-subtle text-[10px] text-muted-grey">
+              <span>Oct 14</span>
+              <span class="text-chalk underline cursor-pointer" onclick="triggerNotification('Visual Preview', 'Opening full-resolution image lightbox.')">Preview Photo ↗</span>
+            </div>
+          </div>
+        `;
+      } else if (folderType === 'audio') {
+        list.innerHTML = `
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-honey-beige font-bold">Session_01_Ramulu.m4a</span>
+              <span class="text-[10px] text-active-green">04:32</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 font-newsreader">Interview on Asu winding, rubber binding & generational succession.</p>
+            <div class="flex justify-between items-center pt-1 border-t border-border-subtle text-[10px] text-muted-grey">
+              <span>44.1 kHz • Dialect Tagged</span>
+              <span class="text-chalk underline cursor-pointer" onclick="openArchivedAudioPlayer('Session_01_Ramulu.m4a', '04:32', '44.1 kHz • Dialect Tagged', 'In our pit-loom tradition, tying the warp bundles requires measuring each centimetre precisely before dyeing...')">Play Audio ↗</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-honey-beige font-bold">Loom_Soundscape_44k.wav</span>
+              <span class="text-[10px] text-active-green">02:15</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 font-newsreader">Binaural recording of pit-loom rhythmic wood clatter.</p>
+            <div class="flex justify-between items-center pt-1 border-t border-border-subtle text-[10px] text-muted-grey">
+              <span>Lossless Stereo</span>
+              <span class="text-chalk underline cursor-pointer" onclick="openArchivedAudioPlayer('Loom_Soundscape_44k.wav', '02:15', 'Lossless Stereo 44.1kHz', 'Binaural field acoustic recording of pit-loom rhythmic wood clatter and shuttle friction.')">Play Audio ↗</span>
+            </div>
+          </div>
+        `;
+      } else if (folderType === 'notes') {
+        list.innerHTML = `
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-honey-beige font-bold">Yarn_Count.xl</span>
+              <span class="text-[10px] font-bold text-active-green">.xl</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 font-newsreader">Spreadsheet metrics: Reed gauge, silk cost, weaving hours, wages.</p>
+            <div class="flex justify-between items-center pt-1 border-t border-border-subtle text-[10px] text-muted-grey">
+              <span>4 rows logged</span>
+              <span class="text-chalk underline cursor-pointer" onclick="closeFolderContents(); openDocView('xl')">Open Sheet ↗</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-honey-beige font-bold">Ramulu_Interview.word</span>
+              <span class="text-[10px] font-bold text-blue-400">word.txt</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 font-newsreader">Field notes on workshop lighting, shuttle rhythm, and quotes.</p>
+            <div class="flex justify-between items-center pt-1 border-t border-border-subtle text-[10px] text-muted-grey">
+              <span>120 words</span>
+              <span class="text-chalk underline cursor-pointer" onclick="closeFolderContents(); openDocView('word')">Open Doc ↗</span>
+            </div>
+          </div>
+        `;
+      } else {
+        list.innerHTML = `
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-honey-beige font-bold">Pochampally_GI_Registry_Spec.pdf</span>
+              <span class="text-[10px] text-apoc-orange">4.2 MB</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 font-newsreader">Official Geographical Indication specification benchmark.</p>
+            <div class="flex justify-between items-center pt-1 border-t border-border-subtle text-[10px] text-muted-grey">
+              <span>Govt of India GI</span>
+              <span class="text-chalk underline cursor-pointer" onclick="triggerNotification('PDF Reader', 'Opening Pochampally GI document.')">View PDF ↗</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-dark border border-border-subtle rounded-xl p-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-honey-beige font-bold">Telangana_Weaving_Monograph.pdf</span>
+              <span class="text-[10px] text-apoc-orange">18.5 MB</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 font-newsreader">Historical monograph on natural dye botany & loom anatomy.</p>
+            <div class="flex justify-between items-center pt-1 border-t border-border-subtle text-[10px] text-muted-grey">
+              <span>Academic Reference</span>
+              <span class="text-chalk underline cursor-pointer" onclick="triggerNotification('PDF Reader', 'Opening Weaving Monograph PDF.')">View PDF ↗</span>
+            </div>
+          </div>
+        `;
+      }
+
+      document.getElementById('folder-contents-modal').classList.remove('hidden');
+    }
+
+    function closeFolderContents() {
+      document.getElementById('folder-contents-modal').classList.add('hidden');
+    }
+
+    // Notes Studio: Create, Edit, Bold & Save Note (Image 2)
+    let activeEditorType = 'word';
+
+    function openNoteEditorModal() {
+      document.getElementById('note-editor-modal').classList.remove('hidden');
+      document.getElementById('note-input-title').focus();
+    }
+
+    function closeNoteEditorModal() {
+      document.getElementById('note-editor-modal').classList.add('hidden');
+    }
+
+    function setEditorType(type) {
+      activeEditorType = type;
+      const btnWord = document.getElementById('editor-type-word');
+      const btnTxt = document.getElementById('editor-type-txt');
+      const btnXl = document.getElementById('editor-type-xl');
+
+      [btnWord, btnTxt, btnXl].forEach(b => {
+        b.className = 'px-2.5 py-1 text-[10px] font-mono rounded-lg bg-surface-dark text-muted-grey border border-border-subtle';
+      });
+
+      if (type === 'word') {
+        btnWord.className = 'px-2.5 py-1 text-[10px] font-mono rounded-lg bg-blue-500/20 text-blue-400 font-bold border border-blue-500/40';
+      } else if (type === 'txt') {
+        btnTxt.className = 'px-2.5 py-1 text-[10px] font-mono rounded-lg bg-honey-beige/20 text-honey-beige font-bold border border-honey-beige/40';
+      } else {
+        btnXl.className = 'px-2.5 py-1 text-[10px] font-mono rounded-lg bg-active-green/20 text-active-green font-bold border border-active-green/40';
+      }
+    }
+
+    // Bold & Format Tool (Directive: bold it & save it)
+    function formatEditorText(cmd) {
+      document.execCommand(cmd, false, null);
+      document.getElementById('note-input-body').focus();
+    }
+
+    function saveCreatedNote() {
+      const title = document.getElementById('note-input-title').value.trim() || 'Field_Observation_01';
+      const bodyHtml = document.getElementById('note-input-body').innerHTML;
+
+      const container = document.getElementById('notes-grid-container');
+      const newCard = document.createElement('div');
+      newCard.className = 'cursor-pointer bg-surface-dark hover:bg-surface-elevated border border-border-subtle rounded-2xl p-3 flex flex-col justify-between h-36 transition-all';
+      
+      let badgeHtml = '<span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-blue-500/20 text-blue-400 font-bold">word.txt</span>';
+      if (activeEditorType === 'txt') {
+        badgeHtml = '<span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-honey-beige/20 text-honey-beige font-bold">.txt</span>';
+      } else if (activeEditorType === 'xl') {
+        badgeHtml = '<span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-active-green/20 text-active-green font-bold">.xl</span>';
+      }
+
+      newCard.innerHTML = `
+        <div>
+          <div class="flex justify-between items-center">
+            ${badgeHtml}
+            <span class="text-[9px] font-mono text-muted-grey">Just Now</span>
+          </div>
+          <h4 class="text-xs font-mono font-bold text-chalk mt-2 truncate">${title}</h4>
+          <div class="text-[11px] text-muted-grey mt-1 font-newsreader line-clamp-2">${bodyHtml}</div>
+        </div>
+        <span class="text-[9px] font-mono text-honey-beige font-semibold">User Document</span>
+      `;
+
+      newCard.onclick = () => {
+        document.getElementById('doc-modal-title').innerText = `${title} (${activeEditorType})`;
+        document.getElementById('doc-modal-body').innerHTML = `
+          <div class="font-newsreader text-sm leading-relaxed text-honey-beige">${bodyHtml}</div>
+          <div class="mt-3 pt-2 border-t border-border-subtle text-[10px] text-muted-grey font-mono">
+            Tagged: #CustomNote #Pochampally
+          </div>
+        `;
+        document.getElementById('doc-modal').classList.remove('hidden');
+      };
+
+      container.prepend(newCard);
+      closeNoteEditorModal();
+      triggerNotification('Note Saved', `Saved "${title}" into notes.ikat.`);
+    }
+
+    function openDocView(type) {
+      const modal = document.getElementById('doc-modal');
+      const title = document.getElementById('doc-modal-title');
+      const body = document.getElementById('doc-modal-body');
+
+      if (type === 'xl') {
+        title.innerText = 'Yarn_Count.xl (Spreadsheet)';
+        body.innerHTML = `
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-[11px]">
+              <tr class="border-b border-border-subtle text-muted-grey">
+                <th class="py-1">Parameter</th>
+                <th class="py-1">Measured</th>
+              </tr>
+              <tr class="border-b border-border-subtle"><td class="py-1.5 text-honey-beige">Reed Count</td><td class="text-chalk font-bold">84 ends/in</td></tr>
+              <tr class="border-b border-border-subtle"><td class="py-1.5 text-honey-beige">Mulberry Silk</td><td class="text-chalk font-bold">₹4,800/kg</td></tr>
+              <tr class="border-b border-border-subtle"><td class="py-1.5 text-honey-beige">Weaving Time</td><td class="text-chalk font-bold">42 hrs</td></tr>
+              <tr><td class="py-1.5 text-honey-beige">Daily Wage</td><td class="text-apoc-orange font-bold">₹450/day</td></tr>
+            </table>
+          </div>
+        `;
+      } else {
+        title.innerText = type === 'word' ? 'Ramulu_Interview (word.txt)' : 'Dye_Formulas.txt';
+        body.innerHTML = `
+          <p class="font-newsreader text-sm leading-relaxed text-honey-beige">
+            "Workshop shaded by terracotta tiles. Flying shuttle rhythm: 60 bpm. Tie-dye knotting with rubber strips takes 15 days."
+          </p>
+          <div class="mt-3 pt-2 border-t border-border-subtle text-[10px] text-muted-grey font-mono">
+            Tagged: #Ikat #LoomEconomics #Pochampally
+          </div>
+        `;
+      }
+      modal.classList.remove('hidden');
+    }
+
+    function closeDocView() {
+      document.getElementById('doc-modal').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
