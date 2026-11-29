@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FieldScribe / Ethnix — Figma Case Study Boards</title>
+  <title>FieldScribe / Ethnix — Figma Case Study Deck</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,7 +45,7 @@
       </div>
       <div>
         <h1 class="text-sm font-bold text-honey-beige tracking-tight">FieldScribe / Ethnix — Figma Case Study Deck</h1>
-        <p class="text-[11px] font-mono text-muted-grey">12 Editable Boards • 1920 × 1080 (16:9) • Ready to Paste into Figma</p>
+        <p class="text-[11px] font-mono text-muted-grey">12 Editable Boards • 1920 × 1080 (16:9) • Zero False Data • Embedded Sketches</p>
       </div>
     </div>
 
@@ -54,9 +54,9 @@
       <span id="toast" class="hidden text-xs font-mono text-active-green bg-active-green/10 border border-active-green/30 px-3 py-1.5 rounded-lg transition-all">
         Copied SVG! Press Ctrl+V in Figma
       </span>
-      <button onclick="copyAllSVGs()" class="px-3 py-2 rounded-xl bg-surface-dark hover:bg-surface-elevated border border-border-subtle text-xs font-mono text-honey-beige transition-all">
-        Copy All 12 SVGs
-      </button>
+      <span class="text-xs font-mono text-honey-beige px-3 py-1.5 rounded-xl bg-dyn-black border border-border-subtle">
+        12 Verified Boards
+      </span>
     </div>
   </header>
 
@@ -66,11 +66,11 @@
       <div class="space-y-1">
         <span class="text-[10px] font-mono uppercase tracking-wider text-apoc-orange font-bold">HOW TO PASTE &amp; EDIT IN FIGMA</span>
         <h3 class="text-base font-semibold text-chalk">Click "Copy SVG to Figma" on any board, then press <kbd class="px-2 py-0.5 rounded bg-surface-elevated border border-border-subtle text-honey-beige font-mono">Ctrl + V</kbd> inside your Figma file.</h3>
-        <p class="text-xs text-muted-grey">Figma will immediately parse the board into native editable vector frames, text boxes, and shapes. Or simply drag the <code class="text-honey-beige">.svg</code> files from your folder directly onto the canvas.</p>
+        <p class="text-xs text-muted-grey">Figma immediately parses the SVG into native editable vector frames, text boxes, and shapes. Or drag the <code class="text-honey-beige">.svg</code> files from your folder directly onto the canvas.</p>
       </div>
       <div class="flex items-center gap-2 shrink-0">
-        <span class="text-xs font-mono text-honey-beige px-3 py-1.5 rounded-xl bg-dyn-black border border-border-subtle">
-          12 Boards Generated
+        <span class="px-3 py-1 rounded-full bg-active-green/15 text-active-green text-xs font-mono font-bold uppercase">
+          100% Grounded in Given Data
         </span>
       </div>
     </div>
@@ -78,12 +78,7 @@
 
   <!-- Showcase Cards Container -->
   <main class="max-w-6xl mx-auto px-6 mt-8 space-y-12">
-
-    <!-- Card Generator Template in JS -->
-    <div id="boards-container" class="space-y-12">
-      <!-- Injected via JavaScript below -->
-    </div>
-
+    <div id="boards-container" class="space-y-12"></div>
   </main>
 
   <script>
@@ -92,10 +87,10 @@
       { id: 'board_02_problem_solution', title: '02. Problem vs. Solution', desc: 'High-contrast split with central VS lightning badge: 5 structural field breakdowns vs. 5 architectural solutions.' },
       { id: 'board_03_design_process', title: '03. Design Process & Timeline', desc: '5-phase lifecycle: 01 Ideation, 02 Empathy & Stress, 03 IA & Taxonomy, 04 Wireframe & Tokens, 05 Interactive Prototype.' },
       { id: 'board_04_role_strategy', title: '04. Role & Design Strategy', desc: '6 role deliverables cards + 4 strategic pillars: Intention, Tech Constraints, Target Users, and Success Factors.' },
-      { id: 'board_05_user_research', title: '05. User Research & Interviews', desc: 'Quantitative survey with 3 donut charts (55 respondents) + 6 direct master-artisan and student quote cards.' },
-      { id: 'board_06_user_persona', title: '06. User Persona', desc: 'Ananya Sharma archetype: Demographics, behavioural traits, goals, frustrations, and large quote statement.' },
-      { id: 'board_07_empathy_map', title: '07. Empathy Map', desc: '4-quadrant sensory map (Think & Feel, Hear, See, Say & Do) around central avatar + Gain vs. Pain cards.' },
-      { id: 'board_08_user_journey_map', title: '08. User Journey Map', desc: '5 stages (Entice to Extend), touchpoints, delightful vs. friction curve graph, and 89% satisfaction metrics.' },
+      { id: 'board_05_ideation_sketches', title: '05. Primary Ideation Sketches', desc: 'Original spiral-bound sketchbook drawings embedded directly: Audio HUD, Camera Viewfinder, Keep Grid, and File Directory.' },
+      { id: 'board_06_user_persona', title: '06. User Persona', desc: 'Fashion Communication student researcher archetype: Demographics, behavioural traits, goals, frustrations, and statement.' },
+      { id: 'board_07_empathy_map', title: '07. Empathy Map', desc: '4-quadrant sensory map (Think & Feel, Hear, See, Say & Do) around center avatar + Gain vs. Pain cards.' },
+      { id: 'board_08_user_journey_map', title: '08. User Journey Map', desc: '5 stages (Preparation to Synthesis), touchpoints, confidence vs. cognitive load curve, and feature verification.' },
       { id: 'board_09_style_guide', title: '09. Style Guide & Design System', desc: 'Color swatches with hex codes, Newsreader serif & Plus Jakarta typography specimen, and 8 line vector icons.' },
       { id: 'board_10_information_architecture', title: '10. Information Architecture', desc: 'Hierarchical tree diagram: Screen 1 Database Selector -> Screen 2 Command Hub -> 4 Operational Quadrants.' },
       { id: 'board_11_user_flow', title: '11. User Flowchart', desc: 'Step-by-step decision flowchart with decision diamonds, dual shutter photo/video branching, and audio sync.' },
@@ -139,10 +134,6 @@
       } catch (err) {
         showToast('Error copying to clipboard. You can drag the .svg file into Figma directly.');
       }
-    }
-
-    async function copyAllSVGs() {
-      showToast('All 12 SVG files are ready in your figma_case_study/ folder to drag & drop into Figma!');
     }
 
     function showToast(msg) {

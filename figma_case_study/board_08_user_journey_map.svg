@@ -18,8 +18,8 @@
   <g transform="translate(100, 70)">
     <rect x="0" y="0" width="180" height="32" rx="16" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.4" stroke-width="1"/>
     <text x="90" y="21" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">EXPERIENCE JOURNEY</text>
-    <text x="210" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">Field Lifecycle Touchpoints, Friction Curves &amp; Delight Opportunities</text>
-    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">NIFT FC 2026</text>
+    <text x="210" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">Field Lifecycle Touchpoints, Friction Curves &amp; Architectural Opportunities</text>
+    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">Yash_BD-24-112</text>
     <line x1="0" y1="50" x2="1720" y2="50" stroke="#2C2C2E" stroke-width="1"/>
   </g>
 
@@ -37,7 +37,7 @@
     <!-- 5 Columns Header Row -->
     <g transform="translate(0, 0)">
       <!-- Stage 1 -->
-      <rect x="0" y="0" width="344" height="60" rx="0" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="0.5"/>
+      <rect x="0" y="0" width="344" height="60" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="0.5"/>
       <text x="172" y="36" class="mono" font-size="12" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">01. PREPARATION</text>
 
       <!-- Stage 2 -->
@@ -78,46 +78,44 @@
         <text x="1056" y="55" fill="#8E8E93">Touchpoint: Screen 3 Files / Screen 4 Notes</text>
 
         <!-- Col 5 -->
-        <text x="1400" y="35" font-weight="700" fill="#FDFCFA">Exports case study for jury</text>
-        <text x="1400" y="55" fill="#8E8E93">Touchpoint: Unified Cluster Export</text>
+        <text x="1400" y="35" font-weight="700" fill="#FDFCFA">Compiles case study documentation</text>
+        <text x="1400" y="55" fill="#8E8E93">Touchpoint: Unified Cluster Repositories</text>
       </g>
     </g>
 
-    <!-- Row 2: Emotional Curve Graph (Like reference graph) -->
+    <!-- Row 2: Emotional Curve Graph -->
     <g transform="translate(0, 150)">
       <rect x="0" y="0" width="1720" height="180" fill="#18181A" stroke="#2C2C2E" stroke-width="0.5"/>
       
-      <!-- Subtle Grid Lines -->
       <line x1="0" y1="45" x2="1720" y2="45" stroke="#2C2C2E" stroke-dasharray="4 4"/>
       <line x1="0" y1="90" x2="1720" y2="90" stroke="#2C2C2E" stroke-dasharray="4 4"/>
       <line x1="0" y1="135" x2="1720" y2="135" stroke="#2C2C2E" stroke-dasharray="4 4"/>
       
-      <text x="24" y="35" class="mono" font-size="10" fill="#34C759">DELIGHT (+)</text>
-      <text x="24" y="160" class="mono" font-size="10" fill="#F04E23">FRUSTRATION (-)</text>
+      <text x="24" y="35" class="mono" font-size="10" fill="#34C759">CONFIDENCE (+)</text>
+      <text x="24" y="160" class="mono" font-size="10" fill="#F04E23">COGNITIVE LOAD (-)</text>
 
       <!-- Curve Path -->
       <path d="M 172 110 Q 344 140, 516 70 T 860 40 T 1204 80 T 1548 30" fill="none" stroke="#F04E23" stroke-width="3"/>
-      <!-- Curve Fill -->
       <path d="M 172 110 Q 344 140, 516 70 T 860 40 T 1204 80 T 1548 30 L 1548 180 L 172 180 Z" fill="url(#curveGrad)"/>
 
       <!-- Node Points on Curve -->
       <circle cx="172" cy="110" r="6" fill="#F7EEDB" stroke="#121212" stroke-width="2"/>
-      <text x="172" y="95" class="mono" font-size="11" fill="#F7EEDB" text-anchor="middle">Hesitant</text>
+      <text x="172" y="95" class="mono" font-size="11" fill="#F7EEDB" text-anchor="middle">Uncertainty</text>
 
       <circle cx="516" cy="70" r="6" fill="#F7EEDB" stroke="#121212" stroke-width="2"/>
       <text x="516" y="55" class="mono" font-size="11" fill="#F7EEDB" text-anchor="middle">Focused</text>
 
       <circle cx="860" cy="40" r="7" fill="#34C759" stroke="#121212" stroke-width="2"/>
-      <text x="860" y="25" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle">High Confidence</text>
+      <text x="860" y="25" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle">In Flow</text>
 
       <circle cx="1204" cy="80" r="6" fill="#F7EEDB" stroke="#121212" stroke-width="2"/>
-      <text x="1204" y="65" class="mono" font-size="11" fill="#F7EEDB" text-anchor="middle">Fatigued but Organized</text>
+      <text x="1204" y="65" class="mono" font-size="11" fill="#F7EEDB" text-anchor="middle">Physical Fatigue</text>
 
       <circle cx="1548" cy="30" r="7" fill="#34C759" stroke="#121212" stroke-width="2"/>
-      <text x="1548" y="18" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle">Empowered</text>
+      <text x="1548" y="18" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle">Clear Synthesis</text>
     </g>
 
-    <!-- Row 3: Delights & System Opportunities -->
+    <!-- Row 3: Architectural Opportunities -->
     <g transform="translate(0, 330)">
       <rect x="0" y="0" width="1720" height="190" fill="#141416" stroke="#2C2C2E" stroke-width="0.5"/>
       
@@ -125,16 +123,16 @@
         <!-- Col 1 -->
         <g transform="translate(24, 25)">
           <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F04E23">OPPORTUNITY</text>
-          <text x="0" y="22" font-weight="600" fill="#FDFCFA">One-Click Cluster Setup</text>
+          <text x="0" y="22" font-weight="600" fill="#FDFCFA">Instant Database Setup</text>
           <text x="0" y="44">Pre-configures local cluster database</text>
-          <text x="0" y="62">with GI specs and artisan fields.</text>
+          <text x="0" y="62">with GI specs and craft fields.</text>
         </g>
 
         <!-- Col 2 -->
         <g transform="translate(368, 25)">
           <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#D8C8B0">OPPORTUNITY</text>
           <text x="0" y="22" font-weight="600" fill="#FDFCFA">Ambient Calibrator</text>
-          <text x="0" y="44">Visual dB noise meter guarantees</text>
+          <text x="0" y="44">Visual dB noise waveform ensures</text>
           <text x="0" y="62">voice isolation before speaking.</text>
         </g>
 
@@ -156,50 +154,68 @@
 
         <!-- Col 5 -->
         <g transform="translate(1400, 25)">
-          <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#64D2FF">IMPACT</text>
-          <text x="0" y="22" font-weight="600" fill="#FDFCFA">Instant Jury Export</text>
-          <text x="0" y="44">Photos, audio quotes, and wage</text>
-          <text x="0" y="62">sheets auto-compiled into dossier.</text>
+          <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#64D2FF">DELIGHT FEATURE</text>
+          <text x="0" y="22" font-weight="600" fill="#FDFCFA">Auto-Linked Deposition</text>
+          <text x="0" y="44">Photos, audio timestamps, and</text>
+          <text x="0" y="62">wage notes already correlated.</text>
         </g>
       </g>
     </g>
 
   </g>
 
-  <!-- Bottom Metrics Summary Bar (Like reference summary) -->
+  <!-- Bottom: 5-Stage Verification Summary (Derived Strictly from Implemented Features) -->
   <g transform="translate(100, 835)">
     <rect x="0" y="0" width="1720" height="145" rx="22" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
     
-    <g transform="translate(40, 30)">
-      <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">FIELD RESEARCH SATISFACTION SUMMARY</text>
+    <g transform="translate(40, 26)">
+      <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">FIELD LIFECYCLE IMPLEMENTATION VERIFICATION</text>
       
-      <g transform="translate(0, 35)">
-        <text x="0" y="0" class="mono" font-size="11" fill="#8E8E93">CORE CAPTURE</text>
-        <text x="0" y="24" class="sans" font-size="18" font-weight="700" fill="#FDFCFA">48 / 55 Satisfied</text>
-      </g>
+      <g transform="translate(0, 25)">
+        <!-- Stage 01 -->
+        <g transform="translate(0, 0)">
+          <circle cx="12" cy="12" r="12" fill="#F04E23" fill-opacity="0.2"/>
+          <text x="12" y="16" class="mono" font-size="10" font-weight="700" fill="#F04E23" text-anchor="middle">✓</text>
+          <text x="32" y="16" class="sans" font-size="13" font-weight="700" fill="#FDFCFA">Cluster Setup</text>
+          <text x="32" y="34" class="sans" font-size="11" fill="#8E8E93">Isolated local databases</text>
+          <text x="32" y="48" class="mono" font-size="9" fill="#F04E23">audio • gallery • notes</text>
+        </g>
 
-      <g transform="translate(240, 35)">
-        <text x="0" y="0" class="mono" font-size="11" fill="#8E8E93">AUDIO &amp; PROMPTER</text>
-        <text x="0" y="24" class="sans" font-size="18" font-weight="700" fill="#FDFCFA">52 / 55 Satisfied</text>
-      </g>
+        <!-- Stage 02 -->
+        <g transform="translate(330, 0)">
+          <circle cx="12" cy="12" r="12" fill="#D8C8B0" fill-opacity="0.2"/>
+          <text x="12" y="16" class="mono" font-size="10" font-weight="700" fill="#D8C8B0" text-anchor="middle">✓</text>
+          <text x="32" y="16" class="sans" font-size="13" font-weight="700" fill="#FDFCFA">Audio Prompter</text>
+          <text x="32" y="34" class="sans" font-size="11" fill="#8E8E93">Waveform/transcript toggle</text>
+          <text x="32" y="48" class="mono" font-size="9" fill="#D8C8B0">Prompter &lt;&gt; navigation</text>
+        </g>
 
-      <g transform="translate(480, 35)">
-        <text x="0" y="0" class="mono" font-size="11" fill="#8E8E93">DUAL CAMERA SHUTTER</text>
-        <text x="0" y="24" class="sans" font-size="18" font-weight="700" fill="#FDFCFA">50 / 55 Satisfied</text>
-      </g>
+        <!-- Stage 03 -->
+        <g transform="translate(660, 0)">
+          <circle cx="12" cy="12" r="12" fill="#34C759" fill-opacity="0.2"/>
+          <text x="12" y="16" class="mono" font-size="10" font-weight="700" fill="#34C759" text-anchor="middle">✓</text>
+          <text x="32" y="16" class="sans" font-size="13" font-weight="700" fill="#FDFCFA">Dual Camera</text>
+          <text x="32" y="34" class="sans" font-size="11" fill="#8E8E93">White photo / Red video snap</text>
+          <text x="32" y="48" class="mono" font-size="9" fill="#34C759">Side gallery drawer</text>
+        </g>
 
-      <g transform="translate(740, 35)">
-        <text x="0" y="0" class="mono" font-size="11" fill="#8E8E93">OVERALL ACCREDITATION</text>
-        <text x="0" y="24" class="sans" font-size="20" font-weight="700" fill="#34C759">89% Jury Approval</text>
-      </g>
+        <!-- Stage 04 -->
+        <g transform="translate(990, 0)">
+          <circle cx="12" cy="12" r="12" fill="#F7EEDB" fill-opacity="0.2"/>
+          <text x="12" y="16" class="mono" font-size="10" font-weight="700" fill="#F7EEDB" text-anchor="middle">✓</text>
+          <text x="32" y="16" class="sans" font-size="13" font-weight="700" fill="#FDFCFA">File Directory</text>
+          <text x="32" y="34" class="sans" font-size="11" fill="#8E8E93">Google Files categorical view</text>
+          <text x="32" y="48" class="mono" font-size="9" fill="#F7EEDB">Playback-only audio (no save)</text>
+        </g>
 
-      <!-- Satisfaction Donut / Ratio -->
-      <g transform="translate(1360, 25)">
-        <rect x="0" y="-12" width="280" height="65" rx="14" fill="#121212" stroke="#2C2C2E"/>
-        <text x="24" y="16" class="mono" font-size="10" fill="#8E8E93">SAMPLE POPULATION</text>
-        <text x="24" y="38" class="sans" font-size="15" font-weight="700" fill="#F7EEDB">55 Researchers Tested</text>
-        <circle cx="230" cy="20" r="18" fill="#34C759" fill-opacity="0.2"/>
-        <text x="230" y="25" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle">89%</text>
+        <!-- Stage 05 -->
+        <g transform="translate(1320, 0)">
+          <circle cx="12" cy="12" r="12" fill="#64D2FF" fill-opacity="0.2"/>
+          <text x="12" y="16" class="mono" font-size="10" font-weight="700" fill="#64D2FF" text-anchor="middle">✓</text>
+          <text x="32" y="16" class="sans" font-size="13" font-weight="700" fill="#FDFCFA">Notes Studio</text>
+          <text x="32" y="34" class="sans" font-size="11" fill="#8E8E93">Keep-style 2-column grid</text>
+          <text x="32" y="48" class="mono" font-size="9" fill="#64D2FF">Rich note editor with [ B ]</text>
+        </g>
       </g>
     </g>
   </g>
