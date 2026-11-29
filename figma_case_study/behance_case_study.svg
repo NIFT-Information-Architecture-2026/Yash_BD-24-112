@@ -1,0 +1,1110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 11400" width="1920" height="11400">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap');
+      .serif { font-family: 'Newsreader', serif; }
+      .sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .mono { font-family: 'Space Mono', monospace; }
+      .card { fill: #151518; stroke: #26262B; stroke-width: 1.5; rx: 24; }
+      .card-subtle { fill: #111113; stroke: #1E1E22; stroke-width: 1; rx: 18; }
+      .glass-pill { fill: #1E1E22; stroke: #323238; stroke-width: 1; rx: 16; }
+    </style>
+    <linearGradient id="heroGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F04E23" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#F7EEDB" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="phoneBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A1A1E"/>
+      <stop offset="100%" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <linearGradient id="orangeAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F04E23"/>
+      <stop offset="100%" stop-color="#FF7A00"/>
+    </linearGradient>
+    <filter id="phoneShadow" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="28" stdDeviation="36" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+    <filter id="subtleGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#F04E23" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Background Canvas -->
+  <rect width="1920" height="11400" fill="#0C0C0E"/>
+
+  <!-- Subtle Ambient Glow Orbs -->
+  <circle cx="200" cy="600" r="450" fill="url(#heroGlow)"/>
+  <circle cx="1700" cy="2400" r="550" fill="url(#heroGlow)"/>
+  <circle cx="300" cy="5400" r="600" fill="url(#heroGlow)"/>
+  <circle cx="1600" cy="9800" r="700" fill="url(#heroGlow)"/>
+
+
+  <!-- =================================================================== -->
+  <!-- SECTION 01: HERO & OVERVIEW (Y: 0 - 1050)                           -->
+  <!-- =================================================================== -->
+  <g id="sec_01_hero" transform="translate(0, 0)">
+    <!-- Top Metadata Header -->
+    <g transform="translate(120, 80)">
+      <rect x="0" y="0" width="220" height="34" rx="17" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.5"/>
+      <text x="110" y="22" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">// 01.0 CASE STUDY</text>
+      <text x="250" y="22" class="sans" font-size="14" font-weight="600" fill="#8E8E93">NIFT Hyderabad • Fashion Communication 2026</text>
+      <text x="1680" y="22" class="mono" font-size="13" fill="#D8C8B0" text-anchor="end">Yash_BD-24-112</text>
+      <line x1="0" y1="55" x2="1680" y2="55" stroke="#1E1E24" stroke-width="1"/>
+    </g>
+
+    <!-- Main Title & Tagline -->
+    <g transform="translate(120, 200)">
+      <text x="0" y="30" class="mono" font-size="14" font-weight="700" fill="#F04E23" letter-spacing="3">CRAFT RESEARCH &amp; DOCUMENTATION SYSTEM</text>
+      <text x="0" y="125" class="serif" font-size="96" font-style="italic" fill="#F7EEDB" font-weight="300">FieldScribe <tspan class="sans" font-size="72" font-style="normal" font-weight="300" fill="#FDFCFA">/ Ethnix</tspan></text>
+      <text x="0" y="180" class="serif" font-size="32" font-style="italic" fill="#D8C8B0">The Dual-Track Exploratory Fieldwork &amp; Ethnography Companion</text>
+      <p class="sans" font-size="16" fill="#A1A1A6" width="700">
+        <text x="0" y="235" class="sans" font-size="16" fill="#A1A1A6">Bridging the gap between the <tspan fill="#F7EEDB" font-weight="700">poetic, intangible narratives</tspan> of master-artisans</text>
+        <text x="0" y="262" class="sans" font-size="16" fill="#A1A1A6">and the <tspan fill="#F7EEDB" font-weight="700">empirical, quantitative metrics</tspan> of craft production.</text>
+        <text x="0" y="289" class="sans" font-size="16" fill="#A1A1A6">Engineered for high-mobility, noisy rural weaving environments with zero loss.</text>
+      </p>
+
+      <!-- Pill Badges -->
+      <g transform="translate(0, 340)">
+        <rect x="0" y="0" width="170" height="42" rx="21" class="glass-pill"/>
+        <text x="85" y="26" class="mono" font-size="11" font-weight="700" fill="#FDFCFA" text-anchor="middle">Standalone Offline</text>
+
+        <rect x="185" y="0" width="180" height="42" rx="21" class="glass-pill"/>
+        <text x="275" y="26" class="mono" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">4-Quadrant Hub</text>
+
+        <rect x="380" y="0" width="190" height="42" rx="21" class="glass-pill"/>
+        <text x="475" y="26" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle">Pochampally Ikat Site</text>
+      </g>
+
+      <!-- Overview Cards Split -->
+      <g transform="translate(0, 420)">
+        <rect x="0" y="0" width="370" height="260" rx="22" class="card"/>
+        <text x="30" y="45" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">PROJECT SCOPE</text>
+        <text x="30" y="80" class="serif" font-size="22" font-style="italic" fill="#F7EEDB">Dual-Track Architecture</text>
+        <text x="30" y="115" class="sans" font-size="13" fill="#8E8E93">
+          <tspan x="30" dy="0">Replaces chaotic paper notes,</tspan>
+          <tspan x="30" dy="22">voice memos, and unorganized</tspan>
+          <tspan x="30" dy="22">phone galleries with an isolated</tspan>
+          <tspan x="30" dy="22">local craft database repository.</tspan>
+        </text>
+        <line x1="30" y1="210" x2="340" y2="210" stroke="#26262B"/>
+        <text x="30" y="235" class="mono" font-size="11" fill="#D8C8B0">Lead: Yash (BD-24-112)</text>
+
+        <rect x="400" y="0" width="370" height="260" rx="22" class="card"/>
+        <text x="30" y="45" class="mono" font-size="10" font-weight="700" fill="#34C759" letter-spacing="2">THE FIELD PROBLEM</text>
+        <text x="30" y="80" class="serif" font-size="22" font-style="italic" fill="#F7EEDB">The Triage Breakdown</text>
+        <text x="30" y="115" class="sans" font-size="13" fill="#8E8E93">
+          <tspan x="30" dy="0">Connecting photo #247 to</tspan>
+          <tspan x="30" dy="22">audio timestamp #12 days later</tspan>
+          <tspan x="30" dy="22">causes massive data loss and</tspan>
+          <tspan x="30" dy="22">severe post-fieldwork burnout.</tspan>
+        </text>
+        <line x1="30" y1="210" x2="340" y2="210" stroke="#26262B"/>
+        <text x="30" y="235" class="mono" font-size="11" fill="#34C759">Solution: Point-of-Capture Sync</text>
+      </g>
+    </g>
+
+    <!-- Right Hero: Floating Angled Phone Mockups -->
+    <g transform="translate(980, 180)">
+      <!-- Angled Phone 1: Screen 2 Command Hub -->
+      <g transform="translate(80, 40) rotate(-6)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="380" height="740" rx="42" fill="url(#phoneBody)" stroke="#3A3A40" stroke-width="4"/>
+        <rect x="10" y="10" width="360" height="720" rx="34" fill="#121212"/>
+        <!-- Dynamic Island -->
+        <rect x="120" y="20" width="120" height="22" rx="11" fill="#1C1C1E"/>
+        <!-- Hub Screen Content -->
+        <g transform="translate(28, 65)">
+          <rect x="0" y="0" width="304" height="52" rx="14" fill="#1C1C1E" stroke="#F04E23" stroke-width="1"/>
+          <text x="16" y="24" class="mono" font-size="9" font-weight="700" fill="#F04E23">POCHAMPALLY IKAT</text>
+          <text x="16" y="40" class="sans" font-size="9" fill="#8E8E93">Offline Local • Indic Engine</text>
+
+          <g transform="translate(0, 70)">
+            <rect x="0" y="0" width="144" height="200" rx="16" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <text x="16" y="40" class="mono" font-size="11" font-weight="700" fill="#F7EEDB">VISUAL</text>
+            <text x="16" y="58" class="mono" font-size="11" font-weight="700" fill="#F7EEDB">BANK</text>
+            <text x="16" y="180" class="mono" font-size="8" fill="#F04E23">gallery.ikat</text>
+
+            <rect x="160" y="0" width="144" height="200" rx="16" fill="#1C1C1E" stroke="#F04E23" stroke-width="1.5"/>
+            <text x="176" y="40" class="mono" font-size="11" font-weight="700" fill="#F04E23">AUDIO</text>
+            <text x="176" y="58" class="mono" font-size="11" font-weight="700" fill="#F04E23">HUD</text>
+            <text x="176" y="180" class="mono" font-size="8" fill="#F7EEDB">audio.ikat</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- Angled Phone 2: Screen 2-A Audio Recorder (Overlapping Front) -->
+      <g transform="translate(380, 110) rotate(4)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="380" height="740" rx="42" fill="url(#phoneBody)" stroke="#F04E23" stroke-width="3"/>
+        <rect x="10" y="10" width="360" height="720" rx="34" fill="#121212"/>
+        <rect x="120" y="20" width="120" height="22" rx="11" fill="#1C1C1E"/>
+
+        <g transform="translate(28, 65)">
+          <text x="0" y="18" class="mono" font-size="11" fill="#8E8E93">‹ Hub</text>
+          <text x="152" y="18" class="mono" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">audio.ikat</text>
+          <text x="152" y="65" class="mono" font-size="34" font-weight="700" fill="#F7EEDB" text-anchor="middle">04:32</text>
+          
+          <!-- Waveform Display -->
+          <rect x="0" y="85" width="304" height="150" rx="18" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <g transform="translate(24, 160)">
+            <line x1="0" y1="-25" x2="0" y2="25" stroke="#F04E23" stroke-width="4" stroke-linecap="round"/>
+            <line x1="16" y1="-12" x2="16" y2="12" stroke="#F7EEDB" stroke-width="4" stroke-linecap="round"/>
+            <line x1="32" y1="-40" x2="32" y2="40" stroke="#F04E23" stroke-width="4" stroke-linecap="round"/>
+            <line x1="48" y1="-55" x2="48" y2="55" stroke="#F04E23" stroke-width="4" stroke-linecap="round"/>
+            <line x1="64" y1="-20" x2="64" y2="20" stroke="#F7EEDB" stroke-width="4" stroke-linecap="round"/>
+            <line x1="80" y1="-45" x2="80" y2="45" stroke="#F04E23" stroke-width="4" stroke-linecap="round"/>
+            <line x1="96" y1="-60" x2="96" y2="60" stroke="#F04E23" stroke-width="4" stroke-linecap="round"/>
+            <line x1="112" y1="-30" x2="112" y2="30" stroke="#F7EEDB" stroke-width="4" stroke-linecap="round"/>
+            <line x1="128" y1="-50" x2="128" y2="50" stroke="#F04E23" stroke-width="4" stroke-linecap="round"/>
+            <line x1="144" y1="-15" x2="144" y2="15" stroke="#F7EEDB" stroke-width="4" stroke-linecap="round"/>
+            <line x1="160" y1="-55" x2="160" y2="55" stroke="#F04E23" stroke-width="4" stroke-linecap="round"/>
+            <line x1="176" y1="-35" x2="176" y2="35" stroke="#F04E23" stroke-width="4" stroke-linecap="round"/>
+            <line x1="192" y1="-15" x2="192" y2="15" stroke="#F7EEDB" stroke-width="4" stroke-linecap="round"/>
+            <line x1="208" y1="-45" x2="208" y2="45" stroke="#F04E23" stroke-width="4" stroke-linecap="round"/>
+            <line x1="224" y1="-25" x2="224" y2="25" stroke="#F7EEDB" stroke-width="4" stroke-linecap="round"/>
+            <line x1="240" y1="-50" x2="240" y2="50" stroke="#F04E23" stroke-width="4" stroke-linecap="round"/>
+          </g>
+
+          <!-- Prompter Card with < > -->
+          <rect x="0" y="250" width="304" height="85" rx="16" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <text x="16" y="275" class="mono" font-size="9" fill="#F04E23">PROMPTER 02 / 06</text>
+          <text x="16" y="300" class="serif" font-size="13" font-style="italic" fill="#F7EEDB">"Ask about the rubber binding tension"</text>
+          <circle cx="255" cy="295" r="12" fill="#2C2C2E"/>
+          <text x="255" y="299" class="mono" font-size="10" fill="#F7EEDB" text-anchor="middle">&lt;</text>
+          <circle cx="282" cy="295" r="12" fill="#2C2C2E"/>
+          <text x="282" y="299" class="mono" font-size="10" fill="#F7EEDB" text-anchor="middle">&gt;</text>
+
+          <!-- Lower Control Buttons -->
+          <g transform="translate(0, 360)">
+            <circle cx="45" cy="35" r="24" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <circle cx="152" cy="35" r="32" fill="#F7EEDB"/>
+            <rect x="146" y="24" width="4" height="22" rx="2" fill="#121212"/>
+            <rect x="154" y="24" width="4" height="22" rx="2" fill="#121212"/>
+            <circle cx="259" cy="35" r="24" fill="#1C1C1E" stroke="#2C2C2E"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- =================================================================== -->
+  <!-- SECTION 02: THE FIELD PROBLEM VS THE ARCHITECTURAL SOLUTION (Y: 1050) -->
+  <!-- =================================================================== -->
+  <g id="sec_02_problem_solution" transform="translate(0, 1050)">
+    <line x1="120" y1="0" x2="1800" y2="0" stroke="#1E1E24" stroke-width="1"/>
+    
+    <g transform="translate(120, 80)">
+      <rect x="0" y="0" width="180" height="34" rx="17" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.5"/>
+      <text x="90" y="22" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">// 02.0 CONTRAST</text>
+      <text x="0" y="90" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">The Problem vs. The Architectural Solution</text>
+      <text x="0" y="125" class="sans" font-size="16" fill="#8E8E93">How FieldScribe transforms chaotic field fragmentation into structured, loss-free documentation.</text>
+    </g>
+
+    <!-- Split Cards Container -->
+    <g transform="translate(120, 260)">
+      <!-- Left: Problem Card -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="790" height="540" rx="28" fill="#141417" stroke="#24242A" stroke-width="1.5"/>
+        <rect x="36" y="36" width="120" height="30" rx="15" fill="#F04E23" fill-opacity="0.15"/>
+        <text x="96" y="56" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">PROBLEM</text>
+
+        <text x="36" y="110" class="serif" font-size="30" font-style="italic" fill="#F7EEDB">Multi-Source Fieldwork Fragmentation</text>
+        <text x="36" y="140" class="sans" font-size="14" fill="#8E8E93">The chaotic disconnect experienced by design researchers during rural craft immersion.</text>
+
+        <g transform="translate(36, 180)" class="sans" font-size="14" fill="#E5E5EA">
+          <g transform="translate(0, 0)">
+            <circle cx="12" cy="12" r="12" fill="#F04E23" fill-opacity="0.15"/>
+            <line x1="8" y1="8" x2="16" y2="16" stroke="#F04E23" stroke-width="2"/>
+            <line x1="16" y1="8" x2="8" y2="16" stroke="#F04E23" stroke-width="2"/>
+            <text x="36" y="17" font-weight="600" fill="#FDFCFA">Fragmented, Orphaned Media</text>
+            <text x="36" y="38" font-size="12" fill="#8E8E93">Audio recorded on phone, sketches in loose diaries, 400 unlabeled craft photos.</text>
+          </g>
+
+          <g transform="translate(0, 65)">
+            <circle cx="12" cy="12" r="12" fill="#F04E23" fill-opacity="0.15"/>
+            <line x1="8" y1="8" x2="16" y2="16" stroke="#F04E23" stroke-width="2"/>
+            <line x1="16" y1="8" x2="8" y2="16" stroke="#F04E23" stroke-width="2"/>
+            <text x="36" y="17" font-weight="600" fill="#FDFCFA">The "Unsaid &amp; Ambient" Blindspot</text>
+            <text x="36" y="38" font-size="12" fill="#8E8E93">Pit-loom rhythmic clatter (>85 dB), artisan gestures, and lighting are completely lost.</text>
+          </g>
+
+          <g transform="translate(0, 130)">
+            <circle cx="12" cy="12" r="12" fill="#F04E23" fill-opacity="0.15"/>
+            <line x1="8" y1="8" x2="16" y2="16" stroke="#F04E23" stroke-width="2"/>
+            <line x1="16" y1="8" x2="8" y2="16" stroke="#F04E23" stroke-width="2"/>
+            <text x="36" y="17" font-weight="600" fill="#FDFCFA">Audio Terminates on Camera Snap</text>
+            <text x="36" y="38" font-size="12" fill="#8E8E93">Switching apps kills active recordings, producing 40 tiny disconnected audio fragments.</text>
+          </g>
+
+          <g transform="translate(0, 195)">
+            <circle cx="12" cy="12" r="12" fill="#F04E23" fill-opacity="0.15"/>
+            <line x1="8" y1="8" x2="16" y2="16" stroke="#F04E23" stroke-width="2"/>
+            <line x1="16" y1="8" x2="8" y2="16" stroke="#F04E23" stroke-width="2"/>
+            <text x="36" y="17" font-weight="600" fill="#FDFCFA">Zero Cloud Reception &amp; High Sun Glare</text>
+            <text x="36" y="38" font-size="12" fill="#8E8E93">Cloud tools crash without 4G; low-contrast designs are invisible under village sun.</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- Center VS Badge -->
+      <g transform="translate(815, 230)">
+        <circle cx="45" cy="45" r="45" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="2"/>
+        <path d="M45 20l-12 28h14l-6 26 22-34h-14l6-20z" fill="#F04E23"/>
+      </g>
+
+      <!-- Right: Solution Card -->
+      <g transform="translate(930, 0)">
+        <rect x="0" y="0" width="790" height="540" rx="28" fill="#141417" stroke="#24242A" stroke-width="1.5"/>
+        <rect x="36" y="36" width="120" height="30" rx="15" fill="#34C759" fill-opacity="0.15"/>
+        <text x="96" y="56" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle" letter-spacing="2">SOLUTION</text>
+
+        <text x="36" y="110" class="serif" font-size="30" font-style="italic" fill="#F7EEDB">The FieldScribe Companion</text>
+        <text x="36" y="140" class="sans" font-size="14" fill="#8E8E93">Standalone offline architecture binding media and notes at point-of-capture.</text>
+
+        <g transform="translate(36, 180)" class="sans" font-size="14" fill="#E5E5EA">
+          <g transform="translate(0, 0)">
+            <circle cx="12" cy="12" r="12" fill="#34C759" fill-opacity="0.15"/>
+            <polyline points="7 12 11 16 17 8" stroke="#34C759" stroke-width="2" fill="none"/>
+            <text x="36" y="17" font-weight="600" fill="#FDFCFA">4-Quadrant Hub (Zero Deep-Nesting)</text>
+            <text x="36" y="38" font-size="12" fill="#8E8E93">Single-tap access to Visual Bank, Audio Prompter, Files, and Notes.</text>
+          </g>
+
+          <g transform="translate(0, 65)">
+            <circle cx="12" cy="12" r="12" fill="#34C759" fill-opacity="0.15"/>
+            <polyline points="7 12 11 16 17 8" stroke="#34C759" stroke-width="2" fill="none"/>
+            <text x="36" y="17" font-weight="600" fill="#FDFCFA">Seamless Jump-to-Camera &amp; Return</text>
+            <text x="36" y="38" font-size="12" fill="#8E8E93">Audio session pauses and preserves timeline while snapping macro loom photos.</text>
+          </g>
+
+          <g transform="translate(0, 130)">
+            <circle cx="12" cy="12" r="12" fill="#34C759" fill-opacity="0.15"/>
+            <polyline points="7 12 11 16 17 8" stroke="#34C759" stroke-width="2" fill="none"/>
+            <text x="36" y="17" font-weight="600" fill="#FDFCFA">Dual Camera Shutter System</text>
+            <text x="36" y="38" font-size="12" fill="#8E8E93">White circle for high-res photo snap; red square for 15-second loom rhythm video clips.</text>
+          </g>
+
+          <g transform="translate(0, 195)">
+            <circle cx="12" cy="12" r="12" fill="#34C759" fill-opacity="0.15"/>
+            <polyline points="7 12 11 16 17 8" stroke="#34C759" stroke-width="2" fill="none"/>
+            <text x="36" y="17" font-weight="600" fill="#FDFCFA">Google Files &amp; Keep Notes Architecture</text>
+            <text x="36" y="38" font-size="12" fill="#8E8E93">Strictly playback-only audio in files; live rich note editor with bolding and spreadsheets.</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- =================================================================== -->
+  <!-- SECTION 03: AUTHENTIC FIELDWORK SKETCHES & IDEATION (Y: 1950)       -->
+  <!-- =================================================================== -->
+  <g id="sec_03_sketches" transform="translate(0, 1950)">
+    <line x1="120" y1="0" x2="1800" y2="0" stroke="#1E1E24" stroke-width="1"/>
+    
+    <g transform="translate(120, 80)">
+      <rect x="0" y="0" width="220" height="34" rx="17" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.5"/>
+      <text x="110" y="22" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">// 03.0 FIELD ARTIFACTS</text>
+      <text x="0" y="90" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">Primary Notebook Ideation &amp; UI Architecture Sketches</text>
+      <text x="0" y="125" class="sans" font-size="16" fill="#8E8E93">Direct scans of the original spiral-bound fieldwork sketchbook defining the core interface rules.</text>
+    </g>
+
+    <!-- 4 Tilted Sketch Display Frames with Editorial Shadows -->
+    <g transform="translate(120, 270)">
+      
+      <!-- Sketch 1: Camera & Audio HUD (Drawing 1) -->
+      <g transform="translate(0, 0) rotate(-1.5)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="390" height="600" rx="24" fill="#1C1C1F" stroke="#2C2C34" stroke-width="1.5"/>
+        <clipPath id="bClip1"><rect x="16" y="16" width="358" height="360" rx="16"/></clipPath>
+        <image href="sketches/sketch_audio_camera.jpg" x="16" y="16" width="358" height="360" preserveAspectRatio="xMidYMid slice" clip-path="url(#bClip1)"/>
+        
+        <g transform="translate(24, 400)">
+          <rect x="0" y="0" width="140" height="24" rx="12" fill="#F04E23" fill-opacity="0.15"/>
+          <text x="70" y="16" class="mono" font-size="9" font-weight="700" fill="#F04E23" text-anchor="middle">NOTEBOOK DRAWING 1</text>
+          <text x="0" y="50" class="sans" font-size="16" font-weight="700" fill="#FDFCFA">Visual Directory &amp; Audio</text>
+          <text x="0" y="75" class="sans" font-size="12" fill="#8E8E93">
+            <tspan x="0" dy="0">• 3x3 viewfinder with center shutter.</tspan>
+            <tspan x="0" dy="18">• Switch between photo and video clips.</tspan>
+            <tspan x="0" dy="18">• "Too much text on second audio directory" audit.</tspan>
+          </text>
+          <line x1="0" y1="140" x2="340" y2="140" stroke="#26262B"/>
+          <text x="0" y="165" class="mono" font-size="10" font-weight="700" fill="#F04E23">├── Screen 2-A &amp; 2-B Implemented</text>
+        </g>
+      </g>
+
+      <!-- Sketch 2: Notes Grid & Types (Drawing 2) -->
+      <g transform="translate(425, 0) rotate(1)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="390" height="600" rx="24" fill="#1C1C1F" stroke="#2C2C34" stroke-width="1.5"/>
+        <clipPath id="bClip2"><rect x="16" y="16" width="358" height="360" rx="16"/></clipPath>
+        <image href="sketches/sketch_notes_grid.jpg" x="16" y="16" width="358" height="360" preserveAspectRatio="xMidYMid slice" clip-path="url(#bClip2)"/>
+
+        <g transform="translate(24, 400)">
+          <rect x="0" y="0" width="140" height="24" rx="12" fill="#D8C8B0" fill-opacity="0.15"/>
+          <text x="70" y="16" class="mono" font-size="9" font-weight="700" fill="#D8C8B0" text-anchor="middle">NOTEBOOK DRAWING 2</text>
+          <text x="0" y="50" class="sans" font-size="16" font-weight="700" fill="#FDFCFA">Keep Grid &amp; Document Types</text>
+          <text x="0" y="75" class="sans" font-size="12" fill="#8E8E93">
+            <tspan x="0" dy="0">• 2-column Google Keep-style card grid.</tspan>
+            <tspan x="0" dy="18">• Document tabs: .xl, word.txt, and .txt.</tspan>
+            <tspan x="0" dy="18">• Floating (+) "Create New" note button.</tspan>
+          </text>
+          <line x1="0" y1="140" x2="340" y2="140" stroke="#26262B"/>
+          <text x="0" y="165" class="mono" font-size="10" font-weight="700" fill="#D8C8B0">├── Screen 4 Notes Studio Implemented</text>
+        </g>
+      </g>
+
+      <!-- Sketch 3: File Directory (Drawing 3) -->
+      <g transform="translate(850, 0) rotate(-1)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="390" height="600" rx="24" fill="#1C1C1F" stroke="#2C2C34" stroke-width="1.5"/>
+        <clipPath id="bClip3"><rect x="16" y="16" width="358" height="360" rx="16"/></clipPath>
+        <image href="sketches/sketch_file_directory.jpg" x="16" y="16" width="358" height="360" preserveAspectRatio="xMidYMid slice" clip-path="url(#bClip3)"/>
+
+        <g transform="translate(24, 400)">
+          <rect x="0" y="0" width="140" height="24" rx="12" fill="#34C759" fill-opacity="0.15"/>
+          <text x="70" y="16" class="mono" font-size="9" font-weight="700" fill="#34C759" text-anchor="middle">NOTEBOOK DRAWING 3</text>
+          <text x="0" y="50" class="sans" font-size="16" font-weight="700" fill="#FDFCFA">Sample File Directory</text>
+          <text x="0" y="75" class="sans" font-size="12" fill="#8E8E93">
+            <tspan x="0" dy="0">• "I can open all image gallery, notes</tspan>
+            <tspan x="0" dy="18">archive &amp; see the data. &amp; pdfs in folder."</tspan>
+            <tspan x="0" dy="18">• Google Files 4-category layout.</tspan>
+          </text>
+          <line x1="0" y1="140" x2="340" y2="140" stroke="#26262B"/>
+          <text x="0" y="165" class="mono" font-size="10" font-weight="700" fill="#34C759">├── Screen 3 File Directory Implemented</text>
+        </g>
+      </g>
+
+      <!-- Sketch 4: Interaction Rules (Drawing 4) -->
+      <g transform="translate(1275, 0) rotate(1.5)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="390" height="600" rx="24" fill="#1C1C1F" stroke="#2C2C34" stroke-width="1.5"/>
+        <clipPath id="bClip4"><rect x="16" y="16" width="358" height="360" rx="16"/></clipPath>
+        <image href="sketches/sketch_rules_notes.jpg" x="16" y="16" width="358" height="360" preserveAspectRatio="xMidYMid slice" clip-path="url(#bClip4)"/>
+
+        <g transform="translate(24, 400)">
+          <rect x="0" y="0" width="140" height="24" rx="12" fill="#64D2FF" fill-opacity="0.15"/>
+          <text x="70" y="16" class="mono" font-size="9" font-weight="700" fill="#64D2FF" text-anchor="middle">INTERACTION RULES</text>
+          <text x="0" y="50" class="sans" font-size="16" font-weight="700" fill="#FDFCFA">Handwritten State Rules</text>
+          <text x="0" y="75" class="sans" font-size="12" fill="#8E8E93">
+            <tspan x="0" dy="0">• "Audio: colour/motion stops when pause."</tspan>
+            <tspan x="0" dy="18">• "Snap photo leads to visual directory &amp; once done</tspan>
+            <tspan x="0" dy="18">go back to audio." Rename preview on save.</tspan>
+          </text>
+          <line x1="0" y1="140" x2="340" y2="140" stroke="#26262B"/>
+          <text x="0" y="165" class="mono" font-size="10" font-weight="700" fill="#64D2FF">├── All Interaction Rules Verified</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- =================================================================== -->
+  <!-- SECTION 04: USER PERSONA & SENSORY EMPATHY MAP (Y: 2950)            -->
+  <!-- =================================================================== -->
+  <g id="sec_04_persona_empathy" transform="translate(0, 2950)">
+    <line x1="120" y1="0" x2="1800" y2="0" stroke="#1E1E24" stroke-width="1"/>
+    
+    <g transform="translate(120, 80)">
+      <rect x="0" y="0" width="200" height="34" rx="17" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.5"/>
+      <text x="100" y="22" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">// 04.0 EMPATHY MODEL</text>
+      <text x="0" y="90" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">User Persona &amp; Field Sensory Empathy</text>
+      <text x="0" y="125" class="sans" font-size="16" fill="#8E8E93">Grounded strictly in the researcher's physical and cognitive reality in rural craft clusters.</text>
+    </g>
+
+    <!-- Side-by-Side: Persona (Left) & Empathy Map (Right) -->
+    <g transform="translate(120, 270)">
+      
+      <!-- Persona Card (Left, 750px) -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="760" height="640" rx="28" class="card"/>
+        
+        <!-- Profile Header -->
+        <g transform="translate(40, 40)">
+          <circle cx="45" cy="45" r="45" fill="#222228" stroke="#F7EEDB" stroke-width="2"/>
+          <circle cx="45" cy="35" r="18" fill="#F7EEDB"/>
+          <path d="M20 75c0-14 11-24 25-24s25 10 25 24" fill="#F7EEDB"/>
+
+          <text x="110" y="38" class="sans" font-size="24" font-weight="700" fill="#FDFCFA">Student Ethnographer</text>
+          <text x="110" y="62" class="mono" font-size="12" fill="#F04E23">Fashion Communication • NIFT Hyderabad</text>
+          <text x="110" y="80" class="sans" font-size="12" fill="#8E8E93">Primary User Archetype • Handheld Fieldwork in Pochampally</text>
+        </g>
+
+        <!-- Traits Pills -->
+        <g transform="translate(40, 155)">
+          <rect x="0" y="0" width="120" height="30" rx="15" fill="#1C1C1F" stroke="#2C2C34"/>
+          <text x="60" y="19" class="sans" font-size="11" font-weight="600" fill="#F7EEDB" text-anchor="middle">Empathetic</text>
+          <rect x="130" y="0" width="130" height="30" rx="15" fill="#1C1C1F" stroke="#2C2C34"/>
+          <text x="195" y="19" class="sans" font-size="11" font-weight="600" fill="#F7EEDB" text-anchor="middle">Visual Thinker</text>
+          <rect x="270" y="0" width="130" height="30" rx="15" fill="#1C1C1F" stroke="#2C2C34"/>
+          <text x="335" y="19" class="sans" font-size="11" font-weight="600" fill="#F7EEDB" text-anchor="middle">High Mobility</text>
+          <rect x="410" y="0" width="140" height="30" rx="15" fill="#1C1C1F" stroke="#2C2C34"/>
+          <text x="480" y="19" class="sans" font-size="11" font-weight="600" fill="#F7EEDB" text-anchor="middle">One-Handed Use</text>
+        </g>
+
+        <!-- Goals & Frustrations Split Inside Card -->
+        <g transform="translate(40, 210)">
+          <!-- Goals -->
+          <rect x="0" y="0" width="330" height="230" rx="18" fill="#111113" stroke="#1E1E24"/>
+          <text x="24" y="32" class="mono" font-size="10" font-weight="700" fill="#34C759">PRIMARY GOALS</text>
+          <text x="24" y="65" class="sans" font-size="12" fill="#E5E5EA">
+            <tspan x="24" dy="0">• Maintain continuous eye contact with</tspan>
+            <tspan x="24" dy="18">  artisans without looking down at menus.</tspan>
+            <tspan x="24" dy="24">• Single-tap timestamp notes on audio.</tspan>
+            <tspan x="24" dy="24">• Jump to camera to snap macro weave photos</tspan>
+            <tspan x="24" dy="18">  without losing the active recording session.</tspan>
+          </text>
+
+          <!-- Frustrations -->
+          <rect x="350" y="0" width="330" height="230" rx="18" fill="#111113" stroke="#1E1E24"/>
+          <text x="24" y="32" class="mono" font-size="10" font-weight="700" fill="#F04E23">PRIMARY PAIN POINTS</text>
+          <text x="24" y="65" class="sans" font-size="12" fill="#E5E5EA">
+            <tspan x="24" dy="0">• Recording stopping when opening camera,</tspan>
+            <tspan x="24" dy="18">  creating 40 fragmented 1-min files.</tspan>
+            <tspan x="24" dy="24">• Cloud tools crashing due to zero village 4G.</tspan>
+            <tspan x="24" dy="24">• Unusable low-contrast UI outdoors</tspan>
+            <tspan x="24" dy="18">  under harsh 40°C Telangana sun.</tspan>
+          </text>
+        </g>
+
+        <!-- Quote Statement Banner -->
+        <g transform="translate(40, 465)">
+          <rect x="0" y="0" width="680" height="135" rx="18" fill="#19191D" stroke="#2C2C34"/>
+          <text x="30" y="42" class="serif" font-size="16" font-style="italic" fill="#F7EEDB" width="620">
+            <tspan x="30" dy="0">"I need the app to preserve the craft narrative for me while I stay</tspan>
+            <tspan x="30" dy="24">present in the moment. I don't want to spend my evenings sorting through</tspan>
+            <tspan x="30" dy="24">400 unlinked photos and guessing which artisan said what."</tspan>
+          </text>
+          <text x="30" y="115" class="mono" font-size="10" fill="#8E8E93">— Core Ethnographic Researcher Statement</text>
+        </g>
+      </g>
+
+      <!-- Sensory Empathy Map (Right, 920px) -->
+      <g transform="translate(790, 0)">
+        <rect x="0" y="0" width="890" height="640" rx="28" class="card"/>
+        
+        <g transform="translate(40, 40)">
+          <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">FIELDWORK SENSORY MATRIX</text>
+          <text x="0" y="30" class="serif" font-size="28" font-style="italic" fill="#F7EEDB">Sensory Inputs in the Pit-Loom Shed</text>
+        </g>
+
+        <!-- 4 Sensory Quadrants -->
+        <g transform="translate(40, 110)">
+          <!-- Top Left: What does she HEAR -->
+          <rect x="0" y="0" width="395" height="230" rx="18" fill="#111113" stroke="#1E1E24"/>
+          <text x="24" y="32" class="mono" font-size="10" font-weight="700" fill="#D8C8B0">WHAT DOES SHE HEAR?</text>
+          <text x="24" y="60" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">"Wood reed rhythmic beat (>85 dB clatter)"</text>
+          <text x="24" y="88" class="sans" font-size="12" fill="#8E8E93">
+            <tspan x="24" dy="0">• Telugu dialect technical terms: Chitku, Asu.</tspan>
+            <tspan x="24" dy="20">• Artisan explaining yarn tension adjustments.</tspan>
+            <tspan x="24" dy="20">• Concurrent looms clattering in adjacent homes.</tspan>
+          </text>
+
+          <!-- Top Right: What does she SEE -->
+          <rect x="415" y="0" width="395" height="230" rx="18" fill="#111113" stroke="#1E1E24"/>
+          <text x="24" y="32" class="mono" font-size="10" font-weight="700" fill="#D8C8B0">WHAT DOES SHE SEE?</text>
+          <text x="24" y="60" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">"Rubber-bound warp skeins stretched out"</text>
+          <text x="24" y="88" class="sans" font-size="12" fill="#8E8E93">
+            <tspan x="24" dy="0">• Rapid hand coordination throwing shuttle.</tspan>
+            <tspan x="24" dy="20">• Fine dust and cotton lint floating in sunbeams.</tspan>
+            <tspan x="24" dy="20">• Handwritten notebook wage tallies in margins.</tspan>
+          </text>
+
+          <!-- Bottom Left: What does she THINK & FEEL -->
+          <rect x="0" y="250" width="395" height="230" rx="18" fill="#111113" stroke="#1E1E24"/>
+          <text x="24" y="32" class="mono" font-size="10" font-weight="700" fill="#F04E23">WHAT DOES SHE THINK &amp; FEEL?</text>
+          <text x="24" y="60" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">"Is the mic catching his voice over the noise?"</text>
+          <text x="24" y="88" class="sans" font-size="12" fill="#8E8E93">
+            <tspan x="24" dy="0">• Anxious about breaking eye contact.</tspan>
+            <tspan x="24" dy="20">• Urgency to capture dye vat boiling temperature</tspan>
+            <tspan x="24" dy="20">  before the batch is pulled out.</tspan>
+          </text>
+
+          <!-- Bottom Right: What does she SAY & DO -->
+          <rect x="415" y="250" width="395" height="230" rx="18" fill="#111113" stroke="#1E1E24"/>
+          <text x="24" y="32" class="mono" font-size="10" font-weight="700" fill="#34C759">WHAT DOES SHE SAY &amp; DO?</text>
+          <text x="24" y="60" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">"Repeats local terms to confirm meaning"</text>
+          <text x="24" y="88" class="sans" font-size="12" fill="#8E8E93">
+            <tspan x="24" dy="0">• Taps prompter hints to guide conversation.</tspan>
+            <tspan x="24" dy="20">• Snaps macro photos while weaver reloads shuttle.</tspan>
+            <tspan x="24" dy="20">• Leaves audio running seamlessly in background.</tspan>
+          </text>
+        </g>
+      </g>
+
+    </g>
+  </g>
+
+
+  <!-- =================================================================== -->
+  <!-- SECTION 05: DESIGN SYSTEM & STYLE GUIDE (Y: 3950)                   -->
+  <!-- =================================================================== -->
+  <g id="sec_05_design_system" transform="translate(0, 3950)">
+    <line x1="120" y1="0" x2="1800" y2="0" stroke="#1E1E24" stroke-width="1"/>
+    
+    <g transform="translate(120, 80)">
+      <rect x="0" y="0" width="180" height="34" rx="17" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.5"/>
+      <text x="90" y="22" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">// 05.0 TOKENS</text>
+      <text x="0" y="90" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">Visual Design System &amp; Minimalist Tokens</text>
+      <text x="0" y="125" class="sans" font-size="16" fill="#8E8E93">Lightly minimalist, high-contrast OLED palette, serif editorial hierarchy, and uniform line vector icons.</text>
+    </g>
+
+    <!-- Design System Grid -->
+    <g transform="translate(120, 270)">
+      <!-- Palette Swatches (Top Row) -->
+      <rect x="0" y="0" width="1680" height="150" rx="24" class="card"/>
+      <text x="36" y="32" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">COLOR PALETTE TOKENS</text>
+
+      <g transform="translate(36, 55)">
+        <!-- Swatch 1 -->
+        <g transform="translate(0, 0)">
+          <circle cx="28" cy="28" r="26" fill="#121212" stroke="#3A3A40" stroke-width="2"/>
+          <text x="68" y="24" class="sans" font-size="14" font-weight="700" fill="#FDFCFA">Dynamic Black</text>
+          <text x="68" y="42" class="mono" font-size="11" fill="#F04E23">#121212 • Canvas</text>
+        </g>
+        <!-- Swatch 2 -->
+        <g transform="translate(280, 0)">
+          <circle cx="28" cy="28" r="26" fill="#1C1C1E" stroke="#3A3A40" stroke-width="2"/>
+          <text x="68" y="24" class="sans" font-size="14" font-weight="700" fill="#FDFCFA">Surface Dark</text>
+          <text x="68" y="42" class="mono" font-size="11" fill="#F04E23">#1C1C1E • Cards</text>
+        </g>
+        <!-- Swatch 3 -->
+        <g transform="translate(560, 0)">
+          <circle cx="28" cy="28" r="26" fill="#F7EEDB"/>
+          <text x="68" y="24" class="sans" font-size="14" font-weight="700" fill="#F7EEDB">Honey Beige</text>
+          <text x="68" y="42" class="mono" font-size="11" fill="#F04E23">#F7EEDB • Headlines</text>
+        </g>
+        <!-- Swatch 4 -->
+        <g transform="translate(840, 0)">
+          <circle cx="28" cy="28" r="26" fill="#D8C8B0"/>
+          <text x="68" y="24" class="sans" font-size="14" font-weight="700" fill="#D8C8B0">Egg Liqueur</text>
+          <text x="68" y="42" class="mono" font-size="11" fill="#F04E23">#D8C8B0 • Subheadings</text>
+        </g>
+        <!-- Swatch 5 -->
+        <g transform="translate(1120, 0)">
+          <circle cx="28" cy="28" r="26" fill="#F04E23"/>
+          <text x="68" y="24" class="sans" font-size="14" font-weight="700" fill="#F04E23">Apocalyptic Orange</text>
+          <text x="68" y="42" class="mono" font-size="11" fill="#F04E23">#F04E23 • Action Accent</text>
+        </g>
+        <!-- Swatch 6 -->
+        <g transform="translate(1400, 0)">
+          <circle cx="28" cy="28" r="26" fill="#34C759"/>
+          <text x="68" y="24" class="sans" font-size="14" font-weight="700" fill="#34C759">Active Green</text>
+          <text x="68" y="42" class="mono" font-size="11" fill="#34C759">#34C759 • REC State</text>
+        </g>
+      </g>
+
+      <!-- Typography Specimens (Middle Row) -->
+      <g transform="translate(0, 180)">
+        <!-- Newsreader -->
+        <rect x="0" y="0" width="825" height="230" rx="24" class="card"/>
+        <g transform="translate(36, 30)">
+          <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">HEADLINE TYPOGRAPHY</text>
+          <text x="0" y="38" class="serif" font-size="36" font-style="italic" fill="#F7EEDB">Newsreader Serif</text>
+          <text x="0" y="65" class="sans" font-size="12" fill="#8E8E93">Artisanal warmth, editorial depth, and literary cultural heritage.</text>
+          <text x="0" y="110" class="serif" font-size="22" font-style="italic" fill="#F7EEDB">Pochampally Ikat Handloom Craft Cluster</text>
+          <text x="0" y="140" class="serif" font-size="13" font-style="italic" fill="#8E8E93">ABCDEFGHIJKLMOPQRSTUVWXYZ • abcdefghijklmnopqrstuvwxyz • 0123456789</text>
+        </g>
+
+        <!-- Plus Jakarta Sans -->
+        <rect x="855" y="0" width="825" height="230" rx="24" class="card"/>
+        <g transform="translate(36, 30)">
+          <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">INTERFACE &amp; DATA TYPOGRAPHY</text>
+          <text x="0" y="38" class="sans" font-size="34" font-weight="700" fill="#FDFCFA">Plus Jakarta Sans</text>
+          <text x="0" y="65" class="sans" font-size="12" fill="#8E8E93">Engineered for extreme contrast and legibility under direct sunlight glare.</text>
+          <text x="0" y="110" class="sans" font-size="20" font-weight="600" fill="#FDFCFA">Prompter Cards, Waveform Timers &amp; Micro-Forms</text>
+          <text x="0" y="140" class="sans" font-size="13" fill="#8E8E93">ABCDEFGHIJKLMOPQRSTUVWXYZ • abcdefghijklmnopqrstuvwxyz • 0123456789</text>
+        </g>
+      </g>
+
+      <!-- Iconography Baseline: 8 Uniform Vector Line Drawings (Bottom Row) -->
+      <g transform="translate(0, 440)">
+        <rect x="0" y="0" width="1680" height="150" rx="24" class="card"/>
+        <text x="36" y="32" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">UNIFORM LINE VECTOR ICONOGRAPHY (ZERO EMOJIS)</text>
+
+        <g transform="translate(36, 50)">
+          <!-- Camera -->
+          <g transform="translate(0, 0)">
+            <circle cx="28" cy="28" r="26" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <path d="M20 34h16a2 2 0 002-2v-10a2 2 0 00-2-2h-3l-2-3h-6l-2 3h-3a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+            <text x="28" y="72" class="mono" font-size="9" fill="#8E8E93" text-anchor="middle">Camera</text>
+          </g>
+          <!-- Video -->
+          <g transform="translate(100, 0)">
+            <circle cx="28" cy="28" r="26" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <polygon points="38 23 30 28 38 33 38 23" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+            <rect x="18" y="22" width="12" height="12" rx="1.5" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+            <text x="28" y="72" class="mono" font-size="9" fill="#8E8E93" text-anchor="middle">Video</text>
+          </g>
+          <!-- Audio Mic -->
+          <g transform="translate(200, 0)">
+            <circle cx="28" cy="28" r="26" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <path d="M28 18a3 3 0 00-3 3v6a3 3 0 006 0v-6a3 3 0 00-3-3z" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+            <path d="M35 27a7 7 0 01-14 0M28 34v5m-3 0h6" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+            <text x="28" y="72" class="mono" font-size="9" fill="#8E8E93" text-anchor="middle">Mic</text>
+          </g>
+          <!-- Waveform -->
+          <g transform="translate(300, 0)">
+            <circle cx="28" cy="28" r="26" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <line x1="20" y1="28" x2="20" y2="28" stroke="#F7EEDB" stroke-width="2" stroke-linecap="round"/>
+            <line x1="24" y1="22" x2="24" y2="34" stroke="#F7EEDB" stroke-width="2" stroke-linecap="round"/>
+            <line x1="28" y1="18" x2="28" y2="38" stroke="#F7EEDB" stroke-width="2" stroke-linecap="round"/>
+            <line x1="32" y1="22" x2="32" y2="34" stroke="#F7EEDB" stroke-width="2" stroke-linecap="round"/>
+            <line x1="36" y1="28" x2="36" y2="28" stroke="#F7EEDB" stroke-width="2" stroke-linecap="round"/>
+            <text x="28" y="72" class="mono" font-size="9" fill="#8E8E93" text-anchor="middle">Waveform</text>
+          </g>
+          <!-- Folder -->
+          <g transform="translate(400, 0)">
+            <circle cx="28" cy="28" r="26" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <path d="M38 34H18a2 2 0 01-2-2V22a2 2 0 012-2h6l2 2h10a2 2 0 012 2v8a2 2 0 01-2 2z" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+            <text x="28" y="72" class="mono" font-size="9" fill="#8E8E93" text-anchor="middle">Files</text>
+          </g>
+          <!-- Notes -->
+          <g transform="translate(500, 0)">
+            <circle cx="28" cy="28" r="26" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <path d="M32 18H22a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V22l-4-4z" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+            <line x1="24" y1="26" x2="32" y2="26" stroke="#F7EEDB" stroke-width="1.5"/>
+            <text x="28" y="72" class="mono" font-size="9" fill="#8E8E93" text-anchor="middle">Notes</text>
+          </g>
+          <!-- Grid -->
+          <g transform="translate(600, 0)">
+            <circle cx="28" cy="28" r="26" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <rect x="20" y="20" width="16" height="16" rx="2" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+            <line x1="25" y1="20" x2="25" y2="36" stroke="#F7EEDB"/>
+            <line x1="31" y1="20" x2="31" y2="36" stroke="#F7EEDB"/>
+            <line x1="20" y1="25" x2="36" y2="25" stroke="#F7EEDB"/>
+            <line x1="20" y1="31" x2="36" y2="31" stroke="#F7EEDB"/>
+            <text x="28" y="72" class="mono" font-size="9" fill="#8E8E93" text-anchor="middle">Grid 3x3</text>
+          </g>
+          <!-- Prompter <> -->
+          <g transform="translate(700, 0)">
+            <circle cx="28" cy="28" r="26" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <polyline points="25 24 21 28 25 32" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+            <polyline points="31 24 35 28 31 32" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+            <text x="28" y="72" class="mono" font-size="9" fill="#8E8E93" text-anchor="middle">Prompter &lt;&gt;</text>
+          </g>
+
+          <!-- Notification Rule Description (Right) -->
+          <g transform="translate(850, 10)">
+            <rect x="0" y="0" width="750" height="55" rx="12" fill="#111113" stroke="#1E1E24"/>
+            <text x="20" y="24" class="mono" font-size="10" font-weight="700" fill="#34C759">AIR DROPDOWN SYSTEM</text>
+            <text x="20" y="42" class="sans" font-size="12" fill="#8E8E93">All warnings, reminders, and cluster toasts slide down smoothly from the air above the screen, never obscuring capture controls.</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- =================================================================== -->
+  <!-- SECTION 06: INFORMATION ARCHITECTURE TREE & USER FLOW (Y: 4800)     -->
+  <!-- =================================================================== -->
+  <g id="sec_06_ia_flow" transform="translate(0, 4800)">
+    <line x1="120" y1="0" x2="1800" y2="0" stroke="#1E1E24" stroke-width="1"/>
+    
+    <g transform="translate(120, 80)">
+      <rect x="0" y="0" width="180" height="34" rx="17" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.5"/>
+      <text x="90" y="22" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">// 06.0 LOGIC</text>
+      <text x="0" y="90" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">Information Architecture &amp; User Flow</text>
+      <text x="0" y="125" class="sans" font-size="16" fill="#8E8E93">Tree hierarchy and sequential decision flowchart ensuring loss-free field operation.</text>
+    </g>
+
+    <!-- Side-by-Side: IA Tree (Left 820px) & User Flow (Right 820px) -->
+    <g transform="translate(120, 270)">
+      
+      <!-- IA Tree Container -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="820" height="740" rx="28" class="card"/>
+        <text x="36" y="40" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">INFORMATION ARCHITECTURE TREE</text>
+
+        <!-- Root Node -->
+        <g transform="translate(410, 80)">
+          <rect x="-140" y="0" width="280" height="48" rx="14" fill="#1C1C1F" stroke="#F04E23"/>
+          <text x="0" y="28" class="sans" font-size="13" font-weight="700" fill="#FDFCFA" text-anchor="middle">Screen 1: Database Selector</text>
+        </g>
+
+        <!-- Connector Line -->
+        <line x1="410" y1="128" x2="410" y2="168" stroke="#F04E23" stroke-width="2"/>
+
+        <!-- Hub Node -->
+        <g transform="translate(410, 168)">
+          <rect x="-170" y="0" width="340" height="52" rx="16" fill="#24242A" stroke="#F7EEDB" stroke-width="1.5"/>
+          <text x="0" y="32" class="serif" font-size="18" font-style="italic" fill="#F7EEDB" text-anchor="middle">Screen 2: Command Hub</text>
+        </g>
+
+        <!-- Bus Line to 4 Quadrants -->
+        <line x1="410" y1="220" x2="410" y2="250" stroke="#F7EEDB" stroke-width="2"/>
+        <line x1="110" y1="250" x2="710" y2="250" stroke="#F7EEDB" stroke-width="2"/>
+
+        <line x1="110" y1="250" x2="110" y2="280" stroke="#F7EEDB" stroke-width="2"/>
+        <line x1="310" y1="250" x2="310" y2="280" stroke="#F7EEDB" stroke-width="2"/>
+        <line x1="510" y1="250" x2="510" y2="280" stroke="#F7EEDB" stroke-width="2"/>
+        <line x1="710" y1="250" x2="710" y2="280" stroke="#F7EEDB" stroke-width="2"/>
+
+        <!-- 4 Quadrant Branch Cards -->
+        <g transform="translate(30, 280)">
+          <!-- Q1 -->
+          <rect x="0" y="0" width="160" height="400" rx="14" fill="#111113" stroke="#24242A"/>
+          <text x="16" y="26" class="mono" font-size="9" font-weight="700" fill="#F04E23">QUADRANT 1</text>
+          <text x="16" y="44" class="sans" font-size="12" font-weight="700" fill="#FDFCFA">Visual Bank</text>
+          <text x="16" y="70" class="mono" font-size="8" fill="#8E8E93">gallery.ikat</text>
+          <line x1="16" y1="85" x2="144" y2="85" stroke="#1E1E24"/>
+          <text x="16" y="110" class="sans" font-size="10" fill="#A1A1A6">
+            <tspan x="16" dy="0">• 3x3 Grid</tspan>
+            <tspan x="16" dy="20">• White Photo</tspan>
+            <tspan x="16" dy="20">• Red 15s Video</tspan>
+            <tspan x="16" dy="20">• Side Drawer</tspan>
+            <tspan x="16" dy="20">• Sync Banner</tspan>
+          </text>
+
+          <!-- Q2 -->
+          <rect x="190" y="0" width="175" height="400" rx="14" fill="#111113" stroke="#24242A"/>
+          <text x="16" y="26" class="mono" font-size="9" font-weight="700" fill="#D8C8B0">QUADRANT 2</text>
+          <text x="16" y="44" class="sans" font-size="12" font-weight="700" fill="#FDFCFA">Audio HUD</text>
+          <text x="16" y="70" class="mono" font-size="8" fill="#8E8E93">audio.ikat</text>
+          <line x1="16" y1="85" x2="159" y2="85" stroke="#1E1E24"/>
+          <text x="16" y="110" class="sans" font-size="10" fill="#A1A1A6">
+            <tspan x="16" dy="0">• Waveform View</tspan>
+            <tspan x="16" dy="20">• Live Transcript</tspan>
+            <tspan x="16" dy="20">• Prompter &lt;&gt;</tspan>
+            <tspan x="16" dy="20">• Freeze Pause</tspan>
+            <tspan x="16" dy="20">• Save Modal</tspan>
+          </text>
+
+          <!-- Q3 -->
+          <rect x="395" y="0" width="175" height="400" rx="14" fill="#111113" stroke="#24242A"/>
+          <text x="16" y="26" class="mono" font-size="9" font-weight="700" fill="#34C759">QUADRANT 3</text>
+          <text x="16" y="44" class="sans" font-size="12" font-weight="700" fill="#FDFCFA">Files Directory</text>
+          <text x="16" y="70" class="mono" font-size="8" fill="#8E8E93">files.ikat</text>
+          <line x1="16" y1="85" x2="159" y2="85" stroke="#1E1E24"/>
+          <text x="16" y="110" class="sans" font-size="10" fill="#A1A1A6">
+            <tspan x="16" dy="0">• VISUAL GALL</tspan>
+            <tspan x="16" dy="20">• NOTES FOLDER</tspan>
+            <tspan x="16" dy="20">• AUDIO FILES</tspan>
+            <tspan x="16" dy="20" fill="#34C759" font-weight="700">• Playback-Only</tspan>
+            <tspan x="16" dy="16" fill="#34C759">(NO SAVE)</tspan>
+            <tspan x="16" dy="20">• PDF Lightbox</tspan>
+          </text>
+
+          <!-- Q4 -->
+          <rect x="600" y="0" width="160" height="400" rx="14" fill="#111113" stroke="#24242A"/>
+          <text x="16" y="26" class="mono" font-size="9" font-weight="700" fill="#64D2FF">QUADRANT 4</text>
+          <text x="16" y="44" class="sans" font-size="12" font-weight="700" fill="#FDFCFA">Notes &amp; Data</text>
+          <text x="16" y="70" class="mono" font-size="8" fill="#8E8E93">notes.ikat</text>
+          <line x1="16" y1="85" x2="144" y2="85" stroke="#1E1E24"/>
+          <text x="16" y="110" class="sans" font-size="10" fill="#A1A1A6">
+            <tspan x="16" dy="0">• Keep 2-Col Grid</tspan>
+            <tspan x="16" dy="20">• .xl Spreadsheets</tspan>
+            <tspan x="16" dy="20">• word.txt Docs</tspan>
+            <tspan x="16" dy="20">• (+) Note Modal</tspan>
+            <tspan x="16" dy="20">• [ B ] Bold Text</tspan>
+          </text>
+        </g>
+      </g>
+
+      <!-- User Flow Diagram (Right) -->
+      <g transform="translate(860, 0)">
+        <rect x="0" y="0" width="820" height="740" rx="28" class="card"/>
+        <text x="36" y="40" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">DECISION FLOWCHART</text>
+
+        <!-- Vertical Flow Steps -->
+        <g transform="translate(40, 80)">
+          <!-- Step 1 -->
+          <rect x="0" y="0" width="160" height="44" rx="22" fill="#F04E23"/>
+          <text x="80" y="27" class="mono" font-size="11" font-weight="700" fill="#121212" text-anchor="middle">LAUNCH APP</text>
+          <line x1="80" y1="44" x2="80" y2="80" stroke="#F04E23" stroke-width="2"/>
+
+          <!-- Step 2 -->
+          <rect x="0" y="80" width="220" height="44" rx="12" fill="#1C1C1F" stroke="#2C2C34"/>
+          <text x="110" y="106" class="sans" font-size="12" font-weight="600" fill="#FDFCFA" text-anchor="middle">Select "Pochampally Ikat"</text>
+          <line x1="80" y1="124" x2="80" y2="160" stroke="#F04E23" stroke-width="2"/>
+
+          <!-- Step 3 Decision -->
+          <polygon points="80 160, 150 185, 80 210, 10 185" fill="#1C1C1F" stroke="#F04E23" stroke-width="1.5"/>
+          <text x="80" y="189" class="mono" font-size="9" font-weight="700" fill="#F04E23" text-anchor="middle">TASK?</text>
+
+          <!-- Branch 1: Audio -->
+          <line x1="150" y1="185" x2="220" y2="185" stroke="#F04E23" stroke-width="1.5"/>
+          <rect x="230" y="163" width="220" height="44" rx="10" fill="#1C1C1F" stroke="#D8C8B0"/>
+          <text x="340" y="189" class="sans" font-size="11" font-weight="600" fill="#F7EEDB" text-anchor="middle">Start Audio Session (04:32)</text>
+
+          <line x1="450" y1="185" x2="500" y2="185" stroke="#8E8E93" stroke-width="1.5"/>
+          <rect x="510" y="163" width="220" height="44" rx="10" fill="#1C1C1F" stroke="#2C2C2E"/>
+          <text x="620" y="189" class="sans" font-size="11" font-weight="600" fill="#FDFCFA" text-anchor="middle">Snap Photo &amp; Auto-Return</text>
+
+          <!-- Branch 2: Camera -->
+          <line x1="80" y1="210" x2="80" y2="280" stroke="#F04E23" stroke-width="1.5"/>
+          <rect x="0" y="280" width="220" height="44" rx="10" fill="#1C1C1F" stroke="#F04E23"/>
+          <text x="110" y="306" class="sans" font-size="11" font-weight="600" fill="#FDFCFA" text-anchor="middle">Open 3x3 Camera Viewfinder</text>
+
+          <!-- Camera Decision: Photo or Video -->
+          <line x1="220" y1="302" x2="280" y2="302" stroke="#F04E23" stroke-width="1.5"/>
+          <polygon points="340 280, 400 302, 340 324, 280 302" fill="#1C1C1F" stroke="#F7EEDB" stroke-width="1.5"/>
+          <text x="340" y="306" class="mono" font-size="8" font-weight="700" fill="#F7EEDB" text-anchor="middle">MODE?</text>
+
+          <line x1="400" y1="292" x2="470" y2="292" stroke="#FDFCFA" stroke-width="1.5"/>
+          <rect x="480" y="275" width="250" height="34" rx="8" fill="#1C1C1F" stroke="#FDFCFA"/>
+          <text x="605" y="296" class="sans" font-size="10" font-weight="600" fill="#FDFCFA" text-anchor="middle">White Circle Shutter Snap</text>
+
+          <line x1="400" y1="312" x2="470" y2="312" stroke="#F04E23" stroke-width="1.5"/>
+          <rect x="480" y="315" width="250" height="34" rx="8" fill="#1C1C1F" stroke="#F04E23"/>
+          <text x="605" y="336" class="sans" font-size="10" font-weight="600" fill="#F04E23" text-anchor="middle">Red Square Shutter (15s REC)</text>
+
+          <!-- Branch 3: Files & Notes -->
+          <line x1="80" y1="324" x2="80" y2="400" stroke="#F04E23" stroke-width="1.5"/>
+          <rect x="0" y="400" width="260" height="44" rx="10" fill="#1C1C1F" stroke="#34C759"/>
+          <text x="130" y="426" class="sans" font-size="11" font-weight="600" fill="#34C759" text-anchor="middle">Open Google Files Directory</text>
+
+          <line x1="260" y1="422" x2="330" y2="422" stroke="#34C759" stroke-width="1.5"/>
+          <rect x="340" y="400" width="390" height="44" rx="10" fill="#24242A" stroke="#34C759" stroke-width="1.5"/>
+          <text x="535" y="426" class="sans" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">Audio Files: Playback-Only Modal (NO SAVE)</text>
+
+          <!-- Notes Flow -->
+          <line x1="80" y1="444" x2="80" y2="520" stroke="#F04E23" stroke-width="1.5"/>
+          <rect x="0" y="520" width="260" height="44" rx="10" fill="#1C1C1F" stroke="#64D2FF"/>
+          <text x="130" y="546" class="sans" font-size="11" font-weight="600" fill="#64D2FF" text-anchor="middle">Open Keep Notes 2-Col Grid</text>
+
+          <line x1="260" y1="542" x2="330" y2="542" stroke="#64D2FF" stroke-width="1.5"/>
+          <rect x="340" y="520" width="390" height="44" rx="10" fill="#1C1C1F" stroke="#64D2FF"/>
+          <text x="535" y="546" class="sans" font-size="11" font-weight="600" fill="#FDFCFA" text-anchor="middle">(+) Modal: Select Word or Sheet &amp; Bold [ B ]</text>
+
+          <!-- Deposit Final -->
+          <line x1="535" y1="564" x2="535" y2="610" stroke="#F04E23" stroke-width="2"/>
+          <rect x="410" y="610" width="250" height="40" rx="10" fill="#F04E23"/>
+          <text x="535" y="634" class="mono" font-size="10" font-weight="700" fill="#121212" text-anchor="middle">AUTO-DEPOSIT INTO CLUSTER</text>
+        </g>
+      </g>
+
+    </g>
+  </g>
+
+
+  <!-- =================================================================== -->
+  <!-- SECTION 07: ISOMETRIC UI SHOWCASE GRID (Y: 5850)                    -->
+  <!-- =================================================================== -->
+  <g id="sec_07_isometric_showcase" transform="translate(0, 5850)">
+    <line x1="120" y1="0" x2="1800" y2="0" stroke="#1E1E24" stroke-width="1"/>
+    
+    <g transform="translate(120, 80)">
+      <rect x="0" y="0" width="220" height="34" rx="17" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.5"/>
+      <text x="110" y="22" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">// 07.0 SHOWCASE</text>
+      <text x="0" y="90" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">Interactive Mobile Interface Cascade</text>
+      <text x="0" y="125" class="sans" font-size="16" fill="#8E8E93">All 6 screens rendered with depth, shadows, and interactive state fidelity.</text>
+    </g>
+
+    <!-- 6 Tilted / Angled Device Mockup Cascade -->
+    <g transform="translate(120, 260)">
+      
+      <!-- Phone 1: Screen 1 DB Selector -->
+      <g transform="translate(0, 40) rotate(-4)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="265" height="540" rx="34" fill="url(#phoneBody)" stroke="#3A3A40" stroke-width="3"/>
+        <rect x="8" y="8" width="249" height="524" rx="28" fill="#121212"/>
+        <rect x="80" y="18" width="89" height="18" rx="9" fill="#1C1C1E"/>
+        <g transform="translate(20, 45)">
+          <text x="0" y="14" class="mono" font-size="8" fill="#8E8E93">FC • Yash</text>
+          <text x="0" y="40" class="serif" font-size="20" font-style="italic" fill="#F7EEDB">Databases</text>
+          <rect x="0" y="55" width="209" height="65" rx="10" fill="#1C1C1E" stroke="#F04E23"/>
+          <text x="12" y="80" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">Pochampally Ikat</text>
+          <text x="12" y="100" class="mono" font-size="7" fill="#8E8E93">audio • gallery • notes</text>
+
+          <rect x="0" y="130" width="209" height="45" rx="10" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <text x="12" y="155" class="serif" font-size="12" font-style="italic" fill="#8E8E93">Cheriyal Painting</text>
+
+          <rect x="0" y="190" width="209" height="34" rx="8" fill="#1C1C1E" stroke="#F7EEDB" stroke-opacity="0.4"/>
+          <text x="104" y="211" class="mono" font-size="8" font-weight="700" fill="#F7EEDB" text-anchor="middle">+ Add Repository</text>
+        </g>
+        <text x="132" y="500" class="mono" font-size="9" font-weight="700" fill="#F04E23" text-anchor="middle">SCREEN 1: DATABASES</text>
+      </g>
+
+      <!-- Phone 2: Screen 2 Command Hub -->
+      <g transform="translate(285, 0) rotate(-1)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="265" height="540" rx="34" fill="url(#phoneBody)" stroke="#F7EEDB" stroke-width="2.5"/>
+        <rect x="8" y="8" width="249" height="524" rx="28" fill="#121212"/>
+        <rect x="80" y="18" width="89" height="18" rx="9" fill="#1C1C1E"/>
+        <g transform="translate(20, 45)">
+          <rect x="0" y="0" width="209" height="44" rx="10" fill="#1C1C1E" stroke="#F04E23"/>
+          <text x="10" y="18" class="mono" font-size="8" font-weight="700" fill="#F04E23">POCHAMPALLY IKAT</text>
+          <text x="10" y="32" class="sans" font-size="8" fill="#8E8E93">Offline Local • Indic Engine</text>
+
+          <g transform="translate(0, 55)">
+            <rect x="0" y="0" width="98" height="130" rx="12" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <text x="10" y="30" class="mono" font-size="9" font-weight="700" fill="#F7EEDB">VISUAL</text>
+            <text x="10" y="44" class="mono" font-size="9" font-weight="700" fill="#F7EEDB">BANK</text>
+
+            <rect x="111" y="0" width="98" height="130" rx="12" fill="#1C1C1E" stroke="#F04E23" stroke-width="1.5"/>
+            <text x="121" y="30" class="mono" font-size="9" font-weight="700" fill="#F04E23">AUDIO</text>
+            <text x="121" y="44" class="mono" font-size="9" font-weight="700" fill="#F04E23">HUD</text>
+          </g>
+          <g transform="translate(0, 195)">
+            <rect x="0" y="0" width="98" height="130" rx="12" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <text x="10" y="30" class="mono" font-size="9" font-weight="700" fill="#F7EEDB">FILES</text>
+            <text x="10" y="44" class="mono" font-size="9" font-weight="700" fill="#F7EEDB">DIR</text>
+
+            <rect x="111" y="0" width="98" height="130" rx="12" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <text x="121" y="30" class="mono" font-size="9" font-weight="700" fill="#F7EEDB">NOTES</text>
+            <text x="121" y="44" class="mono" font-size="9" font-weight="700" fill="#F7EEDB">&amp; DATA</text>
+          </g>
+        </g>
+        <text x="132" y="500" class="mono" font-size="9" font-weight="700" fill="#F7EEDB" text-anchor="middle">SCREEN 2: COMMAND HUB</text>
+      </g>
+
+      <!-- Phone 3: Screen 2-A Audio HUD -->
+      <g transform="translate(570, 30) rotate(2)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="265" height="540" rx="34" fill="url(#phoneBody)" stroke="#F04E23" stroke-width="3"/>
+        <rect x="8" y="8" width="249" height="524" rx="28" fill="#121212"/>
+        <rect x="80" y="18" width="89" height="18" rx="9" fill="#1C1C1E"/>
+        <g transform="translate(20, 45)">
+          <text x="0" y="14" class="mono" font-size="8" fill="#8E8E93">‹ Hub</text>
+          <text x="104" y="14" class="mono" font-size="8" font-weight="700" fill="#F7EEDB" text-anchor="middle">audio.ikat</text>
+          <text x="104" y="48" class="mono" font-size="26" font-weight="700" fill="#F7EEDB" text-anchor="middle">04:32</text>
+          
+          <rect x="0" y="60" width="209" height="110" rx="12" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <g transform="translate(18, 115)">
+            <line x1="0" y1="-20" x2="0" y2="20" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+            <line x1="12" y1="-10" x2="12" y2="10" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+            <line x1="24" y1="-30" x2="24" y2="30" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+            <line x1="36" y1="-45" x2="36" y2="45" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+            <line x1="48" y1="-15" x2="48" y2="15" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+            <line x1="60" y1="-35" x2="60" y2="35" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+            <line x1="72" y1="-40" x2="72" y2="40" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+            <line x1="84" y1="-20" x2="84" y2="20" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+            <line x1="96" y1="-50" x2="96" y2="50" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+            <line x1="108" y1="-25" x2="108" y2="25" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+            <line x1="120" y1="-40" x2="120" y2="40" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+            <line x1="132" y1="-15" x2="132" y2="15" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+            <line x1="144" y1="-35" x2="144" y2="35" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+            <line x1="156" y1="-20" x2="156" y2="20" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+            <line x1="168" y1="-30" x2="168" y2="30" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+          </g>
+
+          <rect x="0" y="185" width="209" height="60" rx="10" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <text x="10" y="205" class="mono" font-size="7" fill="#F04E23">PROMPTER 02 / 06</text>
+          <text x="10" y="222" class="serif" font-size="10" font-style="italic" fill="#F7EEDB">"Ask about Asu winding tension"</text>
+
+          <g transform="translate(0, 270)">
+            <circle cx="30" cy="25" r="18" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <circle cx="104" cy="25" r="24" fill="#F7EEDB"/>
+            <rect x="99" y="16" width="3" height="18" fill="#121212"/>
+            <rect x="106" y="16" width="3" height="18" fill="#121212"/>
+            <circle cx="178" cy="25" r="18" fill="#1C1C1E" stroke="#2C2C2E"/>
+          </g>
+        </g>
+        <text x="132" y="500" class="mono" font-size="9" font-weight="700" fill="#F04E23" text-anchor="middle">SCREEN 2-A: AUDIO HUD</text>
+      </g>
+
+      <!-- Phone 4: Screen 2-B Dual Camera -->
+      <g transform="translate(855, -10) rotate(-2)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="265" height="540" rx="34" fill="url(#phoneBody)" stroke="#3A3A40" stroke-width="3"/>
+        <rect x="8" y="8" width="249" height="524" rx="28" fill="#000000"/>
+        <rect x="80" y="18" width="89" height="18" rx="9" fill="#1C1C1E"/>
+        <g transform="translate(20, 45)">
+          <text x="0" y="14" class="mono" font-size="8" fill="#8E8E93">‹ Hub</text>
+          <text x="104" y="14" class="mono" font-size="8" font-weight="700" fill="#F7EEDB" text-anchor="middle">● Photo Mode</text>
+          
+          <rect x="0" y="30" width="209" height="260" rx="12" fill="#0A0A0A" stroke="#2C2C2E"/>
+          <line x1="70" y1="30" x2="70" y2="290" stroke="#FFFFFF" stroke-opacity="0.15"/>
+          <line x1="140" y1="30" x2="140" y2="290" stroke="#FFFFFF" stroke-opacity="0.15"/>
+          <line x1="0" y1="116" x2="209" y2="116" stroke="#FFFFFF" stroke-opacity="0.15"/>
+          <line x1="0" y1="203" x2="209" y2="203" stroke="#FFFFFF" stroke-opacity="0.15"/>
+
+          <!-- Shutter Bar -->
+          <g transform="translate(0, 310)">
+            <rect x="10" y="10" width="36" height="36" rx="8" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <circle cx="104" cy="28" r="24" fill="none" stroke="#FDFCFA" stroke-width="3"/>
+            <circle cx="104" cy="28" r="18" fill="#FDFCFA"/>
+            <rect x="160" y="10" width="36" height="36" rx="8" fill="#1C1C1E" stroke="#2C2C2E"/>
+          </g>
+        </g>
+        <text x="132" y="500" class="mono" font-size="9" font-weight="700" fill="#FDFCFA" text-anchor="middle">SCREEN 2-B: DUAL CAMERA</text>
+      </g>
+
+      <!-- Phone 5: Screen 3 File Directory -->
+      <g transform="translate(1140, 25) rotate(3)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="265" height="540" rx="34" fill="url(#phoneBody)" stroke="#34C759" stroke-width="2.5"/>
+        <rect x="8" y="8" width="249" height="524" rx="28" fill="#121212"/>
+        <rect x="80" y="18" width="89" height="18" rx="9" fill="#1C1C1E"/>
+        <g transform="translate(20, 45)">
+          <text x="0" y="14" class="mono" font-size="8" fill="#8E8E93">‹ Hub</text>
+          <text x="104" y="14" class="mono" font-size="8" font-weight="700" fill="#F7EEDB" text-anchor="middle">files.ikat</text>
+          <text x="0" y="40" class="serif" font-size="18" font-style="italic" fill="#F7EEDB">File Directory</text>
+
+          <g transform="translate(0, 55)">
+            <rect x="0" y="0" width="98" height="55" rx="8" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <text x="8" y="24" class="mono" font-size="7" font-weight="700" fill="#FDFCFA">VISUAL GALL</text>
+            <rect x="111" y="0" width="98" height="55" rx="8" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <text x="119" y="24" class="mono" font-size="7" font-weight="700" fill="#FDFCFA">NOTES</text>
+          </g>
+
+          <!-- Playback-Only Audio Modal -->
+          <rect x="-5" y="130" width="219" height="200" rx="14" fill="#24242A" stroke="#34C759" stroke-width="1.5"/>
+          <text x="10" y="152" class="mono" font-size="8" font-weight="700" fill="#F7EEDB">Session_01_Ramulu.m4a</text>
+          <rect x="10" y="165" width="199" height="50" rx="8" fill="#121212"/>
+          <text x="20" y="185" class="mono" font-size="7" fill="#8E8E93">01:42 / 04:32</text>
+          <rect x="20" y="195" width="179" height="3" rx="1.5" fill="#2C2C2E"/>
+          <rect x="20" y="195" width="68" height="3" rx="1.5" fill="#F7EEDB"/>
+
+          <circle cx="109" cy="245" r="16" fill="#F7EEDB"/>
+          <rect x="10" y="280" width="199" height="30" rx="6" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <text x="109" y="299" class="mono" font-size="8" font-weight="700" fill="#34C759" text-anchor="middle">Done (STRICTLY NO SAVE)</text>
+        </g>
+        <text x="132" y="500" class="mono" font-size="9" font-weight="700" fill="#34C759" text-anchor="middle">SCREEN 3: FILES (PLAYBACK)</text>
+      </g>
+
+      <!-- Phone 6: Screen 4 Keep Notes Studio -->
+      <g transform="translate(1425, -5) rotate(-3)" filter="url(#phoneShadow)">
+        <rect x="0" y="0" width="265" height="540" rx="34" fill="url(#phoneBody)" stroke="#64D2FF" stroke-width="2.5"/>
+        <rect x="8" y="8" width="249" height="524" rx="28" fill="#121212"/>
+        <rect x="80" y="18" width="89" height="18" rx="9" fill="#1C1C1E"/>
+        <g transform="translate(20, 45)">
+          <text x="0" y="14" class="mono" font-size="8" fill="#8E8E93">‹ Hub</text>
+          <text x="104" y="14" class="mono" font-size="8" font-weight="700" fill="#F7EEDB" text-anchor="middle">notes.ikat</text>
+          <text x="0" y="40" class="serif" font-size="18" font-style="italic" fill="#F7EEDB">Notes &amp; Data</text>
+
+          <g transform="translate(0, 55)">
+            <rect x="0" y="0" width="98" height="90" rx="8" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <text x="8" y="20" class="mono" font-size="7" font-weight="700" fill="#34C759">.xl</text>
+            <text x="8" y="38" class="mono" font-size="8" font-weight="700" fill="#F7EEDB">Yarn Count</text>
+
+            <rect x="111" y="0" width="98" height="90" rx="8" fill="#1C1C1E" stroke="#2C2C2E"/>
+            <text x="119" y="20" class="mono" font-size="7" font-weight="700" fill="#64D2FF">word</text>
+            <text x="119" y="38" class="mono" font-size="8" font-weight="700" fill="#F7EEDB">Ramulu</text>
+          </g>
+
+          <!-- Note Editor Modal -->
+          <rect x="-5" y="160" width="219" height="180" rx="14" fill="#24242A" stroke="#F04E23" stroke-width="1.5"/>
+          <text x="10" y="182" class="mono" font-size="8" font-weight="700" fill="#F7EEDB">LIVE NOTE CREATOR</text>
+          <rect x="10" y="195" width="199" height="22" rx="5" fill="#121212"/>
+          <text x="16" y="210" class="mono" font-size="7" fill="#FDFCFA">Alizarin Mordant Recipe</text>
+          <rect x="10" y="225" width="199" height="45" rx="5" fill="#121212"/>
+          <text x="16" y="242" class="sans" font-size="7" fill="#8E8E93">Boiling water with alum...</text>
+          <rect x="10" y="280" width="199" height="26" rx="6" fill="#F04E23"/>
+          <text x="109" y="297" class="mono" font-size="8" font-weight="700" fill="#121212" text-anchor="middle">Save to notes.ikat</text>
+        </g>
+        <text x="132" y="500" class="mono" font-size="9" font-weight="700" fill="#64D2FF" text-anchor="middle">SCREEN 4: NOTES STUDIO</text>
+      </g>
+
+    </g>
+  </g>
+
+
+  <!-- =================================================================== -->
+  <!-- SECTION 08: OUTRO & PROJECT CREDITS (Y: 6750 - 7200)                -->
+  <!-- =================================================================== -->
+  <g id="sec_08_outro" transform="translate(0, 6750)">
+    <line x1="120" y1="0" x2="1800" y2="0" stroke="#1E1E24" stroke-width="1"/>
+    
+    <g transform="translate(120, 100)">
+      <rect x="0" y="0" width="1680" height="260" rx="28" fill="#141417" stroke="#26262B" stroke-width="1.5"/>
+
+      <g transform="translate(50, 60)">
+        <text x="0" y="0" class="mono" font-size="11" font-weight="700" fill="#F04E23" letter-spacing="2">PROJECT CONCLUSION</text>
+        <text x="0" y="45" class="serif" font-size="44" font-style="italic" fill="#F7EEDB">FieldScribe / Ethnix: Fieldwork Ready</text>
+        <text x="0" y="80" class="sans" font-size="14" fill="#8E8E93">Fashion Communication 2026 • NIFT Hyderabad • Creative Lead: Yash (BD-24-112)</text>
+      </g>
+
+      <g transform="translate(1250, 75)">
+        <rect x="0" y="0" width="360" height="70" rx="20" fill="#1E1E22" stroke="#323238"/>
+        <text x="180" y="32" class="mono" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">FIGMA BEHANCE STRIP</text>
+        <text x="180" y="52" class="sans" font-size="11" fill="#8E8E93" text-anchor="middle">1920 × 7200 Native Vector Frame</text>
+      </g>
+    </g>
+
+    <text x="960" y="420" class="mono" font-size="11" fill="#5A5A60" text-anchor="middle" letter-spacing="2">FIELDSCRIBE / ETHNIX • NIFT HYDERABAD • FASHION COMMUNICATION 2026</text>
+  </g>
+
+</svg>
