@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="0.9" fill="#3D2A10" opacity="0.6"/>
+  </pattern>
+  <filter id="glow">
+    <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#D4A017" flood-opacity="0.3"/>
+  </filter>
+  <filter id="cardShadow">
+    <feDropShadow dx="0" dy="6" stdDeviation="14" flood-color="#000000" flood-opacity="0.6"/>
+  </filter>
+  <marker id="arrowGold" markerWidth="10" markerHeight="7" refX="8" refY="3.5" orient="auto">
+    <polygon points="0 0, 10 3.5, 0 7" fill="#D4A017"/>
+  </marker>
+  <marker id="arrowParchment" markerWidth="8" markerHeight="6" refX="6" refY="3" orient="auto">
+    <polygon points="0 0, 8 3, 0 6" fill="#F5E6C8" opacity="0.55"/>
+  </marker>
+  <marker id="arrowRed" markerWidth="8" markerHeight="6" refX="6" refY="3" orient="auto">
+    <polygon points="0 0, 8 3, 0 6" fill="#C23B22"/>
+  </marker>
+</defs>
+
+<!-- BG -->
+<rect width="1920" height="1080" fill="#16100A"/>
+<rect width="1920" height="1080" fill="url(#dotGrid)"/>
+
+<!-- HEADER BAR -->
+<rect x="0" y="0" width="1920" height="76" fill="#231808"/>
+<rect x="0" y="74" width="1920" height="2" fill="#D4A017"/>
+<!-- Badge pill: board label -->
+<rect x="80" y="20" width="230" height="30" rx="15" fill="#2E2010" stroke="#D4A017" stroke-width="1"/>
+<rect x="84" y="24" width="222" height="22" rx="12" fill="none" stroke="#D4A017" stroke-width="0.5"/>
+<text x="195" y="39" font-family="'Space Mono', monospace" font-size="10" fill="#D4A017" text-anchor="middle" font-weight="bold" letter-spacing="2">BOARD 13 · NAV ARCHITECTURE</text>
+<!-- Title -->
+<text x="340" y="47" font-family="Georgia, serif" font-size="24" fill="#F5E6C8" font-style="italic">Hub-and-Spoke Information Architecture</text>
+<!-- Right label -->
+<text x="1840" y="34" font-family="'Space Mono', monospace" font-size="10" fill="#6B5030" text-anchor="end" letter-spacing="1">FIELDSCRIBE / ETHNIX</text>
+<text x="1840" y="52" font-family="'Space Mono', monospace" font-size="10" fill="#6B5030" text-anchor="end" letter-spacing="1">INFORMATION ARCHITECTURE 2026</text>
+
+<!-- ════════════════════════════════════════
+     SCREEN 1: DATABASE SELECTOR
+════════════════════════════════════════ -->
+<!-- Card -->
+<rect x="680" y="98" width="560" height="100" rx="8" fill="#231808" stroke="#D4A017" stroke-width="1.5" filter="url(#cardShadow)"/>
+<rect x="686" y="104" width="548" height="88" rx="5" fill="none" stroke="#D4A017" stroke-width="0.5"/>
+<!-- Screen badge -->
+<rect x="700" y="90" width="88" height="20" rx="10" fill="#D4A017"/>
+<text x="744" y="104" font-family="'Space Mono', monospace" font-size="9" fill="#16100A" text-anchor="middle" font-weight="bold">SCREEN 1</text>
+<!-- Content -->
+<text x="960" y="130" font-family="Georgia, serif" font-size="18" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Project &amp; Cluster Database Selector</text>
+<text x="960" y="152" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#A07840" text-anchor="middle">Select active research cluster  •  Archive management</text>
+<text x="960" y="172" font-family="'Space Mono', monospace" font-size="10" fill="#D4A017" text-anchor="middle">[ + Add New Repository / Database ]</text>
+
+<!-- Arrow S1 → S2 (solid gold) -->
+<line x1="960" y1="198" x2="960" y2="254" stroke="#D4A017" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+<!-- ════════════════════════════════════════
+     SCREEN 2: COMMAND HUB
+════════════════════════════════════════ -->
+<rect x="400" y="258" width="1120" height="130" rx="8" fill="#2E2010" stroke="#D4A017" stroke-width="1.5" filter="url(#cardShadow)"/>
+<rect x="406" y="264" width="1108" height="118" rx="5" fill="none" stroke="#D4A017" stroke-width="0.5"/>
+<rect x="420" y="250" width="88" height="20" rx="10" fill="#D4A017"/>
+<text x="464" y="264" font-family="'Space Mono', monospace" font-size="9" fill="#16100A" text-anchor="middle" font-weight="bold">SCREEN 2</text>
+<text x="960" y="296" font-family="Georgia, serif" font-size="20" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Project Command Hub — 4 Archival Quadrants</text>
+<!-- Offline pill -->
+<rect x="816" y="308" width="16" height="16" rx="8" fill="#4CAF50"/>
+<text x="844" y="320" font-family="'Space Mono', monospace" font-size="10" fill="#4CAF50">Offline Local</text>
+<text x="940" y="320" font-family="'Space Mono', monospace" font-size="10" fill="#6B5030">•</text>
+<text x="960" y="320" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#A07840">One-handed field interface  •  Zero cloud dependency</text>
+<!-- 4 mini quadrant chips in hub -->
+<rect x="425" y="334" width="224" height="44" rx="4" fill="#16100A" stroke="#5C3D14" stroke-width="1"/>
+<text x="537" y="352" font-family="'Space Mono', monospace" font-size="9" fill="#D4A017" text-anchor="middle">Q1 · VISUAL BANK</text>
+<text x="537" y="368" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#6B5030" text-anchor="middle">gallery.ikat</text>
+<rect x="665" y="334" width="224" height="44" rx="4" fill="#16100A" stroke="#5C3D14" stroke-width="1"/>
+<text x="777" y="352" font-family="'Space Mono', monospace" font-size="9" fill="#D4A017" text-anchor="middle">Q2 · AUDIO HUD</text>
+<text x="777" y="368" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#6B5030" text-anchor="middle">audio.ikat</text>
+<rect x="905" y="334" width="260" height="44" rx="4" fill="#16100A" stroke="#5C3D14" stroke-width="1"/>
+<text x="1035" y="352" font-family="'Space Mono', monospace" font-size="9" fill="#D4A017" text-anchor="middle">Q3 · FILE DIRECTORY</text>
+<text x="1035" y="368" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#6B5030" text-anchor="middle">files.ikat</text>
+<rect x="1181" y="334" width="224" height="44" rx="4" fill="#16100A" stroke="#5C3D14" stroke-width="1"/>
+<text x="1293" y="352" font-family="'Space Mono', monospace" font-size="9" fill="#D4A017" text-anchor="middle">Q4 · NOTES &amp; DATA</text>
+<text x="1293" y="368" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#6B5030" text-anchor="middle">notes.ikat</text>
+
+<!-- ════════════════════════════════════════
+     ARROWS: HUB → QUADRANT DETAIL BOXES
+════════════════════════════════════════ -->
+<!-- Q1: Hub bottom-left → Q1 box top -->
+<path d="M537,388 C537,460 240,460 240,500" stroke="#D4A017" stroke-width="1.2" fill="none" stroke-dasharray="5,3" marker-end="url(#arrowGold)"/>
+<!-- Q2: Hub bottom → Q2 box top -->
+<path d="M777,388 C777,440 640,440 640,500" stroke="#D4A017" stroke-width="1.2" fill="none" stroke-dasharray="5,3" marker-end="url(#arrowGold)"/>
+<!-- Q3: Hub bottom → Q3 box top -->
+<path d="M1035,388 C1035,440 1200,440 1200,500" stroke="#D4A017" stroke-width="1.2" fill="none" stroke-dasharray="5,3" marker-end="url(#arrowGold)"/>
+<!-- Q4: Hub bottom-right → Q4 box top -->
+<path d="M1293,388 C1293,460 1680,460 1680,500" stroke="#D4A017" stroke-width="1.2" fill="none" stroke-dasharray="5,3" marker-end="url(#arrowGold)"/>
+
+<!-- ════════════════════════════════════════
+     Q1: VISUAL BANK DETAIL
+════════════════════════════════════════ -->
+<rect x="60" y="500" width="360" height="216" rx="8" fill="#231808" stroke="#C23B22" stroke-width="1.5" filter="url(#cardShadow)"/>
+<rect x="66" y="506" width="348" height="204" rx="5" fill="none" stroke="#C23B22" stroke-width="0.5"/>
+<rect x="70" y="492" width="96" height="20" rx="10" fill="#C23B22"/>
+<text x="118" y="506" font-family="'Space Mono', monospace" font-size="9" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Q1 · VISUAL</text>
+<text x="240" y="534" font-family="Georgia, serif" font-size="17" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Visual Bank</text>
+<text x="240" y="554" font-family="'Space Mono', monospace" font-size="9" fill="#D4A017" text-anchor="middle">gallery.ikat</text>
+<line x1="80" y1="564" x2="400" y2="564" stroke="#3D2A10" stroke-width="1"/>
+<text x="80" y="582" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  3×3 Rule-of-Thirds Viewfinder</text>
+<text x="80" y="601" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Dual-Mode Shutter  ○ Photo  ● Video</text>
+<text x="80" y="620" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Slide-Out Gallery Drawer (side)</text>
+<text x="80" y="639" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Audio Return Banner on deep-link</text>
+<rect x="70" y="654" width="160" height="22" rx="4" fill="#2E2010" stroke="#5C3D14" stroke-width="1"/>
+<text x="150" y="669" font-family="'Space Mono', monospace" font-size="9" fill="#A07840" text-anchor="middle">↳ SCREEN 2-B: Camera</text>
+<rect x="246" y="654" width="156" height="22" rx="4" fill="#2E2010" stroke="#5C3D14" stroke-width="1"/>
+<text x="324" y="669" font-family="'Space Mono', monospace" font-size="9" fill="#A07840" text-anchor="middle">↳ SCREEN 3: File Dir</text>
+<text x="240" y="704" font-family="'Space Mono', monospace" font-size="8" fill="#6B5030" text-anchor="middle">Auto-deposits → gallery.ikat</text>
+
+<!-- ════════════════════════════════════════
+     Q2: AUDIO HUD DETAIL
+════════════════════════════════════════ -->
+<rect x="460" y="500" width="420" height="216" rx="8" fill="#231808" stroke="#C23B22" stroke-width="1.5" filter="url(#cardShadow)"/>
+<rect x="466" y="506" width="408" height="204" rx="5" fill="none" stroke="#C23B22" stroke-width="0.5"/>
+<rect x="470" y="492" width="96" height="20" rx="10" fill="#C23B22"/>
+<text x="518" y="506" font-family="'Space Mono', monospace" font-size="9" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Q2 · AUDIO</text>
+<text x="670" y="534" font-family="Georgia, serif" font-size="17" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Audio &amp; Teleprompter HUD</text>
+<text x="670" y="554" font-family="'Space Mono', monospace" font-size="9" fill="#D4A017" text-anchor="middle">audio.ikat</text>
+<line x1="474" y1="564" x2="874" y2="564" stroke="#3D2A10" stroke-width="1"/>
+<text x="476" y="582" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Pixel Switcher: Waveform / Transcription</text>
+<text x="476" y="601" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Teleprompter  [ &lt; ]  [ &gt; ]  nav only</text>
+<text x="476" y="620" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Master REC + Timestamp Note modal</text>
+<text x="476" y="639" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Snap Photo ↗  deep-links to Q1 Camera</text>
+<rect x="470" y="654" width="136" height="22" rx="4" fill="#2E2010" stroke="#5C3D14" stroke-width="1"/>
+<text x="538" y="669" font-family="'Space Mono', monospace" font-size="9" fill="#A07840" text-anchor="middle">↳ SCREEN 2-A</text>
+<rect x="622" y="654" width="156" height="22" rx="4" fill="#2E2010" stroke="#5C3D14" stroke-width="1"/>
+<text x="700" y="669" font-family="'Space Mono', monospace" font-size="9" fill="#A07840" text-anchor="middle">↳ SCREEN 3: File Dir</text>
+<text x="670" y="704" font-family="'Space Mono', monospace" font-size="8" fill="#6B5030" text-anchor="middle">Auto-deposits → audio.ikat</text>
+
+<!-- ════════════════════════════════════════
+     Q3: FILE DIRECTORY DETAIL
+════════════════════════════════════════ -->
+<rect x="1040" y="500" width="420" height="216" rx="8" fill="#231808" stroke="#C23B22" stroke-width="1.5" filter="url(#cardShadow)"/>
+<rect x="1046" y="506" width="408" height="204" rx="5" fill="none" stroke="#C23B22" stroke-width="0.5"/>
+<rect x="1050" y="492" width="130" height="20" rx="10" fill="#C23B22"/>
+<text x="1115" y="506" font-family="'Space Mono', monospace" font-size="9" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Q3 · FILE DIRECTORY</text>
+<text x="1250" y="534" font-family="Georgia, serif" font-size="17" fill="#F5E6C8" text-anchor="middle" font-weight="bold">File Directory</text>
+<text x="1250" y="554" font-family="'Space Mono', monospace" font-size="9" fill="#D4A017" text-anchor="middle">files.ikat</text>
+<line x1="1050" y1="564" x2="1450" y2="564" stroke="#3D2A10" stroke-width="1"/>
+<text x="1056" y="582" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Google Files folder grid (2 columns)</text>
+<text x="1056" y="601" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  VISUAL GALL / NOTES / AUDIO / PDFS</text>
+<text x="1056" y="620" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Audio playback modal — NO SAVE button</text>
+<text x="1056" y="639" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Receives all auto-deposited media</text>
+<rect x="1050" y="654" width="156" height="22" rx="4" fill="#2E2010" stroke="#5C3D14" stroke-width="1"/>
+<text x="1128" y="669" font-family="'Space Mono', monospace" font-size="9" fill="#A07840" text-anchor="middle">SCREEN 3 (Evening Triage)</text>
+<text x="1250" y="704" font-family="'Space Mono', monospace" font-size="8" fill="#6B5030" text-anchor="middle">Master archive for all cluster media</text>
+
+<!-- ════════════════════════════════════════
+     Q4: NOTES & DATA DETAIL
+════════════════════════════════════════ -->
+<rect x="1500" y="500" width="360" height="216" rx="8" fill="#231808" stroke="#C23B22" stroke-width="1.5" filter="url(#cardShadow)"/>
+<rect x="1506" y="506" width="348" height="204" rx="5" fill="none" stroke="#C23B22" stroke-width="0.5"/>
+<rect x="1510" y="492" width="96" height="20" rx="10" fill="#C23B22"/>
+<text x="1558" y="506" font-family="'Space Mono', monospace" font-size="9" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Q4 · NOTES</text>
+<text x="1680" y="534" font-family="Georgia, serif" font-size="17" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Notes &amp; Data Archive</text>
+<text x="1680" y="554" font-family="'Space Mono', monospace" font-size="9" fill="#D4A017" text-anchor="middle">notes.ikat</text>
+<line x1="1512" y1="564" x2="1850" y2="564" stroke="#3D2A10" stroke-width="1"/>
+<text x="1516" y="582" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Google Keep card grid</text>
+<text x="1516" y="601" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Format types: .xl  word.txt  .txt</text>
+<text x="1516" y="620" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  [ B ] Bold tool in note editor</text>
+<text x="1516" y="639" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">→  Inquiry_Prompts.txt → Teleprompter</text>
+<rect x="1510" y="654" width="130" height="22" rx="4" fill="#2E2010" stroke="#5C3D14" stroke-width="1"/>
+<text x="1575" y="669" font-family="'Space Mono', monospace" font-size="9" fill="#A07840" text-anchor="middle">SCREEN 4</text>
+<rect x="1656" y="654" width="156" height="22" rx="4" fill="#2E2010" stroke="#5C3D14" stroke-width="1"/>
+<text x="1734" y="669" font-family="'Space Mono', monospace" font-size="9" fill="#A07840" text-anchor="middle">↳ SCREEN 3: File Dir</text>
+<text x="1680" y="704" font-family="'Space Mono', monospace" font-size="8" fill="#6B5030" text-anchor="middle">Teleprompter source feed → Q2 Audio</text>
+
+<!-- ════════════════════════════════════════
+     CROSSLINK DATA FLOWS (bottom routing)
+════════════════════════════════════════ -->
+<!-- Q4 Notes → Q2 Audio: Teleprompter feed (parchment dotted) -->
+<path d="M1500,648 C1500,760 880,760 880,716" stroke="#F5E6C8" stroke-width="1.2" fill="none" stroke-dasharray="4,4" opacity="0.5" marker-end="url(#arrowParchment)"/>
+<!-- Label mid-arc -->
+<rect x="1070" y="750" width="220" height="20" rx="4" fill="#16100A" stroke="#3D2A10" stroke-width="0.5"/>
+<text x="1180" y="764" font-family="'Space Mono', monospace" font-size="8" fill="#A07840" text-anchor="middle">feeds teleprompter questions</text>
+
+<!-- Q2 Audio → Q1 Camera: Snap Photo ↗ (red dashed) -->
+<path d="M460,620 C340,620 420,640 420,716" stroke="#C23B22" stroke-width="1.2" fill="none" stroke-dasharray="4,4" opacity="0.6" marker-end="url(#arrowRed)"/>
+<rect x="310" y="750" width="150" height="20" rx="4" fill="#16100A" stroke="#3D2A10" stroke-width="0.5"/>
+<text x="385" y="764" font-family="'Space Mono', monospace" font-size="8" fill="#C23B22" text-anchor="middle">snap photo ↗ return ↩</text>
+
+<!-- All media → Q3 Files (auto-deposit, faint gold) -->
+<path d="M240,716 C240,800 1250,800 1250,716" stroke="#D4A017" stroke-width="0.8" fill="none" stroke-dasharray="2,5" opacity="0.25" marker-end="url(#arrowGold)"/>
+<rect x="650" y="790" width="300" height="20" rx="4" fill="#16100A" stroke="#3D2A10" stroke-width="0.5"/>
+<text x="800" y="804" font-family="'Space Mono', monospace" font-size="8" fill="#6B5030" text-anchor="middle">all media auto-deposits → files.ikat</text>
+
+<!-- ════════════════════════════════════════
+     LEGEND
+════════════════════════════════════════ -->
+<rect x="80" y="840" width="660" height="90" rx="6" fill="#231808" stroke="#3D2A10" stroke-width="1"/>
+<rect x="85" y="845" width="650" height="80" rx="4" fill="none" stroke="#3D2A10" stroke-width="0.5"/>
+<text x="100" y="866" font-family="'Space Mono', monospace" font-size="9" fill="#A07840" font-weight="bold" letter-spacing="2">LEGEND</text>
+<!-- Legend items row 1 -->
+<line x1="100" y1="884" x2="150" y2="884" stroke="#D4A017" stroke-width="2" marker-end="url(#arrowGold)"/>
+<text x="162" y="888" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">Screen navigation (tap to open)</text>
+<line x1="380" y1="884" x2="430" y2="884" stroke="#D4A017" stroke-width="1" stroke-dasharray="5,3" marker-end="url(#arrowGold)"/>
+<text x="444" y="888" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">Module branch navigation</text>
+<!-- Legend items row 2 -->
+<line x1="100" y1="910" x2="150" y2="910" stroke="#F5E6C8" stroke-width="1" stroke-dasharray="4,4" opacity="0.55" marker-end="url(#arrowParchment)"/>
+<text x="162" y="914" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">Data feed (relational push)</text>
+<line x1="380" y1="910" x2="430" y2="910" stroke="#C23B22" stroke-width="1" stroke-dasharray="4,4" opacity="0.7" marker-end="url(#arrowRed)"/>
+<text x="444" y="914" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F5E6C8">Deep-link &amp; return flow</text>
+
+<!-- HG/SS decorative divider line -->
+<line x1="80" y1="960" x2="1840" y2="960" stroke="#3D2A10" stroke-width="1"/>
+<!-- Small badge icons as divider markers -->
+<rect x="944" y="952" width="32" height="16" rx="8" fill="#D4A017"/>
+<text x="960" y="964" font-family="'Space Mono', monospace" font-size="8" fill="#16100A" text-anchor="middle">★</text>
+
+<!-- Footer note about offline-first -->
+<text x="960" y="988" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#A07840" text-anchor="middle">All data grouped under isolated cluster database containers  •  Zero internet required during field sessions</text>
+<text x="960" y="1010" font-family="'Space Mono', monospace" font-size="10" fill="#6B5030" text-anchor="middle">Pochampally Ikat  •  Cheriyal Painting  •  Kalamkari  — each a fully contained research database</text>
+
+<text x="1840" y="1060" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030" text-anchor="end">FieldScribe / Ethnix  ·  NIFT Hyderabad 2026</text>
+</svg>

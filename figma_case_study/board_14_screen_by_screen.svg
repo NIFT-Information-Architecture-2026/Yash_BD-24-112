@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="0.9" fill="#3D2A10" opacity="0.6"/>
+  </pattern>
+  <filter id="cardShadow">
+    <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000000" flood-opacity="0.6"/>
+  </filter>
+  <filter id="phoneShadow">
+    <feDropShadow dx="4" dy="8" stdDeviation="16" flood-color="#000000" flood-opacity="0.7"/>
+  </filter>
+</defs>
+
+<!-- BG -->
+<rect width="1920" height="1080" fill="#16100A"/>
+<rect width="1920" height="1080" fill="url(#dotGrid)"/>
+
+<!-- HEADER -->
+<rect x="0" y="0" width="1920" height="76" fill="#231808"/>
+<rect x="0" y="74" width="1920" height="2" fill="#D4A017"/>
+<rect x="80" y="20" width="260" height="30" rx="15" fill="#2E2010" stroke="#D4A017" stroke-width="1"/>
+<rect x="84" y="24" width="252" height="22" rx="12" fill="none" stroke="#D4A017" stroke-width="0.5"/>
+<text x="210" y="39" font-family="'Space Mono', monospace" font-size="10" fill="#D4A017" text-anchor="middle" font-weight="bold" letter-spacing="2">BOARD 14 · SCREEN GUIDE</text>
+<text x="380" y="47" font-family="Georgia, serif" font-size="24" fill="#F5E6C8" font-style="italic">Screen-by-Screen Walkthrough — All 6 Interfaces</text>
+<text x="1840" y="34" font-family="'Space Mono', monospace" font-size="10" fill="#6B5030" text-anchor="end">FIELDSCRIBE / ETHNIX</text>
+<text x="1840" y="52" font-family="'Space Mono', monospace" font-size="10" fill="#6B5030" text-anchor="end">INFORMATION ARCHITECTURE 2026</text>
+
+<!-- ════════════════════════════════════════
+     ROW 1 — SCREENS 1, 2, 2-A
+     Phones centered at x=200, 650, 1100 (phone w=200, h=360)
+     Row y start = 90
+════════════════════════════════════════ -->
+
+<!-- ─────── SCREEN 1: DB SELECTOR ─────── -->
+<g transform="translate(100, 90)">
+  <!-- Phone shell -->
+  <rect x="0" y="0" width="200" height="390" rx="24" fill="#0E0A06" stroke="#D4A017" stroke-width="2" filter="url(#phoneShadow)"/>
+  <rect x="4" y="4" width="192" height="382" rx="21" fill="none" stroke="#D4A017" stroke-width="0.5"/>
+  <!-- Notch -->
+  <rect x="68" y="8" width="64" height="10" rx="5" fill="#231808"/>
+  <!-- Screen area -->
+  <rect x="10" y="24" width="180" height="354" rx="10" fill="#16100A"/>
+  <!-- App header bar -->
+  <rect x="10" y="24" width="180" height="36" rx="10" fill="#231808"/>
+  <rect x="10" y="52" width="180" height="4" fill="#D4A017" opacity="0.6"/>
+  <text x="100" y="46" font-family="'Space Mono', monospace" font-size="7" fill="#D4A017" text-anchor="middle" font-weight="bold">FIELDSCRIBE ARCHIVE</text>
+  <!-- Cluster card 1 -->
+  <rect x="18" y="66" width="164" height="48" rx="6" fill="#231808" stroke="#D4A017" stroke-width="0.8"/>
+  <rect x="22" y="70" width="156" height="40" rx="4" fill="none" stroke="#D4A017" stroke-width="0.3"/>
+  <text x="30" y="82" font-family="Georgia, serif" font-size="8" fill="#F5E6C8">Pochampally Ikat</text>
+  <rect x="130" y="77" width="40" height="12" rx="6" fill="#D4A017"/>
+  <text x="150" y="86" font-family="'Space Mono', monospace" font-size="5" fill="#16100A" text-anchor="middle" font-weight="bold">ACTIVE</text>
+  <text x="30" y="97" font-family="'Space Mono', monospace" font-size="6" fill="#6B5030">audio.ikat · gallery.ikat</text>
+  <!-- Cluster card 2 -->
+  <rect x="18" y="122" width="164" height="48" rx="6" fill="#231808" stroke="#5C3D14" stroke-width="0.8"/>
+  <rect x="22" y="126" width="156" height="40" rx="4" fill="none" stroke="#5C3D14" stroke-width="0.3"/>
+  <text x="30" y="140" font-family="Georgia, serif" font-size="8" fill="#A07840">Cheriyal Painting</text>
+  <text x="30" y="155" font-family="'Space Mono', monospace" font-size="6" fill="#6B5030">Archived cluster</text>
+  <!-- Add new DB button -->
+  <rect x="18" y="178" width="164" height="30" rx="6" fill="#2E2010" stroke="#5C3D14" stroke-width="0.8"/>
+  <text x="100" y="197" font-family="'Space Mono', monospace" font-size="7" fill="#A07840" text-anchor="middle">+ Add New Repository</text>
+  <!-- Settings icon placeholder -->
+  <rect x="18" y="216" width="164" height="150" rx="6" fill="#231808" opacity="0.4"/>
+  <text x="100" y="296" font-family="'Space Mono', monospace" font-size="7" fill="#6B5030" text-anchor="middle">Profile / Settings area</text>
+</g>
+<!-- Screen 1 label card -->
+<rect x="310" y="94" width="280" height="82" rx="6" fill="#231808" stroke="#D4A017" stroke-width="1"/>
+<rect x="314" y="98" width="272" height="74" rx="4" fill="none" stroke="#D4A017" stroke-width="0.4"/>
+<rect x="316" y="87" width="80" height="18" rx="9" fill="#D4A017"/>
+<text x="356" y="99" font-family="'Space Mono', monospace" font-size="8" fill="#16100A" text-anchor="middle" font-weight="bold">SCREEN 1</text>
+<text x="450" y="118" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" text-anchor="middle" font-weight="bold">DB Selector</text>
+<text x="316" y="140" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Tap cluster to open Hub</text>
+<text x="316" y="155" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Archive + Add New Database</text>
+<text x="316" y="168" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Profile &amp; settings access</text>
+<!-- Callout connector -->
+<line x1="300" y1="284" x2="310" y2="142" stroke="#D4A017" stroke-width="0.8" stroke-dasharray="3,3" opacity="0.6"/>
+
+<!-- ─────── SCREEN 2: COMMAND HUB ─────── -->
+<g transform="translate(610, 90)">
+  <rect x="0" y="0" width="200" height="390" rx="24" fill="#0E0A06" stroke="#D4A017" stroke-width="2" filter="url(#phoneShadow)"/>
+  <rect x="4" y="4" width="192" height="382" rx="21" fill="none" stroke="#D4A017" stroke-width="0.5"/>
+  <rect x="68" y="8" width="64" height="10" rx="5" fill="#231808"/>
+  <rect x="10" y="24" width="180" height="354" rx="10" fill="#16100A"/>
+  <!-- Top bar with green dot -->
+  <rect x="10" y="24" width="180" height="38" rx="10" fill="#231808"/>
+  <circle cx="30" cy="43" r="5" fill="#4CAF50"/>
+  <text x="40" y="47" font-family="'Space Mono', monospace" font-size="6" fill="#4CAF50">Offline Local</text>
+  <text x="100" y="38" font-family="Georgia, serif" font-size="8" fill="#F5E6C8" text-anchor="middle" font-style="italic">Pochampally Ikat</text>
+  <!-- 4 Quadrant grid -->
+  <rect x="12" y="70" width="85" height="85" rx="8" fill="#231808" stroke="#D4A017" stroke-width="0.8"/>
+  <rect x="16" y="74" width="77" height="77" rx="5" fill="none" stroke="#D4A017" stroke-width="0.3"/>
+  <text x="54" y="108" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">VISUAL</text>
+  <text x="54" y="118" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">BANK</text>
+  <text x="54" y="130" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">Q1</text>
+
+  <rect x="103" y="70" width="85" height="85" rx="8" fill="#231808" stroke="#D4A017" stroke-width="0.8"/>
+  <rect x="107" y="74" width="77" height="77" rx="5" fill="none" stroke="#D4A017" stroke-width="0.3"/>
+  <text x="145" y="108" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">AUDIO</text>
+  <text x="145" y="118" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">HUD</text>
+  <text x="145" y="130" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">Q2</text>
+
+  <rect x="12" y="162" width="85" height="85" rx="8" fill="#231808" stroke="#D4A017" stroke-width="0.8"/>
+  <rect x="16" y="166" width="77" height="77" rx="5" fill="none" stroke="#D4A017" stroke-width="0.3"/>
+  <text x="54" y="200" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">FILE</text>
+  <text x="54" y="210" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">DIRECTORY</text>
+  <text x="54" y="222" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">Q3</text>
+
+  <rect x="103" y="162" width="85" height="85" rx="8" fill="#231808" stroke="#D4A017" stroke-width="0.8"/>
+  <rect x="107" y="166" width="77" height="77" rx="5" fill="none" stroke="#D4A017" stroke-width="0.3"/>
+  <text x="145" y="200" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">NOTES</text>
+  <text x="145" y="210" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">&amp; DATA</text>
+  <text x="145" y="222" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">Q4</text>
+</g>
+<!-- Screen 2 label -->
+<rect x="820" y="94" width="280" height="90" rx="6" fill="#231808" stroke="#D4A017" stroke-width="1"/>
+<rect x="824" y="98" width="272" height="82" rx="4" fill="none" stroke="#D4A017" stroke-width="0.4"/>
+<rect x="826" y="87" width="88" height="18" rx="9" fill="#D4A017"/>
+<text x="870" y="99" font-family="'Space Mono', monospace" font-size="8" fill="#16100A" text-anchor="middle" font-weight="bold">SCREEN 2</text>
+<text x="960" y="120" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Command Hub</text>
+<text x="826" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  4 archival quadrants at a glance</text>
+<text x="826" y="157" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Green dot = Offline Local status</text>
+<text x="826" y="172" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Tap any quadrant to deep-dive</text>
+<line x1="810" y1="284" x2="820" y2="148" stroke="#D4A017" stroke-width="0.8" stroke-dasharray="3,3" opacity="0.6"/>
+
+<!-- ─────── SCREEN 2-A: AUDIO HUD ─────── -->
+<g transform="translate(1120, 90)">
+  <rect x="0" y="0" width="200" height="390" rx="24" fill="#0E0A06" stroke="#C23B22" stroke-width="2" filter="url(#phoneShadow)"/>
+  <rect x="4" y="4" width="192" height="382" rx="21" fill="none" stroke="#C23B22" stroke-width="0.5"/>
+  <rect x="68" y="8" width="64" height="10" rx="5" fill="#231808"/>
+  <rect x="10" y="24" width="180" height="354" rx="10" fill="#16100A"/>
+  <!-- Header -->
+  <rect x="10" y="24" width="180" height="30" rx="10" fill="#231808"/>
+  <text x="100" y="43" font-family="'Space Mono', monospace" font-size="7" fill="#F5E6C8" text-anchor="middle">audio.ikat</text>
+  <!-- Pixel switcher tabs -->
+  <rect x="12" y="58" width="176" height="22" rx="6" fill="#231808"/>
+  <rect x="12" y="58" width="84" height="22" rx="6" fill="#F5E6C8"/>
+  <text x="54" y="73" font-family="'Space Mono', monospace" font-size="7" fill="#16100A" text-anchor="middle" font-weight="bold">Waveform</text>
+  <text x="142" y="73" font-family="'Space Mono', monospace" font-size="7" fill="#6B5030" text-anchor="middle">Transcript</text>
+  <!-- Waveform bars -->
+  <rect x="20" y="88" width="160" height="66" rx="6" fill="#231808" stroke="#5C3D14" stroke-width="0.5"/>
+  <rect x="30" y="130" width="5" height="16" rx="2" fill="#D4A017"/>
+  <rect x="40" y="118" width="5" height="28" rx="2" fill="#D4A017"/>
+  <rect x="50" y="108" width="5" height="38" rx="2" fill="#C23B22"/>
+  <rect x="60" y="124" width="5" height="22" rx="2" fill="#D4A017"/>
+  <rect x="70" y="104" width="5" height="42" rx="2" fill="#C23B22"/>
+  <rect x="80" y="116" width="5" height="30" rx="2" fill="#D4A017"/>
+  <rect x="90" y="128" width="5" height="18" rx="2" fill="#D4A017"/>
+  <rect x="100" y="110" width="5" height="36" rx="2" fill="#C23B22"/>
+  <rect x="110" y="122" width="5" height="24" rx="2" fill="#D4A017"/>
+  <rect x="120" y="106" width="5" height="40" rx="2" fill="#C23B22"/>
+  <rect x="130" y="120" width="5" height="26" rx="2" fill="#D4A017"/>
+  <rect x="140" y="130" width="5" height="16" rx="2" fill="#D4A017"/>
+  <rect x="150" y="112" width="5" height="34" rx="2" fill="#C23B22"/>
+  <text x="30" y="145" font-family="'Space Mono', monospace" font-size="6" fill="#C23B22" font-weight="bold">REC 04:32</text>
+  <text x="156" y="145" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="end">44.1 kHz</text>
+  <!-- Teleprompter box -->
+  <rect x="12" y="162" width="176" height="68" rx="6" fill="#2E2010" stroke="#D4A017" stroke-width="0.8"/>
+  <rect x="16" y="166" width="168" height="60" rx="4" fill="none" stroke="#D4A017" stroke-width="0.3"/>
+  <text x="20" y="176" font-family="'Space Mono', monospace" font-size="5" fill="#D4A017">Q 3 of 5 · linked</text>
+  <text x="100" y="192" font-family="Georgia, serif" font-size="8" fill="#F5E6C8" text-anchor="middle">How many dyeing cycles</text>
+  <text x="100" y="203" font-family="Georgia, serif" font-size="8" fill="#F5E6C8" text-anchor="middle">before loom mounting?</text>
+  <!-- < > arrows -->
+  <circle cx="30" cy="220" r="8" fill="#231808" stroke="#5C3D14" stroke-width="0.5"/>
+  <text x="30" y="224" font-family="'Space Mono', monospace" font-size="8" fill="#A07840" text-anchor="middle">&lt;</text>
+  <circle cx="170" cy="220" r="8" fill="#231808" stroke="#5C3D14" stroke-width="0.5"/>
+  <text x="170" y="224" font-family="'Space Mono', monospace" font-size="8" fill="#A07840" text-anchor="middle">&gt;</text>
+  <!-- Bottom thumb zone -->
+  <rect x="12" y="238" width="52" height="38" rx="6" fill="#231808" stroke="#5C3D14" stroke-width="0.5"/>
+  <text x="38" y="258" font-family="'Space Mono', monospace" font-size="5" fill="#A07840" text-anchor="middle">+Stamp</text>
+  <rect x="74" y="234" width="52" height="46" rx="8" fill="#C23B22"/>
+  <text x="100" y="262" font-family="'Space Mono', monospace" font-size="12" fill="#F5E6C8" text-anchor="middle">❚❚</text>
+  <rect x="136" y="238" width="52" height="38" rx="6" fill="#231808" stroke="#5C3D14" stroke-width="0.5"/>
+  <text x="162" y="258" font-family="'Space Mono', monospace" font-size="5" fill="#A07840" text-anchor="middle">Photo↗</text>
+</g>
+<!-- Screen 2-A label -->
+<rect x="1330" y="94" width="300" height="118" rx="6" fill="#231808" stroke="#C23B22" stroke-width="1"/>
+<rect x="1334" y="98" width="292" height="110" rx="4" fill="none" stroke="#C23B22" stroke-width="0.4"/>
+<rect x="1336" y="87" width="96" height="18" rx="9" fill="#C23B22"/>
+<text x="1384" y="99" font-family="'Space Mono', monospace" font-size="8" fill="#F5E6C8" text-anchor="middle" font-weight="bold">SCREEN 2-A</text>
+<text x="1480" y="120" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Audio &amp; Teleprompter HUD</text>
+<text x="1336" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Waveform / Transcription switcher</text>
+<text x="1336" y="157" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Questions via [ &lt; ] [ &gt; ] only</text>
+<text x="1336" y="172" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Master REC button (center, red)</text>
+<text x="1336" y="187" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Photo ↗ deep-links to Camera</text>
+<line x1="1320" y1="260" x2="1330" y2="165" stroke="#C23B22" stroke-width="0.8" stroke-dasharray="3,3" opacity="0.6"/>
+
+<!-- DIVIDER ROW -->
+<line x1="80" y1="510" x2="1840" y2="510" stroke="#3D2A10" stroke-width="1"/>
+<rect x="934" y="503" width="52" height="14" rx="7" fill="#D4A017"/>
+<text x="960" y="514" font-family="'Space Mono', monospace" font-size="8" fill="#16100A" text-anchor="middle" font-weight="bold">●</text>
+<text x="90" y="525" font-family="'Space Mono', monospace" font-size="9" fill="#A07840" letter-spacing="2">SCREENS 2-B  ·  3  ·  4</text>
+
+<!-- ════════════════════════════════════════
+     ROW 2 — SCREENS 2-B, 3, 4
+     Phones at x=100, 610, 1120, row y=534
+════════════════════════════════════════ -->
+
+<!-- ─────── SCREEN 2-B: CAMERA ─────── -->
+<g transform="translate(100, 534)">
+  <rect x="0" y="0" width="200" height="390" rx="24" fill="#000000" stroke="#D4A017" stroke-width="2" filter="url(#phoneShadow)"/>
+  <rect x="4" y="4" width="192" height="382" rx="21" fill="none" stroke="#D4A017" stroke-width="0.5"/>
+  <rect x="68" y="8" width="64" height="10" rx="5" fill="#111"/>
+  <!-- Camera screen (dark) -->
+  <rect x="10" y="24" width="180" height="354" rx="10" fill="#050504"/>
+  <!-- Mode badge -->
+  <text x="100" y="46" font-family="'Space Mono', monospace" font-size="7" fill="#F5E6C8" text-anchor="middle" font-weight="bold">● Photo Mode</text>
+  <!-- Return banner -->
+  <rect x="12" y="54" width="176" height="20" rx="4" fill="#2E2010" stroke="#C23B22" stroke-width="0.5"/>
+  <text x="100" y="67" font-family="'Space Mono', monospace" font-size="5" fill="#C23B22" text-anchor="middle">🎙 Audio paused — Return ↩</text>
+  <!-- Viewfinder + 3x3 grid -->
+  <rect x="12" y="80" width="176" height="210" rx="6" fill="#0A0908" stroke="#444" stroke-width="0.5"/>
+  <!-- Grid lines -->
+  <line x1="70" y1="80" x2="70" y2="290" stroke="#FFFFFF" stroke-width="0.4" opacity="0.3"/>
+  <line x1="130" y1="80" x2="130" y2="290" stroke="#FFFFFF" stroke-width="0.4" opacity="0.3"/>
+  <line x1="12" y1="150" x2="188" y2="150" stroke="#FFFFFF" stroke-width="0.4" opacity="0.3"/>
+  <line x1="12" y1="220" x2="188" y2="220" stroke="#FFFFFF" stroke-width="0.4" opacity="0.3"/>
+  <text x="100" y="192" font-family="'Space Mono', monospace" font-size="6" fill="#6B5030" text-anchor="middle">Subject: Loom Reed</text>
+  <!-- Bottom camera bar -->
+  <!-- Gallery thumb -->
+  <rect x="18" y="300" width="38" height="38" rx="8" fill="#231808" stroke="#5C3D14" stroke-width="0.5"/>
+  <text x="37" y="323" font-family="'Space Mono', monospace" font-size="6" fill="#A07840" text-anchor="middle">36</text>
+  <!-- White shutter - Photo mode -->
+  <circle cx="100" cy="319" r="20" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="100" cy="319" r="14" fill="#FDFCFA"/>
+  <!-- Mode switcher: shows Video icon in photo mode -->
+  <rect x="144" y="300" width="38" height="38" rx="8" fill="#231808" stroke="#5C3D14" stroke-width="0.5"/>
+  <text x="163" y="323" font-family="'Space Mono', monospace" font-size="8" fill="#A07840" text-anchor="middle">▶⬜</text>
+</g>
+<!-- Screen 2-B label -->
+<rect x="310" y="538" width="290" height="136" rx="6" fill="#231808" stroke="#D4A017" stroke-width="1"/>
+<rect x="314" y="542" width="282" height="128" rx="4" fill="none" stroke="#D4A017" stroke-width="0.4"/>
+<rect x="316" y="531" width="96" height="18" rx="9" fill="#D4A017"/>
+<text x="364" y="543" font-family="'Space Mono', monospace" font-size="8" fill="#16100A" text-anchor="middle" font-weight="bold">SCREEN 2-B</text>
+<text x="455" y="564" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Camera &amp; Visual Directory</text>
+<text x="316" y="586" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  3×3 composition grid viewfinder</text>
+<text x="316" y="601" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Photo: solid white circle shutter</text>
+<text x="316" y="616" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Video: switches to red circle</text>
+<text x="316" y="631" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Bottom-right icon switches mode</text>
+<text x="316" y="646" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Side-slide gallery drawer (thumb)</text>
+<text x="316" y="661" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Audio return banner when deep-linked</text>
+<line x1="300" y1="729" x2="310" y2="615" stroke="#D4A017" stroke-width="0.8" stroke-dasharray="3,3" opacity="0.6"/>
+
+<!-- ─────── SCREEN 3: FILE DIRECTORY ─────── -->
+<g transform="translate(610, 534)">
+  <rect x="0" y="0" width="200" height="390" rx="24" fill="#0E0A06" stroke="#D4A017" stroke-width="2" filter="url(#phoneShadow)"/>
+  <rect x="4" y="4" width="192" height="382" rx="21" fill="none" stroke="#D4A017" stroke-width="0.5"/>
+  <rect x="68" y="8" width="64" height="10" rx="5" fill="#231808"/>
+  <rect x="10" y="24" width="180" height="354" rx="10" fill="#16100A"/>
+  <!-- Header -->
+  <rect x="10" y="24" width="180" height="30" rx="10" fill="#231808"/>
+  <text x="100" y="43" font-family="'Space Mono', monospace" font-size="7" fill="#F5E6C8" text-anchor="middle">files.ikat</text>
+  <text x="20" y="72" font-family="Georgia, serif" font-size="10" fill="#F5E6C8" font-style="italic">File Directory</text>
+  <!-- Folder grid 2x2 -->
+  <rect x="12" y="80" width="80" height="74" rx="8" fill="#231808" stroke="#D4A017" stroke-width="0.8"/>
+  <rect x="16" y="84" width="72" height="66" rx="5" fill="none" stroke="#D4A017" stroke-width="0.3"/>
+  <text x="52" y="122" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">VISUAL</text>
+  <text x="52" y="132" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">36 files</text>
+
+  <rect x="104" y="80" width="80" height="74" rx="8" fill="#231808" stroke="#D4A017" stroke-width="0.8"/>
+  <rect x="108" y="84" width="72" height="66" rx="5" fill="none" stroke="#D4A017" stroke-width="0.3"/>
+  <text x="144" y="122" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">NOTES</text>
+  <text x="144" y="132" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">5 docs</text>
+
+  <rect x="12" y="162" width="80" height="74" rx="8" fill="#231808" stroke="#D4A017" stroke-width="0.8"/>
+  <rect x="16" y="166" width="72" height="66" rx="5" fill="none" stroke="#D4A017" stroke-width="0.3"/>
+  <text x="52" y="204" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">AUDIO</text>
+  <text x="52" y="214" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">4 files</text>
+
+  <rect x="104" y="162" width="80" height="74" rx="8" fill="#231808" stroke="#D4A017" stroke-width="0.8"/>
+  <rect x="108" y="166" width="72" height="66" rx="5" fill="none" stroke="#D4A017" stroke-width="0.3"/>
+  <text x="144" y="204" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">PDFS</text>
+  <text x="144" y="214" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">2 refs</text>
+
+  <!-- Playback modal excerpt -->
+  <rect x="22" y="248" width="156" height="90" rx="6" fill="#2E2010" stroke="#5C3D14" stroke-width="0.8"/>
+  <text x="100" y="264" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">Session_01_Ramulu.m4a</text>
+  <rect x="32" y="272" width="136" height="6" rx="3" fill="#5C3D14"/>
+  <rect x="32" y="272" width="62" height="6" rx="3" fill="#F5E6C8"/>
+  <text x="100" y="295" font-family="'Space Mono', monospace" font-size="6" fill="#A07840" text-anchor="middle">▶  01:42 / 04:32</text>
+  <!-- NO SAVE badge -->
+  <rect x="32" y="310" width="80" height="16" rx="8" fill="#C23B22" opacity="0.9"/>
+  <text x="72" y="321" font-family="'Space Mono', monospace" font-size="7" fill="#F5E6C8" text-anchor="middle" font-weight="bold">NO SAVE</text>
+  <rect x="122" y="310" width="50" height="16" rx="8" fill="#231808" stroke="#5C3D14" stroke-width="0.5"/>
+  <text x="147" y="321" font-family="'Space Mono', monospace" font-size="7" fill="#A07840" text-anchor="middle">Done</text>
+</g>
+<!-- Screen 3 label -->
+<rect x="820" y="538" width="280" height="120" rx="6" fill="#231808" stroke="#D4A017" stroke-width="1"/>
+<rect x="824" y="542" width="272" height="112" rx="4" fill="none" stroke="#D4A017" stroke-width="0.4"/>
+<rect x="826" y="531" width="88" height="18" rx="9" fill="#D4A017"/>
+<text x="870" y="543" font-family="'Space Mono', monospace" font-size="8" fill="#16100A" text-anchor="middle" font-weight="bold">SCREEN 3</text>
+<text x="960" y="564" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" text-anchor="middle" font-weight="bold">File Directory</text>
+<text x="826" y="586" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Google Files folder grid (2 col)</text>
+<text x="826" y="601" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  VISUAL / NOTES / AUDIO / PDFS</text>
+<text x="826" y="616" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Audio: Playback-only modal</text>
+<rect x="826" y="628" width="200" height="20" rx="10" fill="#C23B22"/>
+<text x="926" y="642" font-family="'Space Mono', monospace" font-size="9" fill="#F5E6C8" text-anchor="middle" font-weight="bold">NO SAVE BUTTON in audio player</text>
+<line x1="810" y1="729" x2="820" y2="620" stroke="#D4A017" stroke-width="0.8" stroke-dasharray="3,3" opacity="0.6"/>
+
+<!-- ─────── SCREEN 4: NOTES GRID ─────── -->
+<g transform="translate(1120, 534)">
+  <rect x="0" y="0" width="200" height="390" rx="24" fill="#0E0A06" stroke="#D4A017" stroke-width="2" filter="url(#phoneShadow)"/>
+  <rect x="4" y="4" width="192" height="382" rx="21" fill="none" stroke="#D4A017" stroke-width="0.5"/>
+  <rect x="68" y="8" width="64" height="10" rx="5" fill="#231808"/>
+  <rect x="10" y="24" width="180" height="354" rx="10" fill="#16100A"/>
+  <rect x="10" y="24" width="180" height="30" rx="10" fill="#231808"/>
+  <text x="100" y="43" font-family="'Space Mono', monospace" font-size="7" fill="#F5E6C8" text-anchor="middle">notes.ikat</text>
+  <text x="20" y="72" font-family="Georgia, serif" font-size="10" fill="#F5E6C8" font-style="italic">Notes &amp; Documents</text>
+  <!-- Note cards 2x2 grid -->
+  <!-- Card 1: xl -->
+  <rect x="12" y="80" width="80" height="80" rx="8" fill="#231808" stroke="#5C3D14" stroke-width="0.8"/>
+  <rect x="16" y="82" width="36" height="14" rx="7" fill="#4CAF50" opacity="0.9"/>
+  <text x="34" y="92" font-family="'Space Mono', monospace" font-size="6" fill="#16100A" text-anchor="middle" font-weight="bold">.xl</text>
+  <text x="52" y="118" font-family="'Space Mono', monospace" font-size="6" fill="#A07840" text-anchor="middle">Yarn_Count</text>
+  <text x="52" y="130" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">Spreadsheet</text>
+  <!-- Card 2: word -->
+  <rect x="104" y="80" width="80" height="80" rx="8" fill="#231808" stroke="#5C3D14" stroke-width="0.8"/>
+  <rect x="108" y="82" width="50" height="14" rx="7" fill="#3B82F6" opacity="0.8"/>
+  <text x="133" y="92" font-family="'Space Mono', monospace" font-size="5" fill="#F5E6C8" text-anchor="middle" font-weight="bold">word.txt</text>
+  <text x="144" y="118" font-family="'Space Mono', monospace" font-size="6" fill="#A07840" text-anchor="middle">Ramulu_Int</text>
+  <text x="144" y="130" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">Word Doc</text>
+  <!-- Card 3: txt -->
+  <rect x="12" y="168" width="80" height="80" rx="8" fill="#231808" stroke="#5C3D14" stroke-width="0.8"/>
+  <rect x="16" y="170" width="36" height="14" rx="7" fill="#D4A017" opacity="0.9"/>
+  <text x="34" y="180" font-family="'Space Mono', monospace" font-size="6" fill="#16100A" text-anchor="middle" font-weight="bold">.txt</text>
+  <text x="52" y="208" font-family="'Space Mono', monospace" font-size="6" fill="#A07840" text-anchor="middle">Dye_Formula</text>
+  <text x="52" y="218" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">Raw Text</text>
+  <!-- Card 4: inquiry prompts -->
+  <rect x="104" y="168" width="80" height="80" rx="8" fill="#231808" stroke="#C23B22" stroke-width="0.8"/>
+  <rect x="108" y="170" width="36" height="14" rx="7" fill="#C23B22" opacity="0.9"/>
+  <text x="126" y="180" font-family="'Space Mono', monospace" font-size="5" fill="#F5E6C8" text-anchor="middle" font-weight="bold">.txt</text>
+  <text x="144" y="208" font-family="'Space Mono', monospace" font-size="5" fill="#A07840" text-anchor="middle">Inquiry_Prmpt</text>
+  <text x="144" y="218" font-family="'Space Mono', monospace" font-size="5" fill="#C23B22" text-anchor="middle">→ Teleprompter</text>
+  <!-- Note editor modal excerpt -->
+  <rect x="20" y="260" width="160" height="90" rx="6" fill="#2E2010" stroke="#D4A017" stroke-width="0.8"/>
+  <text x="100" y="276" font-family="'Space Mono', monospace" font-size="6" fill="#D4A017" text-anchor="middle">New Research Note</text>
+  <!-- Toolbar with B button -->
+  <rect x="28" y="282" width="144" height="18" rx="4" fill="#16100A" stroke="#5C3D14" stroke-width="0.5"/>
+  <rect x="30" y="284" width="14" height="14" rx="3" fill="#231808" stroke="#5C3D14" stroke-width="0.5"/>
+  <text x="37" y="295" font-family="Georgia, serif" font-size="9" fill="#F5E6C8" text-anchor="middle" font-weight="bold">B</text>
+  <text x="90" y="295" font-family="'Space Mono', monospace" font-size="5" fill="#6B5030" text-anchor="middle">select text, tap B to bold</text>
+  <!-- Content area -->
+  <rect x="28" y="306" width="144" height="30" rx="3" fill="#16100A" stroke="#5C3D14" stroke-width="0.3"/>
+  <text x="36" y="325" font-family="Georgia, serif" font-size="7" fill="#A07840" font-style="italic">Type field notes here...</text>
+  <!-- (+) FAB -->
+  <rect x="148" y="302" width="22" height="22" rx="6" fill="#F5E6C8"/>
+  <text x="159" y="317" font-family="Georgia, serif" font-size="12" fill="#16100A" text-anchor="middle" font-weight="bold">+</text>
+</g>
+<!-- Screen 4 label -->
+<rect x="1330" y="538" width="300" height="120" rx="6" fill="#231808" stroke="#D4A017" stroke-width="1"/>
+<rect x="1334" y="542" width="292" height="112" rx="4" fill="none" stroke="#D4A017" stroke-width="0.4"/>
+<rect x="1336" y="531" width="88" height="18" rx="9" fill="#D4A017"/>
+<text x="1380" y="543" font-family="'Space Mono', monospace" font-size="8" fill="#16100A" text-anchor="middle" font-weight="bold">SCREEN 4</text>
+<text x="1480" y="564" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" text-anchor="middle" font-weight="bold">Notes &amp; Data Archive</text>
+<text x="1336" y="586" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Google Keep 2-col card grid</text>
+<text x="1336" y="601" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Format pills: .xl  word.txt  .txt</text>
+<text x="1336" y="616" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  [ B ] Bold button in note editor</text>
+<text x="1336" y="631" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Inquiry_Prompts → Teleprompter</text>
+<text x="1336" y="646" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#A07840">→  Floating (+) FAB to create note</text>
+<line x1="1320" y1="729" x2="1330" y2="638" stroke="#D4A017" stroke-width="0.8" stroke-dasharray="3,3" opacity="0.6"/>
+
+<!-- FOOTER -->
+<line x1="80" y1="960" x2="1840" y2="960" stroke="#3D2A10" stroke-width="1"/>
+<rect x="934" y="952" width="52" height="14" rx="7" fill="#D4A017"/>
+<text x="960" y="964" font-family="'Space Mono', monospace" font-size="8" fill="#16100A" text-anchor="middle" font-weight="bold">★</text>
+<text x="960" y="992" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#A07840" text-anchor="middle">All screens accessed via Q-tap from Command Hub  •  Audio HUD and Camera are sub-screens of Q2 and Q1</text>
+<text x="1840" y="1060" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030" text-anchor="end">FieldScribe / Ethnix  ·  NIFT Hyderabad 2026</text>
+</svg>
