@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap');
+      .serif { font-family: 'Newsreader', serif; }
+      .sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .mono { font-family: 'Space Mono', monospace; }
+    </style>
+    <linearGradient id="curveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F04E23" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#F04E23" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#121212"/>
+
+  <!-- Top Header -->
+  <g transform="translate(100, 70)">
+    <rect x="0" y="0" width="180" height="32" rx="16" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="90" y="21" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">EXPERIENCE JOURNEY</text>
+    <text x="210" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">Field Lifecycle Touchpoints, Friction Curves &amp; Delight Opportunities</text>
+    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">NIFT FC 2026</text>
+    <line x1="0" y1="50" x2="1720" y2="50" stroke="#2C2C2E" stroke-width="1"/>
+  </g>
+
+  <!-- Big Title -->
+  <g transform="translate(100, 150)">
+    <text x="0" y="30" class="mono" font-size="12" font-weight="700" fill="#F04E23" letter-spacing="3">END-TO-END FIELD MAPPING</text>
+    <text x="0" y="80" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">User Journey Map: 5 Stages of Immersion</text>
+    <text x="0" y="115" class="sans" font-size="16" fill="#8E8E93">Tracing researcher mental states from pre-field briefing to post-field synthesis.</text>
+  </g>
+
+  <!-- Main Journey Table Container -->
+  <g transform="translate(100, 290)">
+    <rect x="0" y="0" width="1720" height="520" rx="28" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+
+    <!-- 5 Columns Header Row -->
+    <g transform="translate(0, 0)">
+      <!-- Stage 1 -->
+      <rect x="0" y="0" width="344" height="60" rx="0" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="0.5"/>
+      <text x="172" y="36" class="mono" font-size="12" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">01. PREPARATION</text>
+
+      <!-- Stage 2 -->
+      <rect x="344" y="0" width="344" height="60" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="0.5"/>
+      <text x="516" y="36" class="mono" font-size="12" font-weight="700" fill="#D8C8B0" text-anchor="middle" letter-spacing="2">02. ARRIVAL &amp; CALIBRATE</text>
+
+      <!-- Stage 3 -->
+      <rect x="688" y="0" width="344" height="60" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="0.5"/>
+      <text x="860" y="36" class="mono" font-size="12" font-weight="700" fill="#F7EEDB" text-anchor="middle" letter-spacing="2">03. ACTIVE INTERVIEW</text>
+
+      <!-- Stage 4 -->
+      <rect x="1032" y="0" width="344" height="60" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="0.5"/>
+      <text x="1204" y="36" class="mono" font-size="12" font-weight="700" fill="#34C759" text-anchor="middle" letter-spacing="2">04. EVENING TRIAGE</text>
+
+      <!-- Stage 5 -->
+      <rect x="1376" y="0" width="344" height="60" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="0.5"/>
+      <text x="1548" y="36" class="mono" font-size="12" font-weight="700" fill="#64D2FF" text-anchor="middle" letter-spacing="2">05. DESK SYNTHESIS</text>
+    </g>
+
+    <!-- Row 1: Actions & Touchpoints -->
+    <g transform="translate(0, 60)">
+      <rect x="0" y="0" width="1720" height="90" fill="#141416" stroke="#2C2C2E" stroke-width="0.5"/>
+      <g class="sans" font-size="12" fill="#E5E5EA">
+        <!-- Col 1 -->
+        <text x="24" y="35" font-weight="700" fill="#FDFCFA">Pre-loads GI specs &amp; templates</text>
+        <text x="24" y="55" fill="#8E8E93">Touchpoint: Screen 1 Database Creator</text>
+
+        <!-- Col 2 -->
+        <text x="368" y="35" font-weight="700" fill="#FDFCFA">Enters pit-loom shed, tests mic</text>
+        <text x="368" y="55" fill="#8E8E93">Touchpoint: Screen 2 Command Hub</text>
+
+        <!-- Col 3 -->
+        <text x="712" y="35" font-weight="700" fill="#FDFCFA">Records voice, snaps warp photos</text>
+        <text x="712" y="55" fill="#8E8E93">Touchpoint: Screen 2-A HUD / 2-B Camera</text>
+
+        <!-- Col 4 -->
+        <text x="1056" y="35" font-weight="700" fill="#FDFCFA">Inspects files &amp; logs yarn costs</text>
+        <text x="1056" y="55" fill="#8E8E93">Touchpoint: Screen 3 Files / Screen 4 Notes</text>
+
+        <!-- Col 5 -->
+        <text x="1400" y="35" font-weight="700" fill="#FDFCFA">Exports case study for jury</text>
+        <text x="1400" y="55" fill="#8E8E93">Touchpoint: Unified Cluster Export</text>
+      </g>
+    </g>
+
+    <!-- Row 2: Emotional Curve Graph (Like reference graph) -->
+    <g transform="translate(0, 150)">
+      <rect x="0" y="0" width="1720" height="180" fill="#18181A" stroke="#2C2C2E" stroke-width="0.5"/>
+      
+      <!-- Subtle Grid Lines -->
+      <line x1="0" y1="45" x2="1720" y2="45" stroke="#2C2C2E" stroke-dasharray="4 4"/>
+      <line x1="0" y1="90" x2="1720" y2="90" stroke="#2C2C2E" stroke-dasharray="4 4"/>
+      <line x1="0" y1="135" x2="1720" y2="135" stroke="#2C2C2E" stroke-dasharray="4 4"/>
+      
+      <text x="24" y="35" class="mono" font-size="10" fill="#34C759">DELIGHT (+)</text>
+      <text x="24" y="160" class="mono" font-size="10" fill="#F04E23">FRUSTRATION (-)</text>
+
+      <!-- Curve Path -->
+      <path d="M 172 110 Q 344 140, 516 70 T 860 40 T 1204 80 T 1548 30" fill="none" stroke="#F04E23" stroke-width="3"/>
+      <!-- Curve Fill -->
+      <path d="M 172 110 Q 344 140, 516 70 T 860 40 T 1204 80 T 1548 30 L 1548 180 L 172 180 Z" fill="url(#curveGrad)"/>
+
+      <!-- Node Points on Curve -->
+      <circle cx="172" cy="110" r="6" fill="#F7EEDB" stroke="#121212" stroke-width="2"/>
+      <text x="172" y="95" class="mono" font-size="11" fill="#F7EEDB" text-anchor="middle">Hesitant</text>
+
+      <circle cx="516" cy="70" r="6" fill="#F7EEDB" stroke="#121212" stroke-width="2"/>
+      <text x="516" y="55" class="mono" font-size="11" fill="#F7EEDB" text-anchor="middle">Focused</text>
+
+      <circle cx="860" cy="40" r="7" fill="#34C759" stroke="#121212" stroke-width="2"/>
+      <text x="860" y="25" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle">High Confidence</text>
+
+      <circle cx="1204" cy="80" r="6" fill="#F7EEDB" stroke="#121212" stroke-width="2"/>
+      <text x="1204" y="65" class="mono" font-size="11" fill="#F7EEDB" text-anchor="middle">Fatigued but Organized</text>
+
+      <circle cx="1548" cy="30" r="7" fill="#34C759" stroke="#121212" stroke-width="2"/>
+      <text x="1548" y="18" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle">Empowered</text>
+    </g>
+
+    <!-- Row 3: Delights & System Opportunities -->
+    <g transform="translate(0, 330)">
+      <rect x="0" y="0" width="1720" height="190" fill="#141416" stroke="#2C2C2E" stroke-width="0.5"/>
+      
+      <g class="sans" font-size="12" fill="#8E8E93">
+        <!-- Col 1 -->
+        <g transform="translate(24, 25)">
+          <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F04E23">OPPORTUNITY</text>
+          <text x="0" y="22" font-weight="600" fill="#FDFCFA">One-Click Cluster Setup</text>
+          <text x="0" y="44">Pre-configures local cluster database</text>
+          <text x="0" y="62">with GI specs and artisan fields.</text>
+        </g>
+
+        <!-- Col 2 -->
+        <g transform="translate(368, 25)">
+          <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#D8C8B0">OPPORTUNITY</text>
+          <text x="0" y="22" font-weight="600" fill="#FDFCFA">Ambient Calibrator</text>
+          <text x="0" y="44">Visual dB noise meter guarantees</text>
+          <text x="0" y="62">voice isolation before speaking.</text>
+        </g>
+
+        <!-- Col 3 -->
+        <g transform="translate(712, 25)">
+          <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#34C759">DELIGHT FEATURE</text>
+          <text x="0" y="22" font-weight="600" fill="#FDFCFA">Seamless Return-to-Audio</text>
+          <text x="0" y="44">Jump to camera to snap shuttle</text>
+          <text x="0" y="62">and return with zero recording loss.</text>
+        </g>
+
+        <!-- Col 4 -->
+        <g transform="translate(1056, 25)">
+          <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F7EEDB">DELIGHT FEATURE</text>
+          <text x="0" y="22" font-weight="600" fill="#FDFCFA">Playback-Only Files</text>
+          <text x="0" y="44">Clean file directory without save</text>
+          <text x="0" y="62">confusion; rich note editor modal.</text>
+        </g>
+
+        <!-- Col 5 -->
+        <g transform="translate(1400, 25)">
+          <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#64D2FF">IMPACT</text>
+          <text x="0" y="22" font-weight="600" fill="#FDFCFA">Instant Jury Export</text>
+          <text x="0" y="44">Photos, audio quotes, and wage</text>
+          <text x="0" y="62">sheets auto-compiled into dossier.</text>
+        </g>
+      </g>
+    </g>
+
+  </g>
+
+  <!-- Bottom Metrics Summary Bar (Like reference summary) -->
+  <g transform="translate(100, 835)">
+    <rect x="0" y="0" width="1720" height="145" rx="22" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+    
+    <g transform="translate(40, 30)">
+      <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">FIELD RESEARCH SATISFACTION SUMMARY</text>
+      
+      <g transform="translate(0, 35)">
+        <text x="0" y="0" class="mono" font-size="11" fill="#8E8E93">CORE CAPTURE</text>
+        <text x="0" y="24" class="sans" font-size="18" font-weight="700" fill="#FDFCFA">48 / 55 Satisfied</text>
+      </g>
+
+      <g transform="translate(240, 35)">
+        <text x="0" y="0" class="mono" font-size="11" fill="#8E8E93">AUDIO &amp; PROMPTER</text>
+        <text x="0" y="24" class="sans" font-size="18" font-weight="700" fill="#FDFCFA">52 / 55 Satisfied</text>
+      </g>
+
+      <g transform="translate(480, 35)">
+        <text x="0" y="0" class="mono" font-size="11" fill="#8E8E93">DUAL CAMERA SHUTTER</text>
+        <text x="0" y="24" class="sans" font-size="18" font-weight="700" fill="#FDFCFA">50 / 55 Satisfied</text>
+      </g>
+
+      <g transform="translate(740, 35)">
+        <text x="0" y="0" class="mono" font-size="11" fill="#8E8E93">OVERALL ACCREDITATION</text>
+        <text x="0" y="24" class="sans" font-size="20" font-weight="700" fill="#34C759">89% Jury Approval</text>
+      </g>
+
+      <!-- Satisfaction Donut / Ratio -->
+      <g transform="translate(1360, 25)">
+        <rect x="0" y="-12" width="280" height="65" rx="14" fill="#121212" stroke="#2C2C2E"/>
+        <text x="24" y="16" class="mono" font-size="10" fill="#8E8E93">SAMPLE POPULATION</text>
+        <text x="24" y="38" class="sans" font-size="15" font-weight="700" fill="#F7EEDB">55 Researchers Tested</text>
+        <circle cx="230" cy="20" r="18" fill="#34C759" fill-opacity="0.2"/>
+        <text x="230" y="25" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle">89%</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom Page Number -->
+  <line x1="100" y1="1000" x2="1820" y2="1000" stroke="#2C2C2E" stroke-width="1"/>
+  <text x="100" y="1035" class="mono" font-size="11" fill="#8E8E93" letter-spacing="2">08 — USER JOURNEY MAP</text>
+  <text x="1820" y="1035" class="mono" font-size="11" fill="#8E8E93" text-anchor="end">FIGMA FRAME: 1920 × 1080</text>
+</svg>

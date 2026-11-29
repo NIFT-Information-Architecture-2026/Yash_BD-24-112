@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap');
+      .serif { font-family: 'Newsreader', serif; }
+      .sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .mono { font-family: 'Space Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#121212"/>
+
+  <!-- Top Header -->
+  <g transform="translate(100, 70)">
+    <rect x="0" y="0" width="150" height="32" rx="16" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="75" y="21" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">EMPATHY MAP</text>
+    <text x="180" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">Cognitive &amp; Sensory Synthesis of Field Researcher Mental Model</text>
+    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">NIFT FC 2026</text>
+    <line x1="0" y1="50" x2="1720" y2="50" stroke="#2C2C2E" stroke-width="1"/>
+  </g>
+
+  <!-- Big Title -->
+  <g transform="translate(100, 150)">
+    <text x="0" y="30" class="mono" font-size="12" font-weight="700" fill="#F04E23" letter-spacing="3">SENSORY SYNTHESIS</text>
+    <text x="0" y="80" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">Empathy Map: Cognitive State in the Field</text>
+    <text x="0" y="115" class="sans" font-size="16" fill="#8E8E93">Articulating the visceral sensory inputs, unspoken tensions, and fieldwork decisions of the researcher.</text>
+  </g>
+
+  <!-- Main 4-Quadrant Sensory Box -->
+  <g transform="translate(100, 290)">
+    <rect x="0" y="0" width="1720" height="490" rx="28" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+    
+    <!-- Diagonal / Cross Lines -->
+    <line x1="0" y1="0" x2="1720" y2="490" stroke="#2C2C2E" stroke-width="1"/>
+    <line x1="0" y1="490" x2="1720" y2="0" stroke="#2C2C2E" stroke-width="1"/>
+
+    <!-- Center User Avatar Hub -->
+    <g transform="translate(860, 245)">
+      <circle cx="0" cy="0" r="54" fill="#1C1C1E" stroke="#F7EEDB" stroke-width="3"/>
+      <circle cx="0" cy="-8" r="20" fill="#F7EEDB"/>
+      <path d="M-24 34c0-14 11-24 24-24s24 10 24 24" fill="#F7EEDB"/>
+      <rect x="-60" y="64" width="120" height="24" rx="12" fill="#121212" stroke="#2C2C2E"/>
+      <text x="0" y="80" class="mono" font-size="10" font-weight="700" fill="#F04E23" text-anchor="middle">ETHNOGRAPHER</text>
+    </g>
+
+    <!-- Quadrant 1: TOP — THINK & FEEL -->
+    <g transform="translate(860, 45)">
+      <text x="0" y="0" class="mono" font-size="12" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">WHAT DOES SHE THINK &amp; FEEL?</text>
+      <text x="0" y="32" class="serif" font-size="15" font-style="italic" fill="#F7EEDB" text-anchor="middle">"Is my mic picking up his soft dialect voice over this deafening pit-loom clatter?"</text>
+      <text x="0" y="56" class="sans" font-size="12" fill="#8E8E93" text-anchor="middle">Worried about insulting the master weaver by constantly looking down at a screen.</text>
+      <text x="0" y="78" class="sans" font-size="12" fill="#8E8E93" text-anchor="middle">Anxious about losing battery or phone memory before the alizarin dye boiling session ends.</text>
+    </g>
+
+    <!-- Quadrant 2: LEFT — HEAR -->
+    <g transform="translate(60, 245)">
+      <text x="0" y="-70" class="mono" font-size="12" font-weight="700" fill="#D8C8B0" letter-spacing="2">WHAT DOES SHE HEAR?</text>
+      <text x="0" y="-35" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">"Wood reed rhythmic beat (>85 dB clatter)"</text>
+      <text x="0" y="-12" class="sans" font-size="12" fill="#8E8E93">Telugu dialect technical terms: Chitku, Asu, Pagdu.</text>
+      <text x="0" y="10" class="sans" font-size="12" fill="#8E8E93">Weaver explaining yarn breakage due to monsoon humidity.</text>
+      <text x="0" y="32" class="sans" font-size="12" fill="#8E8E93">Neighbouring households operating 4 pit-looms concurrently.</text>
+    </g>
+
+    <!-- Quadrant 3: RIGHT — SEE -->
+    <g transform="translate(1320, 245)">
+      <text x="0" y="-70" class="mono" font-size="12" font-weight="700" fill="#D8C8B0" letter-spacing="2">WHAT DOES SHE SEE?</text>
+      <text x="0" y="-35" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">"Fine rubber-bound warp bundles stretched out"</text>
+      <text x="0" y="-12" class="sans" font-size="12" fill="#8E8E93">Master weaver's rapid hand coordination catching shuttle.</text>
+      <text x="0" y="10" class="sans" font-size="12" fill="#8E8E93">Harsh village sun filtering through workshop tiled roof.</text>
+      <text x="0" y="32" class="sans" font-size="12" fill="#8E8E93">Handwritten paper wage books with faint pencil tallies.</text>
+    </g>
+
+    <!-- Quadrant 4: BOTTOM — SAY & DO -->
+    <g transform="translate(860, 400)">
+      <text x="0" y="0" class="mono" font-size="12" font-weight="700" fill="#34C759" text-anchor="middle" letter-spacing="2">WHAT DOES SHE SAY &amp; DO?</text>
+      <text x="0" y="28" class="serif" font-size="15" font-style="italic" fill="#F7EEDB" text-anchor="middle">"Repeats Telugu terms to confirm technical spelling; nods and holds eye contact."</text>
+      <text x="0" y="50" class="sans" font-size="12" fill="#8E8E93" text-anchor="middle">Snaps macro photos of reed teeth while weaver pauses to reload the bobbin.</text>
+      <text x="0" y="70" class="sans" font-size="12" fill="#8E8E93" text-anchor="middle">Taps one-handed prompter arrows to keep conversational topics flowing naturally.</text>
+    </g>
+  </g>
+
+  <!-- Bottom Half: GAIN vs PAIN Synthesis Cards -->
+  <g transform="translate(100, 805)">
+    <!-- GAIN CARD -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="845" height="175" rx="22" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+      <rect x="32" y="24" width="80" height="26" rx="13" fill="#34C759" fill-opacity="0.15"/>
+      <text x="72" y="41" class="mono" font-size="10" font-weight="700" fill="#34C759" text-anchor="middle">GAINS</text>
+      <text x="130" y="42" class="sans" font-size="16" font-weight="700" fill="#FDFCFA">What Empowers Her Field Success</text>
+      <text x="32" y="80" class="sans" font-size="13" fill="#8E8E93" width="780">
+        <tspan x="32" dy="0">• Seeing real-time audio waveforms so she knows the mic is capturing speech over loom noise.</tspan>
+        <tspan x="32" dy="24">• Single-tap timestamp notes that bookmark crucial craft explanations without looking down.</tspan>
+        <tspan x="32" dy="24">• Instant photo &amp; video deposition into isolated craft clusters (gallery.ikat) with auto-linked audio.</tspan>
+      </text>
+    </g>
+
+    <!-- PAIN CARD -->
+    <g transform="translate(875, 0)">
+      <rect x="0" y="0" width="845" height="175" rx="22" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+      <rect x="32" y="24" width="80" height="26" rx="13" fill="#F04E23" fill-opacity="0.15"/>
+      <text x="72" y="41" class="mono" font-size="10" font-weight="700" fill="#F04E23" text-anchor="middle">PAINS</text>
+      <text x="130" y="42" class="sans" font-size="16" font-weight="700" fill="#FDFCFA">What Threatens Research Integrity</text>
+      <text x="32" y="80" class="sans" font-size="13" fill="#8E8E93">
+        <tspan x="32" dy="0">• Inability to see low-contrast UI screens under blazing 40°C Telangana outdoor sun.</tspan>
+        <tspan x="32" dy="24">• Having recordings abruptly terminate when jumping into the camera app to snap a loom detail.</tspan>
+        <tspan x="32" dy="24">• Spending 50+ hours post-fieldwork re-transcribing audio and matching disconnected files.</tspan>
+      </text>
+    </g>
+  </g>
+
+  <!-- Bottom Page Number -->
+  <line x1="100" y1="1000" x2="1820" y2="1000" stroke="#2C2C2E" stroke-width="1"/>
+  <text x="100" y="1035" class="mono" font-size="11" fill="#8E8E93" letter-spacing="2">07 — EMPATHY MAP</text>
+  <text x="1820" y="1035" class="mono" font-size="11" fill="#8E8E93" text-anchor="end">FIGMA FRAME: 1920 × 1080</text>
+</svg>

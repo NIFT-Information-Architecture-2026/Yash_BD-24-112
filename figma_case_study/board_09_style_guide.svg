@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap');
+      .serif { font-family: 'Newsreader', serif; }
+      .sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .mono { font-family: 'Space Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#121212"/>
+
+  <!-- Top Header -->
+  <g transform="translate(100, 70)">
+    <rect x="0" y="0" width="150" height="32" rx="16" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="75" y="21" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">DESIGN TOKENS</text>
+    <text x="170" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">Visual Language, Color Swatches, Serif Hierarchy &amp; Vector Iconography</text>
+    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">NIFT FC 2026</text>
+    <line x1="0" y1="50" x2="1720" y2="50" stroke="#2C2C2E" stroke-width="1"/>
+  </g>
+
+  <!-- Big Title -->
+  <g transform="translate(100, 150)">
+    <text x="0" y="30" class="mono" font-size="12" font-weight="700" fill="#F04E23" letter-spacing="3">VISUAL DESIGN SYSTEM</text>
+    <text x="0" y="80" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">Style Guide &amp; Design System Tokens</text>
+    <text x="0" y="115" class="sans" font-size="16" fill="#8E8E93">Lightly minimalist, non-confusing, and engineered for high visibility in outdoor craft clusters.</text>
+  </g>
+
+  <!-- Section 1: Color Palette Swatches (Like reference swatches) -->
+  <g transform="translate(100, 290)">
+    <rect x="0" y="0" width="1720" height="180" rx="24" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+    <text x="36" y="35" class="mono" font-size="11" font-weight="700" fill="#F04E23" letter-spacing="2">COLOR SYSTEM &amp; TOKEN PALETTE</text>
+
+    <g transform="translate(36, 60)">
+      <!-- Swatch 1: Dynamic Black -->
+      <g transform="translate(0, 0)">
+        <circle cx="36" cy="36" r="32" fill="#121212" stroke="#3A3A3C" stroke-width="2"/>
+        <text x="85" y="28" class="sans" font-size="15" font-weight="700" fill="#FDFCFA">Dynamic Black</text>
+        <text x="85" y="48" class="mono" font-size="12" fill="#F04E23">#121212</text>
+        <text x="85" y="65" class="sans" font-size="10" fill="#8E8E93">OLED Deep Canvas</text>
+      </g>
+
+      <!-- Swatch 2: Surface Dark -->
+      <g transform="translate(290, 0)">
+        <circle cx="36" cy="36" r="32" fill="#1C1C1E" stroke="#3A3A3C" stroke-width="2"/>
+        <text x="85" y="28" class="sans" font-size="15" font-weight="700" fill="#FDFCFA">Surface Dark</text>
+        <text x="85" y="48" class="mono" font-size="12" fill="#F04E23">#1C1C1E</text>
+        <text x="85" y="65" class="sans" font-size="10" fill="#8E8E93">Card Containers</text>
+      </g>
+
+      <!-- Swatch 3: Honey Beige -->
+      <g transform="translate(580, 0)">
+        <circle cx="36" cy="36" r="32" fill="#F7EEDB" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="85" y="28" class="sans" font-size="15" font-weight="700" fill="#F7EEDB">Honey Beige</text>
+        <text x="85" y="48" class="mono" font-size="12" fill="#F04E23">#F7EEDB</text>
+        <text x="85" y="65" class="sans" font-size="10" fill="#8E8E93">Editorial Headlines</text>
+      </g>
+
+      <!-- Swatch 4: Egg Liqueur -->
+      <g transform="translate(870, 0)">
+        <circle cx="36" cy="36" r="32" fill="#D8C8B0" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="85" y="28" class="sans" font-size="15" font-weight="700" fill="#D8C8B0">Egg Liqueur</text>
+        <text x="85" y="48" class="mono" font-size="12" fill="#F04E23">#D8C8B0</text>
+        <text x="85" y="65" class="sans" font-size="10" fill="#8E8E93">Subheadings &amp; Meta</text>
+      </g>
+
+      <!-- Swatch 5: Apocalyptic Orange -->
+      <g transform="translate(1160, 0)">
+        <circle cx="36" cy="36" r="32" fill="#F04E23"/>
+        <text x="85" y="28" class="sans" font-size="15" font-weight="700" fill="#F04E23">Apocalyptic Orange</text>
+        <text x="85" y="48" class="mono" font-size="12" fill="#F04E23">#F04E23</text>
+        <text x="85" y="65" class="sans" font-size="10" fill="#8E8E93">Active Primary Accent</text>
+      </g>
+
+      <!-- Swatch 6: Active Green -->
+      <g transform="translate(1450, 0)">
+        <circle cx="36" cy="36" r="32" fill="#34C759"/>
+        <text x="85" y="28" class="sans" font-size="15" font-weight="700" fill="#34C759">Active Green</text>
+        <text x="85" y="48" class="mono" font-size="12" fill="#34C759">#34C759</text>
+        <text x="85" y="65" class="sans" font-size="10" fill="#8E8E93">Live REC &amp; Success</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Section 2: Typography Specimens (Newsreader & Plus Jakarta Sans) -->
+  <g transform="translate(100, 500)">
+    <!-- Newsreader Serif Card -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="845" height="280" rx="24" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+      <g transform="translate(36, 30)">
+        <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">HEADLINE &amp; EDITORIAL TYPOGRAPHY</text>
+        <text x="0" y="36" class="serif" font-size="34" font-style="italic" fill="#F7EEDB">Newsreader Serif</text>
+        <text x="0" y="62" class="sans" font-size="12" fill="#8E8E93">Conveys artisanal warmth, historical heritage, and literary ethnographic depth.</text>
+
+        <!-- Font Weights Specimen Grid -->
+        <g transform="translate(0, 90)">
+          <!-- Light Italic -->
+          <g transform="translate(0, 0)">
+            <text x="0" y="0" class="mono" font-size="10" fill="#8E8E93">LIGHT ITALIC 300</text>
+            <text x="0" y="28" class="serif" font-size="20" font-style="italic" font-weight="300" fill="#F7EEDB">Pochampally Ikat</text>
+            <text x="0" y="50" class="serif" font-size="12" font-style="italic" font-weight="300" fill="#8E8E93">ABCDEFGHIJKLMOPQRSTUVWXYZ</text>
+          </g>
+
+          <!-- Regular Italic -->
+          <g transform="translate(260, 0)">
+            <text x="0" y="0" class="mono" font-size="10" fill="#8E8E93">REGULAR ITALIC 400</text>
+            <text x="0" y="28" class="serif" font-size="20" font-style="italic" font-weight="400" fill="#F7EEDB">Pit-Loom Weaving</text>
+            <text x="0" y="50" class="serif" font-size="12" font-style="italic" font-weight="400" fill="#8E8E93">ABCDEFGHIJKLMOPQRSTUVWXYZ</text>
+          </g>
+
+          <!-- Semi-Bold Italic -->
+          <g transform="translate(520, 0)">
+            <text x="0" y="0" class="mono" font-size="10" fill="#8E8E93">SEMI BOLD ITALIC 600</text>
+            <text x="0" y="28" class="serif" font-size="20" font-style="italic" font-weight="600" fill="#F7EEDB">Master Artisan Quotes</text>
+            <text x="0" y="50" class="serif" font-size="12" font-style="italic" font-weight="600" fill="#8E8E93">ABCDEFGHIJKLMOPQRSTUVWXYZ</text>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Plus Jakarta Sans Card -->
+    <g transform="translate(875, 0)">
+      <rect x="0" y="0" width="845" height="280" rx="24" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+      <g transform="translate(36, 30)">
+        <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">INTERFACE &amp; METADATA TYPOGRAPHY</text>
+        <text x="0" y="36" class="sans" font-size="34" font-weight="700" fill="#FDFCFA">Plus Jakarta Sans</text>
+        <text x="0" y="62" class="sans" font-size="12" fill="#8E8E93">Engineered for extreme legibility under high outdoor glare and dusty workshop lighting.</text>
+
+        <!-- Font Weights Specimen Grid -->
+        <g transform="translate(0, 90)">
+          <!-- Regular -->
+          <g transform="translate(0, 0)">
+            <text x="0" y="0" class="mono" font-size="10" fill="#8E8E93">REGULAR 400</text>
+            <text x="0" y="28" class="sans" font-size="18" font-weight="400" fill="#FDFCFA">Interface Body &amp; Cards</text>
+            <text x="0" y="50" class="sans" font-size="12" font-weight="400" fill="#8E8E93">ABCDEFGHIJKLMOPQRSTUVWXYZ</text>
+          </g>
+
+          <!-- Medium -->
+          <g transform="translate(260, 0)">
+            <text x="0" y="0" class="mono" font-size="10" fill="#8E8E93">MEDIUM 500</text>
+            <text x="0" y="28" class="sans" font-size="18" font-weight="500" fill="#FDFCFA">Prompter Text &amp; Chips</text>
+            <text x="0" y="50" class="sans" font-size="12" font-weight="500" fill="#8E8E93">ABCDEFGHIJKLMOPQRSTUVWXYZ</text>
+          </g>
+
+          <!-- Bold -->
+          <g transform="translate(520, 0)">
+            <text x="0" y="0" class="mono" font-size="10" fill="#8E8E93">BOLD 700</text>
+            <text x="0" y="28" class="sans" font-size="18" font-weight="700" fill="#FDFCFA">Button Labels &amp; Stats</text>
+            <text x="0" y="50" class="sans" font-size="12" font-weight="700" fill="#8E8E93">ABCDEFGHIJKLMOPQRSTUVWXYZ</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Section 3: Clean Line Vector Iconography Grid & Strict Rules (Zero Emojis) -->
+  <g transform="translate(100, 805)">
+    <rect x="0" y="0" width="1720" height="175" rx="24" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+    
+    <g transform="translate(36, 25)">
+      <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#F04E23" letter-spacing="2">ICONOGRAPHY SPECIFICATION: 100% UNIFORM LINE VECTORS (ZERO EMOJIS)</text>
+      
+      <!-- 8 Vector Icons in Circular Badges -->
+      <g transform="translate(0, 30)">
+        
+        <!-- Icon 1: Camera -->
+        <g transform="translate(0, 0)">
+          <circle cx="36" cy="36" r="32" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <path d="M26 44h20a2 2 0 002-2v-12a2 2 0 00-2-2h-4l-2-4h-8l-2 4h-4a2 2 0 00-2 2v12a2 2 0 002 2z" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <circle cx="36" cy="35" r="4" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <text x="36" y="86" class="mono" font-size="10" fill="#8E8E93" text-anchor="middle">Camera</text>
+        </g>
+
+        <!-- Icon 2: Video -->
+        <g transform="translate(120, 0)">
+          <circle cx="36" cy="36" r="32" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <polygon points="49 31 38 38 49 45 49 31" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <rect x="23" y="29" width="16" height="18" rx="2" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <text x="36" y="86" class="mono" font-size="10" fill="#8E8E93" text-anchor="middle">Video Clip</text>
+        </g>
+
+        <!-- Icon 3: Microphone -->
+        <g transform="translate(240, 0)">
+          <circle cx="36" cy="36" r="32" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <path d="M36 24a4 4 0 00-4 4v8a4 4 0 008 0v-8a4 4 0 00-4-4z" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <path d="M44 36a8 8 0 01-16 0M36 44v6m-4 0h8" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <text x="36" y="86" class="mono" font-size="10" fill="#8E8E93" text-anchor="middle">Audio Mic</text>
+        </g>
+
+        <!-- Icon 4: Waveform -->
+        <g transform="translate(360, 0)">
+          <circle cx="36" cy="36" r="32" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <line x1="24" y1="36" x2="24" y2="36" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="29" y1="30" x2="29" y2="42" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="34" y1="24" x2="34" y2="48" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="39" y1="28" x2="39" y2="44" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="44" y1="33" x2="44" y2="39" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="49" y1="36" x2="49" y2="36" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <text x="36" y="86" class="mono" font-size="10" fill="#8E8E93" text-anchor="middle">Waveform</text>
+        </g>
+
+        <!-- Icon 5: Folder -->
+        <g transform="translate(480, 0)">
+          <circle cx="36" cy="36" r="32" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <path d="M48 44H24a2 2 0 01-2-2V28a2 2 0 012-2h8l3 3h13a2 2 0 012 2v11a2 2 0 01-2 2z" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <text x="36" y="86" class="mono" font-size="10" fill="#8E8E93" text-anchor="middle">Files</text>
+        </g>
+
+        <!-- Icon 6: Notes / Document -->
+        <g transform="translate(600, 0)">
+          <circle cx="36" cy="36" r="32" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <path d="M40 24H28a2 2 0 00-2 2v20a2 2 0 002 2h16a2 2 0 002-2V30l-6-6z" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <polyline points="40 24 40 30 46 30" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <line x1="30" y1="36" x2="42" y2="36" stroke="#F7EEDB" stroke-width="2"/>
+          <line x1="30" y1="41" x2="38" y2="41" stroke="#F7EEDB" stroke-width="2"/>
+          <text x="36" y="86" class="mono" font-size="10" fill="#8E8E93" text-anchor="middle">Notes</text>
+        </g>
+
+        <!-- Icon 7: Grid 3x3 -->
+        <g transform="translate(720, 0)">
+          <circle cx="36" cy="36" r="32" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <rect x="25" y="25" width="22" height="22" rx="2" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <line x1="32" y1="25" x2="32" y2="47" stroke="#F7EEDB" stroke-width="1.5"/>
+          <line x1="40" y1="25" x2="40" y2="47" stroke="#F7EEDB" stroke-width="1.5"/>
+          <line x1="25" y1="32" x2="47" y2="32" stroke="#F7EEDB" stroke-width="1.5"/>
+          <line x1="25" y1="40" x2="47" y2="40" stroke="#F7EEDB" stroke-width="1.5"/>
+          <text x="36" y="86" class="mono" font-size="10" fill="#8E8E93" text-anchor="middle">Grid 3x3</text>
+        </g>
+
+        <!-- Icon 8: Prompter Arrows < > -->
+        <g transform="translate(840, 0)">
+          <circle cx="36" cy="36" r="32" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <polyline points="32 30 26 36 32 42" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <polyline points="40 30 46 36 40 42" stroke="#F7EEDB" stroke-width="2" fill="none"/>
+          <text x="36" y="86" class="mono" font-size="10" fill="#8E8E93" text-anchor="middle">Prompter &lt;&gt;</text>
+        </g>
+      </g>
+
+      <!-- Right Description Text -->
+      <g transform="translate(980, 20)">
+        <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#34C759">AIR DROPDOWN SYSTEM</text>
+        <text x="0" y="24" class="sans" font-size="13" font-weight="600" fill="#FDFCFA">Notifications Drop Down Out of the Air</text>
+        <text x="0" y="46" class="sans" font-size="12" fill="#8E8E93">All warnings, cluster reminders, and capture toasts slide smoothly from above the frame,</text>
+        <text x="0" y="66" class="sans" font-size="12" fill="#8E8E93">preserving viewports without blocking buttons or active recording controls.</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom Page Number -->
+  <line x1="100" y1="1000" x2="1820" y2="1000" stroke="#2C2C2E" stroke-width="1"/>
+  <text x="100" y="1035" class="mono" font-size="11" fill="#8E8E93" letter-spacing="2">09 — STYLE GUIDE &amp; DESIGN SYSTEM</text>
+  <text x="1820" y="1035" class="mono" font-size="11" fill="#8E8E93" text-anchor="end">FIGMA FRAME: 1920 × 1080</text>
+</svg>

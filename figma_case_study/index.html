@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FieldScribe / Ethnix — Figma Case Study Boards</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'dyn-black': '#121212',
+            'surface-dark': '#1C1C1E',
+            'surface-elevated': '#262629',
+            'border-subtle': '#2C2C2E',
+            'honey-beige': '#F7EEDB',
+            'egg-liqueur': '#D8C8B0',
+            'apoc-orange': '#F04E23',
+            'chalk': '#FDFCFA',
+            'muted-grey': '#8E8E93',
+            'active-green': '#34C759'
+          },
+          fontFamily: {
+            newsreader: ['Newsreader', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"Space Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#0A0A0A] text-chalk font-sans antialiased selection:bg-apoc-orange selection:text-dyn-black min-h-screen pb-24">
+
+  <!-- Floating Sticky Toolbar -->
+  <header class="sticky top-4 z-50 max-w-6xl mx-auto px-6 py-3.5 bg-surface-elevated/95 border border-border-subtle backdrop-blur-md rounded-2xl shadow-2xl flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <div class="w-8 h-8 rounded-full bg-honey-beige text-dyn-black font-bold flex items-center justify-center text-xs">
+        FC
+      </div>
+      <div>
+        <h1 class="text-sm font-bold text-honey-beige tracking-tight">FieldScribe / Ethnix — Figma Case Study Deck</h1>
+        <p class="text-[11px] font-mono text-muted-grey">12 Editable Boards • 1920 × 1080 (16:9) • Ready to Paste into Figma</p>
+      </div>
+    </div>
+
+    <!-- Quick Help & Notification -->
+    <div class="flex items-center gap-3">
+      <span id="toast" class="hidden text-xs font-mono text-active-green bg-active-green/10 border border-active-green/30 px-3 py-1.5 rounded-lg transition-all">
+        Copied SVG! Press Ctrl+V in Figma
+      </span>
+      <button onclick="copyAllSVGs()" class="px-3 py-2 rounded-xl bg-surface-dark hover:bg-surface-elevated border border-border-subtle text-xs font-mono text-honey-beige transition-all">
+        Copy All 12 SVGs
+      </button>
+    </div>
+  </header>
+
+  <!-- How-To Card -->
+  <div class="max-w-6xl mx-auto px-6 mt-8">
+    <div class="bg-surface-dark border border-border-subtle rounded-2xl p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <div class="space-y-1">
+        <span class="text-[10px] font-mono uppercase tracking-wider text-apoc-orange font-bold">HOW TO PASTE &amp; EDIT IN FIGMA</span>
+        <h3 class="text-base font-semibold text-chalk">Click "Copy SVG to Figma" on any board, then press <kbd class="px-2 py-0.5 rounded bg-surface-elevated border border-border-subtle text-honey-beige font-mono">Ctrl + V</kbd> inside your Figma file.</h3>
+        <p class="text-xs text-muted-grey">Figma will immediately parse the board into native editable vector frames, text boxes, and shapes. Or simply drag the <code class="text-honey-beige">.svg</code> files from your folder directly onto the canvas.</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span class="text-xs font-mono text-honey-beige px-3 py-1.5 rounded-xl bg-dyn-black border border-border-subtle">
+          12 Boards Generated
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Showcase Cards Container -->
+  <main class="max-w-6xl mx-auto px-6 mt-8 space-y-12">
+
+    <!-- Card Generator Template in JS -->
+    <div id="boards-container" class="space-y-12">
+      <!-- Injected via JavaScript below -->
+    </div>
+
+  </main>
+
+  <script>
+    const boards = [
+      { id: 'board_01_hero', title: '01. Project Hero & Overview', desc: 'Case study title, dual-track thesis, Pochampally Ikat craft benchmark, and mobile device mockups.' },
+      { id: 'board_02_problem_solution', title: '02. Problem vs. Solution', desc: 'High-contrast split with central VS lightning badge: 5 structural field breakdowns vs. 5 architectural solutions.' },
+      { id: 'board_03_design_process', title: '03. Design Process & Timeline', desc: '5-phase lifecycle: 01 Ideation, 02 Empathy & Stress, 03 IA & Taxonomy, 04 Wireframe & Tokens, 05 Interactive Prototype.' },
+      { id: 'board_04_role_strategy', title: '04. Role & Design Strategy', desc: '6 role deliverables cards + 4 strategic pillars: Intention, Tech Constraints, Target Users, and Success Factors.' },
+      { id: 'board_05_user_research', title: '05. User Research & Interviews', desc: 'Quantitative survey with 3 donut charts (55 respondents) + 6 direct master-artisan and student quote cards.' },
+      { id: 'board_06_user_persona', title: '06. User Persona', desc: 'Ananya Sharma archetype: Demographics, behavioural traits, goals, frustrations, and large quote statement.' },
+      { id: 'board_07_empathy_map', title: '07. Empathy Map', desc: '4-quadrant sensory map (Think & Feel, Hear, See, Say & Do) around central avatar + Gain vs. Pain cards.' },
+      { id: 'board_08_user_journey_map', title: '08. User Journey Map', desc: '5 stages (Entice to Extend), touchpoints, delightful vs. friction curve graph, and 89% satisfaction metrics.' },
+      { id: 'board_09_style_guide', title: '09. Style Guide & Design System', desc: 'Color swatches with hex codes, Newsreader serif & Plus Jakarta typography specimen, and 8 line vector icons.' },
+      { id: 'board_10_information_architecture', title: '10. Information Architecture', desc: 'Hierarchical tree diagram: Screen 1 Database Selector -> Screen 2 Command Hub -> 4 Operational Quadrants.' },
+      { id: 'board_11_user_flow', title: '11. User Flowchart', desc: 'Step-by-step decision flowchart with decision diamonds, dual shutter photo/video branching, and audio sync.' },
+      { id: 'board_12_ui_mockup_grid', title: '12. UI Mockup Grid & Prototype Audit', desc: 'High-fidelity showcase of all 6 interactive mobile screens (DB, Hub, Audio HUD, Camera, Files, Notes).' }
+    ];
+
+    const container = document.getElementById('boards-container');
+
+    boards.forEach((b, index) => {
+      const card = document.createElement('section');
+      card.className = 'bg-surface-dark border border-border-subtle rounded-3xl p-6 space-y-4 shadow-xl';
+      card.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-3 border-b border-border-subtle gap-2">
+          <div>
+            <h2 class="text-base font-bold text-chalk">${b.title}</h2>
+            <p class="text-xs text-muted-grey font-mono mt-0.5">${b.desc}</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <a href="${b.id}.svg" target="_blank" class="px-3 py-1.5 rounded-xl bg-dyn-black hover:bg-surface-elevated border border-border-subtle text-xs font-mono text-muted-grey transition-all">
+              View SVG ↗
+            </a>
+            <button onclick="copySVG('${b.id}.svg')" class="px-4 py-1.5 rounded-xl bg-apoc-orange text-dyn-black text-xs font-mono font-bold uppercase tracking-wider hover:brightness-110 active:scale-95 transition-all flex items-center gap-1.5 shadow-lg">
+              <svg class="w-3.5 h-3.5 stroke-current fill-none stroke-2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+              <span>Copy to Figma (Ctrl+V)</span>
+            </button>
+          </div>
+        </div>
+        <div class="w-full bg-dyn-black rounded-2xl overflow-hidden border border-border-subtle aspect-[16/9] flex items-center justify-center p-2">
+          <img src="${b.id}.svg" alt="${b.title}" class="w-full h-full object-contain rounded-xl" loading="lazy" />
+        </div>
+      `;
+      container.appendChild(card);
+    });
+
+    async function copySVG(filename) {
+      try {
+        const response = await fetch(filename);
+        const svgText = await response.text();
+        await navigator.clipboard.writeText(svgText);
+        showToast(`Copied ${filename}! Switch to Figma and press Ctrl+V.`);
+      } catch (err) {
+        showToast('Error copying to clipboard. You can drag the .svg file into Figma directly.');
+      }
+    }
+
+    async function copyAllSVGs() {
+      showToast('All 12 SVG files are ready in your figma_case_study/ folder to drag & drop into Figma!');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.innerText = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 4000);
+    }
+  </script>
+</body>
+</html>

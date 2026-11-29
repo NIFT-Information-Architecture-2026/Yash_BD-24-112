@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap');
+      .serif { font-family: 'Newsreader', serif; }
+      .sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .mono { font-family: 'Space Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#121212"/>
+
+  <!-- Top Header -->
+  <g transform="translate(100, 70)">
+    <rect x="0" y="0" width="190" height="32" rx="16" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="95" y="21" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">PROJECT GOVERNANCE</text>
+    <text x="220" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">Creative Direction, Product Architecture &amp; Strategy</text>
+    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">Yash • Lead Product Architect</text>
+    <line x1="0" y1="50" x2="1720" y2="50" stroke="#2C2C2E" stroke-width="1"/>
+  </g>
+
+  <!-- Big Title -->
+  <g transform="translate(100, 150)">
+    <text x="0" y="30" class="mono" font-size="12" font-weight="700" fill="#F04E23" letter-spacing="3">ROLES &amp; STRATEGY</text>
+    <text x="0" y="80" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">My Role &amp; Strategic Framework</text>
+    <text x="0" y="115" class="sans" font-size="16" fill="#8E8E93">Leading end-to-end UX research, information architecture, tactile system design, and functional code.</text>
+  </g>
+
+  <!-- Top Half: 6 Role Deliverable Cards -->
+  <g transform="translate(100, 290)">
+    <text x="0" y="-15" class="mono" font-size="11" font-weight="700" fill="#F04E23" letter-spacing="2">KEY DELIVERABLES &amp; RESPONSIBILITIES</text>
+    
+    <g transform="translate(0, 0)">
+      <!-- Card 1 -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="270" height="150" rx="18" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+        <text x="24" y="36" class="sans" font-size="16" font-weight="700" fill="#F7EEDB">UI &amp; IA Specs</text>
+        <text x="24" y="65" class="sans" font-size="12" fill="#8E8E93">
+          <tspan x="24" dy="0">Authored comprehensive IA,</tspan>
+          <tspan x="24" dy="20">taxonomy maps, and 4-quadrant</tspan>
+          <tspan x="24" dy="20">hub specifications in Markdown.</tspan>
+        </text>
+      </g>
+
+      <!-- Card 2 -->
+      <g transform="translate(290, 0)">
+        <rect x="0" y="0" width="270" height="150" rx="18" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+        <text x="24" y="36" class="sans" font-size="16" font-weight="700" fill="#F7EEDB">Tactile Ergonomics</text>
+        <text x="24" y="65" class="sans" font-size="12" fill="#8E8E93">
+          <tspan x="24" dy="0">Engineered lower thumb-zone</tspan>
+          <tspan x="24" dy="20">controls for high-mobility,</tspan>
+          <tspan x="24" dy="20">one-handed field capture.</tspan>
+        </text>
+      </g>
+
+      <!-- Card 3 -->
+      <g transform="translate(580, 0)">
+        <rect x="0" y="0" width="270" height="150" rx="18" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+        <text x="24" y="36" class="sans" font-size="16" font-weight="700" fill="#F7EEDB">Design Tokens</text>
+        <text x="24" y="65" class="sans" font-size="12" fill="#8E8E93">
+          <tspan x="24" dy="0">Built high-contrast monochrome</tspan>
+          <tspan x="24" dy="20">palette with Newsreader serif</tspan>
+          <tspan x="24" dy="20">and strict line vector icons.</tspan>
+        </text>
+      </g>
+
+      <!-- Card 4 -->
+      <g transform="translate(870, 0)">
+        <rect x="0" y="0" width="270" height="150" rx="18" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+        <text x="24" y="36" class="sans" font-size="16" font-weight="700" fill="#F7EEDB">Field Stress Audit</text>
+        <text x="24" y="65" class="sans" font-size="12" fill="#8E8E93">
+          <tspan x="24" dy="0">Diagnosed >85dB loom clatter,</tspan>
+          <tspan x="24" dy="20">sunlight glare, and dialect</tspan>
+          <tspan x="24" dy="20">nuances in Pochampally.</tspan>
+        </text>
+      </g>
+
+      <!-- Card 5 -->
+      <g transform="translate(1160, 0)">
+        <rect x="0" y="0" width="270" height="150" rx="18" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+        <text x="24" y="36" class="sans" font-size="16" font-weight="700" fill="#F7EEDB">Interactive Code</text>
+        <text x="24" y="65" class="sans" font-size="12" fill="#8E8E93">
+          <tspan x="24" dy="0">Developed 100% functional</tspan>
+          <tspan x="24" dy="20">Tailwind HTML/JS prototype</tspan>
+          <tspan x="24" dy="20">with live modal interactions.</tspan>
+        </text>
+      </g>
+
+      <!-- Card 6 -->
+      <g transform="translate(1450, 0)">
+        <rect x="0" y="0" width="270" height="150" rx="18" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+        <text x="24" y="36" class="sans" font-size="16" font-weight="700" fill="#F7EEDB">Jury Walkthrough</text>
+        <text x="24" y="65" class="sans" font-size="12" fill="#8E8E93">
+          <tspan x="24" dy="0">Synthesized 6 lifecycle phases</tspan>
+          <tspan x="24" dy="20">into an academic presentation</tspan>
+          <tspan x="24" dy="20">and Figma design system.</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom Half: Design Strategy Cards (Intention, Tech Constraints, Target User, Success Factor) -->
+  <g transform="translate(100, 500)">
+    <text x="0" y="-15" class="mono" font-size="11" font-weight="700" fill="#F04E23" letter-spacing="2">STRATEGIC PILLARS</text>
+
+    <!-- Pillar 1: Intention -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="415" height="450" rx="24" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+      <rect x="32" y="32" width="110" height="28" rx="14" fill="#F04E23" fill-opacity="0.15"/>
+      <text x="87" y="50" class="mono" font-size="10" font-weight="700" fill="#F04E23" text-anchor="middle">INTENTION</text>
+      <text x="32" y="95" class="serif" font-size="24" font-style="italic" fill="#F7EEDB">Preserving the Unsaid</text>
+      <text x="32" y="130" class="sans" font-size="13" fill="#A1A1A6" width="351">
+        <tspan x="32" dy="0">To build an exploratory field companion</tspan>
+        <tspan x="32" dy="22">that honors artisan dignity, captures fleeting</tspan>
+        <tspan x="32" dy="22">body language and loom rhythms, while</tspan>
+        <tspan x="32" dy="22">logging empirical textile metrics seamlessly</tspan>
+        <tspan x="32" dy="22">without breaking conversational flow.</tspan>
+      </text>
+      <g transform="translate(32, 280)">
+        <rect x="0" y="0" width="351" height="120" rx="16" fill="#121212" stroke="#2C2C2E"/>
+        <text x="20" y="32" class="mono" font-size="10" fill="#F04E23">CORE PHILOSOPHY</text>
+        <text x="20" y="60" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">"Technology in the field must be as tactile and responsive as the weaver's shuttle."</text>
+      </g>
+    </g>
+
+    <!-- Pillar 2: Tech Constraint -->
+    <g transform="translate(435, 0)">
+      <rect x="0" y="0" width="415" height="450" rx="24" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+      <rect x="32" y="32" width="140" height="28" rx="14" fill="#D8C8B0" fill-opacity="0.15"/>
+      <text x="102" y="50" class="mono" font-size="10" font-weight="700" fill="#D8C8B0" text-anchor="middle">TECH CONSTRAINTS</text>
+      <text x="32" y="95" class="serif" font-size="24" font-style="italic" fill="#F7EEDB">100% Offline Autonomy</text>
+      <text x="32" y="130" class="sans" font-size="13" fill="#A1A1A6">
+        <tspan x="32" dy="0">Rural craft clusters have zero reliable 4G/5G</tspan>
+        <tspan x="32" dy="22">connectivity. The entire application runs</tspan>
+        <tspan x="32" dy="22">locally in browser storage, indexing audio,</tspan>
+        <tspan x="32" dy="22">visuals, and text with zero cloud latency.</tspan>
+      </text>
+      <g transform="translate(32, 280)">
+        <rect x="0" y="0" width="351" height="120" rx="16" fill="#121212" stroke="#2C2C2E"/>
+        <text x="20" y="32" class="mono" font-size="10" fill="#D8C8B0">LOCAL ENGINE</text>
+        <text x="20" y="58" class="sans" font-size="12" fill="#E5E5EA">• Local cluster repositories (audio.ikat)</text>
+        <text x="20" y="80" class="sans" font-size="12" fill="#E5E5EA">• Standalone HTML5 / IndexedDB architecture</text>
+        <text x="20" y="102" class="sans" font-size="12" fill="#E5E5EA">• Zero external API lock-in</text>
+      </g>
+    </g>
+
+    <!-- Pillar 3: Target User -->
+    <g transform="translate(870, 0)">
+      <rect x="0" y="0" width="415" height="450" rx="24" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+      <rect x="32" y="32" width="120" height="28" rx="14" fill="#F7EEDB" fill-opacity="0.15"/>
+      <text x="92" y="50" class="mono" font-size="10" font-weight="700" fill="#F7EEDB" text-anchor="middle">TARGET USERS</text>
+      <text x="32" y="95" class="serif" font-size="24" font-style="italic" fill="#F7EEDB">Design Ethnographers</text>
+      <text x="32" y="130" class="sans" font-size="13" fill="#A1A1A6">
+        <tspan x="32" dy="0">Design students, cultural researchers,</tspan>
+        <tspan x="32" dy="22">anthropologists, and textile preservationists</tspan>
+        <tspan x="32" dy="22">who conduct intensive cluster immersion</tspan>
+        <tspan x="32" dy="22">and need structured post-field outputs.</tspan>
+      </text>
+      <g transform="translate(32, 280)">
+        <rect x="0" y="0" width="351" height="120" rx="16" fill="#121212" stroke="#2C2C2E"/>
+        <text x="20" y="32" class="mono" font-size="10" fill="#F7EEDB">USER AUDIENCE</text>
+        <text x="20" y="58" class="sans" font-size="12" fill="#E5E5EA">• NIFT Fashion Communication Students</text>
+        <text x="20" y="80" class="sans" font-size="12" fill="#E5E5EA">• Cultural Documentarians &amp; Curators</text>
+        <text x="20" y="102" class="sans" font-size="12" fill="#E5E5EA">• Craft Cluster Researchers (Handloom Boards)</text>
+      </g>
+    </g>
+
+    <!-- Pillar 4: Success Factors -->
+    <g transform="translate(1305, 0)">
+      <rect x="0" y="0" width="415" height="450" rx="24" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+      <rect x="32" y="32" width="130" height="28" rx="14" fill="#34C759" fill-opacity="0.15"/>
+      <text x="97" y="50" class="mono" font-size="10" font-weight="700" fill="#34C759" text-anchor="middle">SUCCESS FACTORS</text>
+      <text x="32" y="95" class="serif" font-size="24" font-style="italic" fill="#F7EEDB">Measurable Impact</text>
+      <text x="32" y="130" class="sans" font-size="13" fill="#A1A1A6">
+        <tspan x="32" dy="0">Success is measured by eliminating the</tspan>
+        <tspan x="32" dy="22">multi-day triage crisis and preserving rich</tspan>
+        <tspan x="32" dy="22">vernacular craft idioms with zero photo-quote</tspan>
+        <tspan x="32" dy="22">disconnection.</tspan>
+      </text>
+      <g transform="translate(32, 280)">
+        <rect x="0" y="0" width="351" height="120" rx="16" fill="#121212" stroke="#2C2C2E"/>
+        <text x="20" y="32" class="mono" font-size="10" fill="#34C759">KEY METRICS</text>
+        <text x="20" y="60" class="serif" font-size="28" font-style="italic" fill="#34C759">70% Less Triage Time</text>
+        <text x="20" y="88" class="sans" font-size="12" fill="#8E8E93">Instant auto-linked media &amp; timestamped notes</text>
+      </g>
+    </g>
+
+  </g>
+
+  <!-- Bottom Page Number -->
+  <line x1="100" y1="1000" x2="1820" y2="1000" stroke="#2C2C2E" stroke-width="1"/>
+  <text x="100" y="1035" class="mono" font-size="11" fill="#8E8E93" letter-spacing="2">04 — ROLE &amp; DESIGN STRATEGY</text>
+  <text x="1820" y="1035" class="mono" font-size="11" fill="#8E8E93" text-anchor="end">FIGMA FRAME: 1920 × 1080</text>
+</svg>

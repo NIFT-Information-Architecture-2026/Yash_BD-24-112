@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap');
+      .serif { font-family: 'Newsreader', serif; }
+      .sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .mono { font-family: 'Space Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#121212"/>
+
+  <!-- Top Header -->
+  <g transform="translate(100, 70)">
+    <rect x="0" y="0" width="160" height="32" rx="16" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="80" y="21" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">EMPATHY MODELING</text>
+    <text x="190" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">Primary User Archetype &amp; Behavioral Profile</text>
+    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">NIFT FC 2026</text>
+    <line x1="0" y1="50" x2="1720" y2="50" stroke="#2C2C2E" stroke-width="1"/>
+  </g>
+
+  <!-- Big Title -->
+  <g transform="translate(100, 150)">
+    <text x="0" y="30" class="mono" font-size="12" font-weight="700" fill="#F04E23" letter-spacing="3">PRIMARY USER ARCHETYPE</text>
+    <text x="0" y="80" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">User Persona: Ananya Sharma</text>
+    <text x="0" y="115" class="sans" font-size="16" fill="#8E8E93">Fashion Communication Student &amp; Cultural Field Researcher</text>
+  </g>
+
+  <!-- Main Persona Container (3 Columns: Left Bio & Traits, Middle Goals & Frustrations, Right Statement) -->
+  <g transform="translate(100, 290)">
+    
+    <!-- LEFT COLUMN: Profile & Personality Traits -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="480" height="650" rx="28" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+      
+      <!-- Avatar Header -->
+      <g transform="translate(36, 36)">
+        <circle cx="50" cy="50" r="50" fill="#262629" stroke="#F7EEDB" stroke-width="2"/>
+        <!-- Vector Avatar Silhouette -->
+        <circle cx="50" cy="40" r="20" fill="#F7EEDB"/>
+        <path d="M22 86c0-16 12-28 28-28s28 12 28 28" fill="#F7EEDB"/>
+        <text x="120" y="44" class="sans" font-size="24" font-weight="700" fill="#FDFCFA">Ananya Sharma</text>
+        <text x="120" y="68" class="mono" font-size="12" fill="#F04E23">21 Years Old • NIFT Hyderabad</text>
+        <text x="120" y="88" class="sans" font-size="12" fill="#8E8E93">Fashion Communication Student</text>
+      </g>
+
+      <!-- Demographics Spec Table -->
+      <g transform="translate(36, 170)" class="sans" font-size="13">
+        <line x1="0" y1="0" x2="408" y2="0" stroke="#2C2C2E" stroke-width="1"/>
+        <text x="0" y="28" class="mono" font-size="11" fill="#8E8E93">FIELD ROLE</text>
+        <text x="408" y="28" font-weight="600" fill="#F7EEDB" text-anchor="end">Lead Craft Documentarian</text>
+        <line x1="0" y1="42" x2="408" y2="42" stroke="#2C2C2E" stroke-width="1"/>
+
+        <text x="0" y="70" class="mono" font-size="11" fill="#8E8E93">EXPERIENCE</text>
+        <text x="408" y="70" font-weight="600" fill="#FDFCFA" text-anchor="end">3 Craft Immersion Field Trips</text>
+        <line x1="0" y1="84" x2="408" y2="84" stroke="#2C2C2E" stroke-width="1"/>
+
+        <text x="0" y="112" class="mono" font-size="11" fill="#8E8E93">DEVICE</text>
+        <text x="408" y="112" font-weight="600" fill="#FDFCFA" text-anchor="end">Android Phone (Handheld in Field)</text>
+        <line x1="0" y1="126" x2="408" y2="126" stroke="#2C2C2E" stroke-width="1"/>
+
+        <text x="0" y="154" class="mono" font-size="11" fill="#8E8E93">CURRENT SITE</text>
+        <text x="408" y="154" font-weight="600" fill="#F04E23" text-anchor="end">Pochampally Handloom Cluster</text>
+        <line x1="0" y1="168" x2="408" y2="168" stroke="#2C2C2E" stroke-width="1"/>
+      </g>
+
+      <!-- Personality Traits Chips -->
+      <g transform="translate(36, 370)">
+        <text x="0" y="0" class="mono" font-size="11" font-weight="700" fill="#F04E23" letter-spacing="1">BEHAVIORAL TRAITS</text>
+        
+        <g transform="translate(0, 20)">
+          <rect x="0" y="0" width="120" height="32" rx="16" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <text x="60" y="20" class="sans" font-size="12" font-weight="600" fill="#F7EEDB" text-anchor="middle">Empathetic</text>
+
+          <rect x="130" y="0" width="140" height="32" rx="16" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <text x="200" y="20" class="sans" font-size="12" font-weight="600" fill="#F7EEDB" text-anchor="middle">Visual Thinker</text>
+
+          <rect x="280" y="0" width="120" height="32" rx="16" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <text x="340" y="20" class="sans" font-size="12" font-weight="600" fill="#F7EEDB" text-anchor="middle">Detail-First</text>
+
+          <rect x="0" y="44" width="150" height="32" rx="16" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <text x="75" y="64" class="sans" font-size="12" font-weight="600" fill="#F7EEDB" text-anchor="middle">High Mobility</text>
+
+          <rect x="160" y="44" width="160" height="32" rx="16" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <text x="240" y="64" class="sans" font-size="12" font-weight="600" fill="#F7EEDB" text-anchor="middle">Aurally Sensitive</text>
+        </g>
+      </g>
+
+      <!-- Bio Paragraph -->
+      <g transform="translate(36, 490)">
+        <text x="0" y="0" class="mono" font-size="11" font-weight="700" fill="#8E8E93" letter-spacing="1">CONTEXT BIO</text>
+        <text x="0" y="26" class="sans" font-size="12" fill="#A1A1A6" width="408">
+          <tspan x="0" dy="0">Ananya is immersed in a 10-day research residency in Pochampally.</tspan>
+          <tspan x="0" dy="20">She seeks to capture the nuances of warp tying, natural mordants, and</tspan>
+          <tspan x="0" dy="20">weaver family lineages, but gets overwhelmed by post-field triage chaos.</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- MIDDLE COLUMN: Goals & Frustrations -->
+    <g transform="translate(515, 0)">
+      
+      <!-- Goals Card -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="580" height="310" rx="28" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+        <rect x="36" y="32" width="110" height="28" rx="14" fill="#34C759" fill-opacity="0.15"/>
+        <text x="91" y="50" class="mono" font-size="10" font-weight="700" fill="#34C759" text-anchor="middle" letter-spacing="1">CORE GOALS</text>
+        <text x="36" y="95" class="serif" font-size="26" font-style="italic" fill="#F7EEDB">What She Needs to Achieve</text>
+
+        <g transform="translate(36, 120)" class="sans" font-size="13" fill="#E5E5EA">
+          <circle cx="8" cy="10" r="4" fill="#34C759"/>
+          <text x="24" y="14" font-weight="600" fill="#FDFCFA">Maintain eye contact during master-artisan conversations</text>
+          <text x="24" y="32" font-size="11" fill="#8E8E93">Avoid fumbling with nested folder hierarchies or complicated phone menus.</text>
+
+          <circle cx="8" cy="65" r="4" fill="#34C759"/>
+          <text x="24" y="69" font-weight="600" fill="#FDFCFA">Instantly bookmark key moments on the audio timeline</text>
+          <text x="24" y="87" font-size="11" fill="#8E8E93">Tag explanations of Asu winding tension with one single tap.</text>
+
+          <circle cx="8" cy="120" r="4" fill="#34C759"/>
+          <text x="24" y="124" font-weight="600" fill="#FDFCFA">Auto-correlate photos with economic warp calculations</text>
+          <text x="24" y="142" font-size="11" fill="#8E8E93">Zero manual post-field sorting between gallery and spreadsheet notebooks.</text>
+        </g>
+      </g>
+
+      <!-- Frustrations Card -->
+      <g transform="translate(0, 335)">
+        <rect x="0" y="0" width="580" height="315" rx="28" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+        <rect x="36" y="32" width="150" height="28" rx="14" fill="#F04E23" fill-opacity="0.15"/>
+        <text x="111" y="50" class="mono" font-size="10" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="1">PAIN &amp; FRUSTRATIONS</text>
+        <text x="36" y="95" class="serif" font-size="26" font-style="italic" fill="#F7EEDB">What Breaks Her Field Workflow</text>
+
+        <g transform="translate(36, 120)" class="sans" font-size="13" fill="#E5E5EA">
+          <circle cx="8" cy="10" r="4" fill="#F04E23"/>
+          <text x="24" y="14" font-weight="600" fill="#FDFCFA">Audio recordings stopping when jumping to camera</text>
+          <text x="24" y="32" font-size="11" fill="#8E8E93">Produces 40 disconnected 1-minute audio clips that lose total context.</text>
+
+          <circle cx="8" cy="65" r="4" fill="#F04E23"/>
+          <text x="24" y="69" font-weight="600" fill="#FDFCFA">Cloud apps crashing due to zero village cell reception</text>
+          <text x="24" y="87" font-size="11" fill="#8E8E93">Losing unsaved field notes when moving between village workshops.</text>
+
+          <circle cx="8" cy="120" r="4" fill="#F04E23"/>
+          <text x="24" y="124" font-weight="600" fill="#FDFCFA">Unusable interfaces under harsh outdoor sunlight</text>
+          <text x="24" y="142" font-size="11" fill="#8E8E93">Low contrast grey-on-white designs are completely invisible outdoors.</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- RIGHT COLUMN: User Statement & Quote Hero (Like reference) -->
+    <g transform="translate(1130, 0)">
+      <rect x="0" y="0" width="590" height="650" rx="28" fill="#1E1E22" stroke="#2C2C2E" stroke-width="1.5"/>
+      <g transform="translate(48, 60)">
+        <text x="0" y="0" class="mono" font-size="12" font-weight="700" fill="#F04E23" letter-spacing="2">CORE USER STATEMENT</text>
+        
+        <!-- Big Decorative Quote Mark -->
+        <text x="0" y="100" class="serif" font-size="120" font-style="italic" fill="#F04E23" fill-opacity="0.3">“</text>
+        
+        <text x="0" y="160" class="serif" font-size="36" font-style="italic" fill="#F7EEDB" width="494">
+          <tspan x="0" dy="0">"I don't want to spend my</tspan>
+          <tspan x="0" dy="48">evenings in the village guest</tspan>
+          <tspan x="0" dy="48">house sorting through 400</tspan>
+          <tspan x="0" dy="48">photos and guessing which</tspan>
+          <tspan x="0" dy="48">artisan said what.</tspan>
+          <tspan x="0" dy="56" fill="#FDFCFA" font-weight="600">I need the app to preserve</tspan>
+          <tspan x="0" dy="48" fill="#FDFCFA" font-weight="600">the narrative for me while</tspan>
+          <tspan x="0" dy="48" fill="#FDFCFA" font-weight="600">I stay present in the moment."</tspan>
+        </text>
+
+        <g transform="translate(0, 480)">
+          <line x1="0" y1="0" x2="494" y2="0" stroke="#3A3A3C" stroke-width="1"/>
+          <text x="0" y="30" class="sans" font-size="15" font-weight="700" fill="#FDFCFA">Ananya Sharma</text>
+          <text x="0" y="48" class="mono" font-size="11" fill="#8E8E93">Primary Research Persona • NIFT FC 2026</text>
+        </g>
+      </g>
+    </g>
+
+  </g>
+
+  <!-- Bottom Page Number -->
+  <line x1="100" y1="1000" x2="1820" y2="1000" stroke="#2C2C2E" stroke-width="1"/>
+  <text x="100" y="1035" class="mono" font-size="11" fill="#8E8E93" letter-spacing="2">06 — USER PERSONA</text>
+  <text x="1820" y="1035" class="mono" font-size="11" fill="#8E8E93" text-anchor="end">FIGMA FRAME: 1920 × 1080</text>
+</svg>

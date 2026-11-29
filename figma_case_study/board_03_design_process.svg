@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap');
+      .serif { font-family: 'Newsreader', serif; }
+      .sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .mono { font-family: 'Space Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#121212"/>
+
+  <!-- Top Header -->
+  <g transform="translate(100, 70)">
+    <rect x="0" y="0" width="170" height="32" rx="16" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="85" y="21" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">METHODOLOGY</text>
+    <text x="200" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">Double Diamond &amp; Ethnographic Systems Lifecycle</text>
+    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">NIFT FC 2026</text>
+    <line x1="0" y1="50" x2="1720" y2="50" stroke="#2C2C2E" stroke-width="1"/>
+  </g>
+
+  <!-- Big Title -->
+  <g transform="translate(100, 150)">
+    <text x="0" y="30" class="mono" font-size="12" font-weight="700" fill="#F04E23" letter-spacing="3">DESIGN PROCESS &amp; TIMELINE</text>
+    <text x="0" y="80" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">Our Iterative Field Research Architecture</text>
+    <text x="0" y="115" class="sans" font-size="16" fill="#8E8E93">From raw craft cluster immersion in Pochampally to an interactive, jury-ready prototype.</text>
+  </g>
+
+  <!-- Top 4 Process Stages Cards (Ideate, Research, Prototype, Deploy) -->
+  <g transform="translate(100, 290)">
+    <!-- Stage 1 -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="405" height="110" rx="20" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+      <circle cx="36" cy="36" r="16" fill="#F04E23" fill-opacity="0.2"/>
+      <text x="36" y="41" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle">01</text>
+      <text x="68" y="41" class="sans" font-size="17" font-weight="700" fill="#FDFCFA">Discover &amp; Immerse</text>
+      <text x="36" y="80" class="sans" font-size="12" fill="#8E8E93">Pochampally village field observations, pit-loom acoustics, and artisan interviews.</text>
+    </g>
+
+    <!-- Stage 2 -->
+    <g transform="translate(438, 0)">
+      <rect x="0" y="0" width="405" height="110" rx="20" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+      <circle cx="36" cy="36" r="16" fill="#D8C8B0" fill-opacity="0.2"/>
+      <text x="36" y="41" class="mono" font-size="11" font-weight="700" fill="#D8C8B0" text-anchor="middle">02</text>
+      <text x="68" y="41" class="sans" font-size="17" font-weight="700" fill="#FDFCFA">Define &amp; Taxonomy</text>
+      <text x="36" y="80" class="sans" font-size="12" fill="#8E8E93">Dual-track qualitative + quantitative taxonomy, stress matrix, and user journey.</text>
+    </g>
+
+    <!-- Stage 3 -->
+    <g transform="translate(876, 0)">
+      <rect x="0" y="0" width="405" height="110" rx="20" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+      <circle cx="36" cy="36" r="16" fill="#F7EEDB" fill-opacity="0.2"/>
+      <text x="36" y="41" class="mono" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">03</text>
+      <text x="68" y="41" class="sans" font-size="17" font-weight="700" fill="#FDFCFA">Design &amp; Wireframe</text>
+      <text x="36" y="80" class="sans" font-size="12" fill="#8E8E93">Notebook sketch translation, Newsreader typography tokens, and 4-quadrant layout.</text>
+    </g>
+
+    <!-- Stage 4 -->
+    <g transform="translate(1314, 0)">
+      <rect x="0" y="0" width="405" height="110" rx="20" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
+      <circle cx="36" cy="36" r="16" fill="#34C759" fill-opacity="0.2"/>
+      <text x="36" y="41" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle">04</text>
+      <text x="68" y="41" class="sans" font-size="17" font-weight="700" fill="#FDFCFA">Interactive Prototyping</text>
+      <text x="36" y="80" class="sans" font-size="12" fill="#8E8E93">Functional HTML/JS app, dual camera shutter, playback audio, and Keep grid.</text>
+    </g>
+  </g>
+
+  <!-- 5 Phase Breakdown Columns (Like reference) -->
+  <g transform="translate(100, 440)">
+    
+    <!-- Phase 01 -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="320" height="510" rx="20" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+      <rect x="20" y="20" width="90" height="26" rx="13" fill="#F04E23" fill-opacity="0.15"/>
+      <text x="65" y="37" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle">PHASE 01</text>
+      <text x="20" y="80" class="sans" font-size="17" font-weight="700" fill="#F7EEDB">Ideation &amp; Vision</text>
+      <text x="20" y="105" class="sans" font-size="12" fill="#8E8E93">Narrative &amp; Problem Scoping</text>
+      <line x1="20" y1="125" x2="300" y2="125" stroke="#2C2C2E" stroke-width="1"/>
+
+      <g transform="translate(20, 150)" class="sans" font-size="13" fill="#C7C7CC">
+        <text x="0" y="0" font-weight="600" fill="#FDFCFA">• Brainstorming &amp; HMW</text>
+        <text x="0" y="25" fill="#8E8E93">  Focus Group Discussions</text>
+        <text x="0" y="60" font-weight="600" fill="#FDFCFA">• The Dual-Track Dilemma</text>
+        <text x="0" y="85" fill="#8E8E93">  Qualitative vs Quantitative</text>
+        <text x="0" y="120" font-weight="600" fill="#FDFCFA">• Artisan Field Interviews</text>
+        <text x="0" y="145" fill="#8E8E93">  Master-Weaver Ramulu</text>
+        <text x="0" y="180" font-weight="600" fill="#FDFCFA">• Ambient Loss Audit</text>
+        <text x="0" y="205" fill="#8E8E93">  Lost soundscapes &amp; gestures</text>
+        <text x="0" y="240" font-weight="600" fill="#FDFCFA">• Research Dossier Synthesis</text>
+        <text x="0" y="265" fill="#8E8E93">  Documented in UX_RESEARCH.md</text>
+      </g>
+    </g>
+
+    <!-- Phase 02 -->
+    <g transform="translate(350, 0)">
+      <rect x="0" y="0" width="320" height="510" rx="20" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+      <rect x="20" y="20" width="90" height="26" rx="13" fill="#D8C8B0" fill-opacity="0.15"/>
+      <text x="65" y="37" class="mono" font-size="11" font-weight="700" fill="#D8C8B0" text-anchor="middle">PHASE 02</text>
+      <text x="20" y="80" class="sans" font-size="17" font-weight="700" fill="#F7EEDB">Empathy &amp; Stress</text>
+      <text x="20" y="105" class="sans" font-size="12" fill="#8E8E93">User Journey &amp; Environmental</text>
+      <line x1="20" y1="125" x2="300" y2="125" stroke="#2C2C2E" stroke-width="1"/>
+
+      <g transform="translate(20, 150)" class="sans" font-size="13" fill="#C7C7CC">
+        <text x="0" y="0" font-weight="600" fill="#FDFCFA">• Student Persona Modeling</text>
+        <text x="0" y="25" fill="#8E8E93">  Ananya Sharma (FC Student)</text>
+        <text x="0" y="60" font-weight="600" fill="#FDFCFA">• Field Stress Matrix</text>
+        <text x="0" y="85" fill="#8E8E93">  Acoustic clatter &amp; sunlight glare</text>
+        <text x="0" y="120" font-weight="600" fill="#FDFCFA">• Empathy Mapping</text>
+        <text x="0" y="145" fill="#8E8E93">  Think, Feel, Hear, Say &amp; Do</text>
+        <text x="0" y="180" font-weight="600" fill="#FDFCFA">• User Journey Mapping</text>
+        <text x="0" y="205" fill="#8E8E93">  5 Lifecycle touchpoints</text>
+        <text x="0" y="240" font-weight="600" fill="#FDFCFA">• Tactile Thumb-Zone Audit</text>
+        <text x="0" y="265" fill="#8E8E93">  Documented in USER_JOURNEY.md</text>
+      </g>
+    </g>
+
+    <!-- Phase 03 -->
+    <g transform="translate(700, 0)">
+      <rect x="0" y="0" width="320" height="510" rx="20" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+      <rect x="20" y="20" width="90" height="26" rx="13" fill="#F7EEDB" fill-opacity="0.15"/>
+      <text x="65" y="37" class="mono" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">PHASE 03</text>
+      <text x="20" y="80" class="sans" font-size="17" font-weight="700" fill="#F7EEDB">IA &amp; Taxonomy</text>
+      <text x="20" y="105" class="sans" font-size="12" fill="#8E8E93">4-Quadrant Hub Architecture</text>
+      <line x1="20" y1="125" x2="300" y2="125" stroke="#2C2C2E" stroke-width="1"/>
+
+      <g transform="translate(20, 150)" class="sans" font-size="13" fill="#C7C7CC">
+        <text x="0" y="0" font-weight="600" fill="#FDFCFA">• 4-Quadrant Command Hub</text>
+        <text x="0" y="25" fill="#8E8E93">  Visual, Audio, Files, Notes</text>
+        <text x="0" y="60" font-weight="600" fill="#FDFCFA">• File Deposition System</text>
+        <text x="0" y="85" fill="#8E8E93">  audio.ikat, gallery.ikat, notes.ikat</text>
+        <text x="0" y="120" font-weight="600" fill="#FDFCFA">• Zero Deep-Nesting Rule</text>
+        <text x="0" y="145" fill="#8E8E93">  Single-tap mode switching</text>
+        <text x="0" y="180" font-weight="600" fill="#FDFCFA">• Indic Bhashini Engine</text>
+        <text x="0" y="205" fill="#8E8E93">  On-device speech roadmap</text>
+        <text x="0" y="240" font-weight="600" fill="#FDFCFA">• IA Specifications Document</text>
+        <text x="0" y="265" fill="#8E8E93">  Documented in IA_SPEC.md</text>
+      </g>
+    </g>
+
+    <!-- Phase 04 -->
+    <g transform="translate(1050, 0)">
+      <rect x="0" y="0" width="320" height="510" rx="20" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+      <rect x="20" y="20" width="90" height="26" rx="13" fill="#F04E23" fill-opacity="0.15"/>
+      <text x="65" y="37" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle">PHASE 04</text>
+      <text x="20" y="80" class="sans" font-size="17" font-weight="700" fill="#F7EEDB">Wireframe &amp; Tokens</text>
+      <text x="20" y="105" class="sans" font-size="12" fill="#8E8E93">Sketches to Design System</text>
+      <line x1="20" y1="125" x2="300" y2="125" stroke="#2C2C2E" stroke-width="1"/>
+
+      <g transform="translate(20, 150)" class="sans" font-size="13" fill="#C7C7CC">
+        <text x="0" y="0" font-weight="600" fill="#FDFCFA">• Notebook Sketch Analysis</text>
+        <text x="0" y="25" fill="#8E8E93">  Drawings 1, 2, 3 synthesized</text>
+        <text x="0" y="60" font-weight="600" fill="#FDFCFA">• Typography Hierarchy</text>
+        <text x="0" y="85" fill="#8E8E93">  Newsreader + Plus Jakarta</text>
+        <text x="0" y="120" font-weight="600" fill="#FDFCFA">• OLED Color Palette</text>
+        <text x="0" y="145" fill="#8E8E93">  #121212, #F7EEDB, #F04E23</text>
+        <text x="0" y="180" font-weight="600" fill="#FDFCFA">• Zero Emoji Constraint</text>
+        <text x="0" y="205" fill="#8E8E93">  Strict line vector SVG icons</text>
+        <text x="0" y="240" font-weight="600" fill="#FDFCFA">• Design Tokens Spec</text>
+        <text x="0" y="265" fill="#8E8E93">  Documented in DESIGN_SYSTEM.md</text>
+      </g>
+    </g>
+
+    <!-- Phase 05 -->
+    <g transform="translate(1400, 0)">
+      <rect x="0" y="0" width="320" height="510" rx="20" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+      <rect x="20" y="20" width="90" height="26" rx="13" fill="#34C759" fill-opacity="0.15"/>
+      <text x="65" y="37" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle">PHASE 05</text>
+      <text x="20" y="80" class="sans" font-size="17" font-weight="700" fill="#F7EEDB">Interactive Prototype</text>
+      <text x="20" y="105" class="sans" font-size="12" fill="#8E8E93">Jury-Ready HTML/JS Code</text>
+      <line x1="20" y1="125" x2="300" y2="125" stroke="#2C2C2E" stroke-width="1"/>
+
+      <g transform="translate(20, 150)" class="sans" font-size="13" fill="#C7C7CC">
+        <text x="0" y="0" font-weight="600" fill="#FDFCFA">• Screen 1: DB Selector</text>
+        <text x="0" y="25" fill="#8E8E93">  + Add Repo Button &amp; Modal</text>
+        <text x="0" y="60" font-weight="600" fill="#FDFCFA">• Screen 2-A: Audio HUD</text>
+        <text x="0" y="85" fill="#8E8E93">  Waveform/Transcript switch</text>
+        <text x="0" y="120" font-weight="600" fill="#FDFCFA">• Screen 2-B: Dual Camera</text>
+        <text x="0" y="145" fill="#8E8E93">  White photo / Red video snap</text>
+        <text x="0" y="180" font-weight="600" fill="#FDFCFA">• Screen 3: File Directory</text>
+        <text x="0" y="205" fill="#8E8E93">  Playback-only audio (no save)</text>
+        <text x="0" y="240" font-weight="600" fill="#FDFCFA">• Screen 4: Keep Grid</text>
+        <text x="0" y="265" fill="#8E8E93">  Rich note editor with bolding</text>
+      </g>
+    </g>
+
+  </g>
+
+  <!-- Bottom Page Number -->
+  <line x1="100" y1="1000" x2="1820" y2="1000" stroke="#2C2C2E" stroke-width="1"/>
+  <text x="100" y="1035" class="mono" font-size="11" fill="#8E8E93" letter-spacing="2">03 — DESIGN PROCESS &amp; TIMELINE</text>
+  <text x="1820" y="1035" class="mono" font-size="11" fill="#8E8E93" text-anchor="end">FIGMA FRAME: 1920 × 1080</text>
+</svg>

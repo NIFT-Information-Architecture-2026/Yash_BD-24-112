@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap');
+      .serif { font-family: 'Newsreader', serif; }
+      .sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .mono { font-family: 'Space Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#121212"/>
+
+  <!-- Top Header -->
+  <g transform="translate(100, 70)">
+    <rect x="0" y="0" width="160" height="32" rx="16" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="80" y="21" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">EMPATHY DISCOVERY</text>
+    <text x="190" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">Quantitative Surveys &amp; Qualitative Master-Artisan Field Interviews</text>
+    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">NIFT FC 2026</text>
+    <line x1="0" y1="50" x2="1720" y2="50" stroke="#2C2C2E" stroke-width="1"/>
+  </g>
+
+  <!-- Big Title -->
+  <g transform="translate(100, 150)">
+    <text x="0" y="30" class="mono" font-size="12" font-weight="700" fill="#F04E23" letter-spacing="3">VOICES FROM THE FIELD</text>
+    <text x="0" y="80" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">User Research, Field Surveys &amp; Artisan Interviews</text>
+    <text x="0" y="115" class="sans" font-size="16" fill="#8E8E93">Synthesizing quantitative surveys from 55 researchers with primary Telugu craft cluster transcripts.</text>
+  </g>
+
+  <!-- Top Half: 3 Survey Donut Charts & Key Metrics -->
+  <g transform="translate(100, 290)">
+    <rect x="0" y="0" width="1720" height="230" rx="24" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+    
+    <!-- Survey Overview Text -->
+    <g transform="translate(40, 40)">
+      <text x="0" y="0" class="mono" font-size="11" font-weight="700" fill="#F04E23" letter-spacing="2">FIELD RESEARCH SURVEY</text>
+      <text x="0" y="35" class="serif" font-size="28" font-style="italic" fill="#F7EEDB">55 Design Students &amp; Researchers</text>
+      <text x="0" y="65" class="sans" font-size="13" fill="#8E8E93">Target audience: Fashion Communication, Textile Designers, &amp; Anthropologists</text>
+      <text x="0" y="90" class="sans" font-size="13" fill="#8E8E93">Surveyed on documentation bottlenecks during 7-14 day rural cluster immersion.</text>
+    </g>
+
+    <!-- Donut 1: Photo-Quote Disconnect (82%) -->
+    <g transform="translate(680, 115)">
+      <circle cx="50" cy="0" r="42" fill="none" stroke="#2C2C2E" stroke-width="10"/>
+      <!-- 82% stroke -->
+      <circle cx="50" cy="0" r="42" fill="none" stroke="#F04E23" stroke-width="10" stroke-dasharray="216 264" stroke-dashoffset="66"/>
+      <text x="50" y="8" class="mono" font-size="18" font-weight="700" fill="#FDFCFA" text-anchor="middle">82%</text>
+      <text x="115" y="-12" class="sans" font-size="14" font-weight="700" fill="#F7EEDB">Media Disconnect</text>
+      <text x="115" y="8" class="sans" font-size="11" fill="#8E8E93">Cannot match photos to audio</text>
+      <text x="115" y="24" class="sans" font-size="11" fill="#8E8E93">timestamps after returning to campus.</text>
+    </g>
+
+    <!-- Donut 2: Offline Requirement (91%) -->
+    <g transform="translate(1040, 115)">
+      <circle cx="50" cy="0" r="42" fill="none" stroke="#2C2C2E" stroke-width="10"/>
+      <!-- 91% stroke -->
+      <circle cx="50" cy="0" r="42" fill="none" stroke="#34C759" stroke-width="10" stroke-dasharray="240 264" stroke-dashoffset="66"/>
+      <text x="50" y="8" class="mono" font-size="18" font-weight="700" fill="#FDFCFA" text-anchor="middle">91%</text>
+      <text x="115" y="-12" class="sans" font-size="14" font-weight="700" fill="#F7EEDB">Zero Network in Village</text>
+      <text x="115" y="8" class="sans" font-size="11" fill="#8E8E93">Report total cloud tool failure</text>
+      <text x="115" y="24" class="sans" font-size="11" fill="#8E8E93">due to zero cellular coverage.</text>
+    </g>
+
+    <!-- Donut 3: Dialect Nuance Loss (76%) -->
+    <g transform="translate(1400, 115)">
+      <circle cx="50" cy="0" r="42" fill="none" stroke="#2C2C2E" stroke-width="10"/>
+      <!-- 76% stroke -->
+      <circle cx="50" cy="0" r="42" fill="none" stroke="#D8C8B0" stroke-width="10" stroke-dasharray="200 264" stroke-dashoffset="66"/>
+      <text x="50" y="8" class="mono" font-size="18" font-weight="700" fill="#FDFCFA" text-anchor="middle">76%</text>
+      <text x="115" y="-12" class="sans" font-size="14" font-weight="700" fill="#F7EEDB">Dialect Idioms Lost</text>
+      <text x="115" y="8" class="sans" font-size="11" fill="#8E8E93">Vernacular Telugu weaving words</text>
+      <text x="115" y="24" class="sans" font-size="11" fill="#8E8E93">mistranslated by standard apps.</text>
+    </g>
+  </g>
+
+  <!-- Bottom Half: 6 Direct Interview Quotes (Like reference) -->
+  <g transform="translate(100, 550)">
+    
+    <!-- Quote 1: Master Weaver Ramulu -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="550" height="190" rx="20" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+      <!-- Avatar -->
+      <circle cx="48" cy="48" r="22" fill="#F04E23" fill-opacity="0.2"/>
+      <text x="48" y="54" class="mono" font-size="13" font-weight="700" fill="#F04E23" text-anchor="middle">MR</text>
+      <text x="85" y="44" class="sans" font-size="15" font-weight="700" fill="#FDFCFA">Master Weaver Ramulu (72)</text>
+      <text x="85" y="62" class="mono" font-size="11" fill="#8E8E93">Pit-Loom Artisan • Pochampally</text>
+      <text x="36" y="105" class="serif" font-size="14" font-style="italic" fill="#F7EEDB" width="478">
+        <tspan x="36" dy="0">"Students come with recording devices, but while they look at their phones,</tspan>
+        <tspan x="36" dy="22">they miss how my foot catches the treadle cord. In Ikat, the math is in</tspan>
+        <tspan x="36" dy="22">the hands, not in numbers you can write down quickly."</tspan>
+      </text>
+    </g>
+
+    <!-- Quote 2: Ananya Sharma (Student) -->
+    <g transform="translate(585, 0)">
+      <rect x="0" y="0" width="550" height="190" rx="20" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+      <circle cx="48" cy="48" r="22" fill="#D8C8B0" fill-opacity="0.2"/>
+      <text x="48" y="54" class="mono" font-size="13" font-weight="700" fill="#D8C8B0" text-anchor="middle">AS</text>
+      <text x="85" y="44" class="sans" font-size="15" font-weight="700" fill="#FDFCFA">Ananya Sharma (21)</text>
+      <text x="85" y="62" class="mono" font-size="11" fill="#8E8E93">FC Design Student • NIFT Hyderabad</text>
+      <text x="36" y="105" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">
+        <tspan x="36" dy="0">"I recorded 4 hours of audio, but when writing the jury paper, I spent</tspan>
+        <tspan x="36" dy="22">3 full days re-listening to find the 20 seconds where he explains the</tspan>
+        <tspan x="36" dy="22">natural alizarin dye ratio. I desperately needed timestamp notes."</tspan>
+      </text>
+    </g>
+
+    <!-- Quote 3: Lakshmi Devi (Tie-Dye Expert) -->
+    <g transform="translate(1170, 0)">
+      <rect x="0" y="0" width="550" height="190" rx="20" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+      <circle cx="48" cy="48" r="22" fill="#34C759" fill-opacity="0.2"/>
+      <text x="48" y="54" class="mono" font-size="13" font-weight="700" fill="#34C759" text-anchor="middle">LD</text>
+      <text x="85" y="44" class="sans" font-size="15" font-weight="700" fill="#FDFCFA">Lakshmi Devi (54)</text>
+      <text x="85" y="62" class="mono" font-size="11" fill="#8E8E93">Asu Winding &amp; Rubber Tying Specialist</text>
+      <text x="36" y="105" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">
+        <tspan x="36" dy="0">"They take pictures with giant cameras, but the flash washes out the</tspan>
+        <tspan x="36" dy="22">fine rubber strip markings on the white silk. You need close macro photos</tspan>
+        <tspan x="36" dy="22">right when the yarn is stretched on the frame."</tspan>
+      </text>
+    </g>
+
+    <!-- Quote 4: Prof. K. Rao (Ethnography Faculty) -->
+    <g transform="translate(0, 215)">
+      <rect x="0" y="0" width="550" height="190" rx="20" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+      <circle cx="48" cy="48" r="22" fill="#F7EEDB" fill-opacity="0.2"/>
+      <text x="48" y="54" class="mono" font-size="13" font-weight="700" fill="#F7EEDB" text-anchor="middle">KR</text>
+      <text x="85" y="44" class="sans" font-size="15" font-weight="700" fill="#FDFCFA">Prof. K. Venkatesh Rao</text>
+      <text x="85" y="62" class="mono" font-size="11" fill="#8E8E93">Design Research Mentor &amp; Ethnographer</text>
+      <text x="36" y="105" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">
+        <tspan x="36" dy="0">"Students return with either purely romantic prose or dry spreadsheet</tspan>
+        <tspan x="36" dy="22">metrics. A rigorous case study must synthesize both: the weaver's economic</tspan>
+        <tspan x="36" dy="22">daily wage linked directly to the physical hours spent on the loom."</tspan>
+      </text>
+    </g>
+
+    <!-- Quote 5: Rajesh Kumar (Textile Buyer) -->
+    <g transform="translate(585, 215)">
+      <rect x="0" y="0" width="550" height="190" rx="20" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+      <circle cx="48" cy="48" r="22" fill="#64D2FF" fill-opacity="0.2"/>
+      <text x="48" y="54" class="mono" font-size="13" font-weight="700" fill="#64D2FF" text-anchor="middle">RK</text>
+      <text x="85" y="44" class="sans" font-size="15" font-weight="700" fill="#FDFCFA">Rajesh Kumar (38)</text>
+      <text x="85" y="62" class="mono" font-size="11" fill="#8E8E93">Handloom Society Secretary • Pochampally</text>
+      <text x="36" y="105" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">
+        <tspan x="36" dy="0">"GI registry compliance requires proving that the warp tying was done by</tspan>
+        <tspan x="36" dy="22">hand within the geographical area. Having time-stamped video evidence</tspan>
+        <tspan x="36" dy="22">tied to the weaver's name is critical for artisan heritage protection."</tspan>
+      </text>
+    </g>
+
+    <!-- Quote 6: Tanya Sen (Documentation Intern) -->
+    <g transform="translate(1170, 215)">
+      <rect x="0" y="0" width="550" height="190" rx="20" fill="#18181A" stroke="#2C2C2E" stroke-width="1"/>
+      <circle cx="48" cy="48" r="22" fill="#FF9F0A" fill-opacity="0.2"/>
+      <text x="48" y="54" class="mono" font-size="13" font-weight="700" fill="#FF9F0A" text-anchor="middle">TS</text>
+      <text x="85" y="44" class="sans" font-size="15" font-weight="700" fill="#FDFCFA">Tanya Sen (22)</text>
+      <text x="85" y="62" class="mono" font-size="11" fill="#8E8E93">Cultural Documentation Fellow</text>
+      <text x="36" y="105" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">
+        <tspan x="36" dy="0">"Whenever I paused my audio app to take a picture of the shuttle, the</tspan>
+        <tspan x="36" dy="22">recording would stop and save as a new file. I ended up with 43 tiny audio</tspan>
+        <tspan x="36" dy="22">fragments! FieldScribe's return-to-audio feature fixes that completely."</tspan>
+      </text>
+    </g>
+
+  </g>
+
+  <!-- Bottom Page Number -->
+  <line x1="100" y1="1000" x2="1820" y2="1000" stroke="#2C2C2E" stroke-width="1"/>
+  <text x="100" y="1035" class="mono" font-size="11" fill="#8E8E93" letter-spacing="2">05 — USER RESEARCH &amp; INTERVIEWS</text>
+  <text x="1820" y="1035" class="mono" font-size="11" fill="#8E8E93" text-anchor="end">FIGMA FRAME: 1920 × 1080</text>
+</svg>

@@ -1,0 +1,316 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap');
+      .serif { font-family: 'Newsreader', serif; }
+      .sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .mono { font-family: 'Space Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#121212"/>
+
+  <!-- Top Header -->
+  <g transform="translate(100, 70)">
+    <rect x="0" y="0" width="160" height="32" rx="16" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="80" y="21" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">PROTOTYPE AUDIT</text>
+    <text x="190" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">High-Fidelity Interface Showcase across All 6 Core States</text>
+    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">NIFT FC 2026</text>
+    <line x1="0" y1="50" x2="1720" y2="50" stroke="#2C2C2E" stroke-width="1"/>
+  </g>
+
+  <!-- Big Title -->
+  <g transform="translate(100, 150)">
+    <text x="0" y="30" class="mono" font-size="12" font-weight="700" fill="#F04E23" letter-spacing="3">FINAL UI DESIGN SHOWCASE</text>
+    <text x="0" y="80" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">FieldScribe Interactive System Architecture</text>
+    <text x="0" y="115" class="sans" font-size="16" fill="#8E8E93">All 6 screens implemented, verified, and functioning in the standalone offline HTML/JS prototype.</text>
+  </g>
+
+  <!-- 6 Device Mockup Frames in Horizontal Showcase Grid -->
+  <g transform="translate(100, 290)">
+    
+    <!-- Screen 1: Databases & Add Repo Modal -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="265" height="520" rx="30" fill="#0E0E10" stroke="#3A3A3C" stroke-width="3"/>
+      <rect x="8" y="8" width="249" height="504" rx="24" fill="#121212"/>
+      
+      <g transform="translate(20, 30)">
+        <text x="0" y="15" class="mono" font-size="9" fill="#8E8E93">FC • Yash</text>
+        <text x="0" y="45" class="serif" font-size="20" font-style="italic" fill="#F7EEDB">Databases</text>
+        
+        <!-- Active DB -->
+        <rect x="0" y="65" width="209" height="70" rx="12" fill="#1C1C1E" stroke="#F04E23"/>
+        <text x="12" y="90" class="serif" font-size="14" font-style="italic" fill="#F7EEDB">Pochampally Ikat</text>
+        <text x="12" y="115" class="mono" font-size="8" fill="#8E8E93">audio • gallery • notes</text>
+
+        <!-- Archived DB -->
+        <rect x="0" y="145" width="209" height="55" rx="12" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <text x="12" y="170" class="serif" font-size="13" font-style="italic" fill="#8E8E93">Cheriyal Painting</text>
+
+        <!-- + Add Repo Button -->
+        <rect x="0" y="210" width="209" height="38" rx="10" fill="#1C1C1E" stroke="#F7EEDB" stroke-opacity="0.4"/>
+        <text x="104" y="234" class="mono" font-size="9" font-weight="700" fill="#F7EEDB" text-anchor="middle">+ Add Repository</text>
+
+        <!-- Active Modal Simulation -->
+        <rect x="-5" y="260" width="219" height="190" rx="16" fill="#262629" stroke="#F04E23" stroke-width="1.5"/>
+        <text x="12" y="285" class="mono" font-size="9" font-weight="700" fill="#F7EEDB">NEW CLUSTER DB</text>
+        <rect x="12" y="300" width="185" height="26" rx="6" fill="#121212" stroke="#2C2C2E"/>
+        <text x="20" y="317" class="mono" font-size="8" fill="#8E8E93">Kalamkari Craft</text>
+        <rect x="12" y="335" width="185" height="26" rx="6" fill="#121212" stroke="#2C2C2E"/>
+        <text x="20" y="352" class="mono" font-size="8" fill="#8E8E93">Machilipatnam</text>
+        <rect x="12" y="380" width="185" height="32" rx="8" fill="#F04E23"/>
+        <text x="104" y="401" class="mono" font-size="9" font-weight="700" fill="#121212" text-anchor="middle">Create Database</text>
+      </g>
+
+      <text x="132" y="555" class="mono" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">SCREEN 1</text>
+      <text x="132" y="575" class="sans" font-size="11" fill="#8E8E93" text-anchor="middle">Database Selector</text>
+    </g>
+
+    <!-- Screen 2: Command Hub -->
+    <g transform="translate(290, 0)">
+      <rect x="0" y="0" width="265" height="520" rx="30" fill="#0E0E10" stroke="#3A3A3C" stroke-width="3"/>
+      <rect x="8" y="8" width="249" height="504" rx="24" fill="#121212"/>
+
+      <g transform="translate(20, 25)">
+        <!-- Enlarged Status Bar -->
+        <rect x="0" y="0" width="209" height="50" rx="12" fill="#1C1C1E" stroke="#F04E23" stroke-width="1"/>
+        <text x="12" y="22" class="mono" font-size="9" font-weight="700" fill="#F04E23">POCHAMPALLY IKAT</text>
+        <text x="12" y="38" class="sans" font-size="9" fill="#8E8E93">Offline Local • Indic Bhashini</text>
+
+        <!-- 4 Quadrants -->
+        <!-- Q1 -->
+        <rect x="0" y="65" width="98" height="150" rx="14" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <circle cx="28" cy="95" r="14" fill="#262629"/>
+        <text x="14" y="135" class="mono" font-size="10" font-weight="700" fill="#F7EEDB">VISUAL</text>
+        <text x="14" y="150" class="mono" font-size="10" font-weight="700" fill="#F7EEDB">BANK</text>
+        <text x="14" y="195" class="mono" font-size="8" fill="#F04E23">gallery.ikat</text>
+
+        <!-- Q2 -->
+        <rect x="111" y="65" width="98" height="150" rx="14" fill="#1C1C1E" stroke="#F04E23" stroke-width="1.5"/>
+        <circle cx="139" cy="95" r="14" fill="#F04E23" fill-opacity="0.2"/>
+        <text x="125" y="135" class="mono" font-size="10" font-weight="700" fill="#F04E23">AUDIO</text>
+        <text x="125" y="150" class="mono" font-size="10" font-weight="700" fill="#F04E23">HUD</text>
+        <text x="125" y="195" class="mono" font-size="8" fill="#F7EEDB">audio.ikat</text>
+
+        <!-- Q3 -->
+        <rect x="0" y="230" width="98" height="150" rx="14" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <circle cx="28" cy="260" r="14" fill="#262629"/>
+        <text x="14" y="300" class="mono" font-size="10" font-weight="700" fill="#F7EEDB">FILE</text>
+        <text x="14" y="315" class="mono" font-size="10" font-weight="700" fill="#F7EEDB">DIR</text>
+        <text x="14" y="360" class="mono" font-size="8" fill="#8E8E93">files.ikat</text>
+
+        <!-- Q4 -->
+        <rect x="111" y="230" width="98" height="150" rx="14" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <circle cx="139" cy="260" r="14" fill="#262629"/>
+        <text x="125" y="300" class="mono" font-size="10" font-weight="700" fill="#F7EEDB">NOTES</text>
+        <text x="125" y="315" class="mono" font-size="10" font-weight="700" fill="#F7EEDB">&amp; DATA</text>
+        <text x="125" y="360" class="mono" font-size="8" fill="#8E8E93">notes.ikat</text>
+
+        <!-- Bottom Session Bar -->
+        <rect x="0" y="395" width="209" height="55" rx="12" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <text x="14" y="418" class="sans" font-size="10" font-weight="700" fill="#FDFCFA">Triage Active</text>
+        <text x="14" y="435" class="mono" font-size="8" fill="#8E8E93">36 photos • 4 audios • 5 notes</text>
+      </g>
+
+      <text x="132" y="555" class="mono" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">SCREEN 2</text>
+      <text x="132" y="575" class="sans" font-size="11" fill="#8E8E93" text-anchor="middle">Command Hub</text>
+    </g>
+
+    <!-- Screen 2-A: Audio & Waveform HUD -->
+    <g transform="translate(580, 0)">
+      <rect x="0" y="0" width="265" height="520" rx="30" fill="#0E0E10" stroke="#3A3A3C" stroke-width="3"/>
+      <rect x="8" y="8" width="249" height="504" rx="24" fill="#121212"/>
+
+      <g transform="translate(20, 25)">
+        <text x="0" y="15" class="mono" font-size="9" fill="#8E8E93">‹ Hub</text>
+        <text x="104" y="15" class="mono" font-size="9" font-weight="700" fill="#F7EEDB" text-anchor="middle">audio.ikat</text>
+        <text x="104" y="55" class="mono" font-size="28" font-weight="700" fill="#F7EEDB" text-anchor="middle">04:32</text>
+        
+        <!-- Waveform Screen -->
+        <rect x="0" y="70" width="209" height="110" rx="14" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <g transform="translate(18, 125)">
+          <line x1="0" y1="-20" x2="0" y2="20" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+          <line x1="12" y1="-10" x2="12" y2="10" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="24" y1="-30" x2="24" y2="30" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+          <line x1="36" y1="-45" x2="36" y2="45" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+          <line x1="48" y1="-15" x2="48" y2="15" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="60" y1="-35" x2="60" y2="35" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+          <line x1="72" y1="-40" x2="72" y2="40" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+          <line x1="84" y1="-20" x2="84" y2="20" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="96" y1="-50" x2="96" y2="50" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+          <line x1="108" y1="-25" x2="108" y2="25" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="120" y1="-40" x2="120" y2="40" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+          <line x1="132" y1="-15" x2="132" y2="15" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="144" y1="-35" x2="144" y2="35" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+          <line x1="156" y1="-20" x2="156" y2="20" stroke="#F7EEDB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="168" y1="-30" x2="168" y2="30" stroke="#F04E23" stroke-width="3" stroke-linecap="round"/>
+        </g>
+
+        <!-- Prompter Card with < > -->
+        <rect x="0" y="195" width="209" height="70" rx="12" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <text x="10" y="215" class="mono" font-size="8" fill="#F04E23">PROMPTER 02 / 06</text>
+        <text x="10" y="235" class="serif" font-size="11" font-style="italic" fill="#F7EEDB">"Ask about Asu winding tension"</text>
+        <circle cx="175" cy="240" r="10" fill="#2C2C2E"/>
+        <text x="175" y="244" class="mono" font-size="9" fill="#F7EEDB" text-anchor="middle">&lt;</text>
+        <circle cx="195" cy="240" r="10" fill="#2C2C2E"/>
+        <text x="195" y="244" class="mono" font-size="9" fill="#F7EEDB" text-anchor="middle">&gt;</text>
+
+        <!-- Controls: Snap, Pause, Save -->
+        <g transform="translate(0, 290)">
+          <circle cx="30" cy="30" r="20" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <circle cx="104" cy="30" r="26" fill="#F7EEDB"/>
+          <rect x="99" y="20" width="3" height="20" fill="#121212"/>
+          <rect x="106" y="20" width="3" height="20" fill="#121212"/>
+          <circle cx="178" cy="30" r="20" fill="#1C1C1E" stroke="#2C2C2E"/>
+        </g>
+
+        <!-- Timestamp Note Input Bar -->
+        <rect x="0" y="375" width="209" height="34" rx="8" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <text x="10" y="396" class="sans" font-size="9" fill="#8E8E93">Add note @ 04:32...</text>
+      </g>
+
+      <text x="132" y="555" class="mono" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">SCREEN 2-A</text>
+      <text x="132" y="575" class="sans" font-size="11" fill="#8E8E93" text-anchor="middle">Audio &amp; Prompter HUD</text>
+    </g>
+
+    <!-- Screen 2-B: Dual-Mode Camera & Visual Bank -->
+    <g transform="translate(870, 0)">
+      <rect x="0" y="0" width="265" height="520" rx="30" fill="#0E0E10" stroke="#3A3A3C" stroke-width="3"/>
+      <rect x="8" y="8" width="249" height="504" rx="24" fill="#000000"/>
+
+      <g transform="translate(20, 25)">
+        <text x="0" y="15" class="mono" font-size="9" fill="#8E8E93">‹ Hub</text>
+        <text x="104" y="15" class="mono" font-size="9" font-weight="700" fill="#F7EEDB" text-anchor="middle">● Photo Mode</text>
+
+        <!-- 3x3 Viewfinder Area -->
+        <rect x="0" y="30" width="209" height="280" rx="14" fill="#0A0A0A" stroke="#2C2C2E"/>
+        <!-- 3x3 Grid Lines -->
+        <line x1="70" y1="30" x2="70" y2="310" stroke="#FFFFFF" stroke-opacity="0.15"/>
+        <line x1="140" y1="30" x2="140" y2="310" stroke="#FFFFFF" stroke-opacity="0.15"/>
+        <line x1="0" y1="123" x2="209" y2="123" stroke="#FFFFFF" stroke-opacity="0.15"/>
+        <line x1="0" y1="216" x2="209" y2="216" stroke="#FFFFFF" stroke-opacity="0.15"/>
+
+        <circle cx="104" cy="170" r="30" fill="none" stroke="#2C2C2E" stroke-dasharray="3 3"/>
+        <text x="104" y="215" class="mono" font-size="8" fill="#8E8E93" text-anchor="middle">Subject: Loom Reed &amp; Shuttle</text>
+
+        <!-- Shutter Bar: Side Gallery, White Shutter, Mode Switcher -->
+        <g transform="translate(0, 335)">
+          <!-- Side Gallery Thumbnail -->
+          <rect x="10" y="10" width="40" height="40" rx="10" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <circle cx="45" cy="12" r="7" fill="#F04E23"/>
+          <text x="45" y="15" class="mono" font-size="7" font-weight="700" fill="#121212" text-anchor="middle">36</text>
+
+          <!-- White Circle Shutter (Photo Mode) -->
+          <circle cx="104" cy="30" r="26" fill="none" stroke="#FDFCFA" stroke-width="3"/>
+          <circle cx="104" cy="30" r="20" fill="#FDFCFA"/>
+
+          <!-- Mode Switcher (Video Camera Icon) -->
+          <rect x="160" y="10" width="40" height="40" rx="10" fill="#1C1C1E" stroke="#2C2C2E"/>
+          <polygon points="186 25 178 30 186 35 186 25" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+          <rect x="168" y="24" width="10" height="12" rx="1" stroke="#F7EEDB" stroke-width="1.5" fill="none"/>
+        </g>
+      </g>
+
+      <text x="132" y="555" class="mono" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">SCREEN 2-B</text>
+      <text x="132" y="575" class="sans" font-size="11" fill="#8E8E93" text-anchor="middle">Dual-Mode Camera</text>
+    </g>
+
+    <!-- Screen 3: File Directory (Playback Audio) -->
+    <g transform="translate(1160, 0)">
+      <rect x="0" y="0" width="265" height="520" rx="30" fill="#0E0E10" stroke="#3A3A3C" stroke-width="3"/>
+      <rect x="8" y="8" width="249" height="504" rx="24" fill="#121212"/>
+
+      <g transform="translate(20, 25)">
+        <text x="0" y="15" class="mono" font-size="9" fill="#8E8E93">‹ Hub</text>
+        <text x="104" y="15" class="mono" font-size="9" font-weight="700" fill="#F7EEDB" text-anchor="middle">files.ikat</text>
+        <text x="0" y="45" class="serif" font-size="18" font-style="italic" fill="#F7EEDB">File Directory</text>
+
+        <!-- 4 Folder Cards -->
+        <rect x="0" y="65" width="98" height="65" rx="10" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <text x="10" y="92" class="mono" font-size="8" font-weight="700" fill="#FDFCFA">VISUAL GALL</text>
+        <text x="10" y="112" class="mono" font-size="7" fill="#8E8E93">36 files</text>
+
+        <rect x="111" y="65" width="98" height="65" rx="10" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <text x="121" y="92" class="mono" font-size="8" font-weight="700" fill="#FDFCFA">NOTES</text>
+        <text x="121" y="112" class="mono" font-size="7" fill="#8E8E93">5 documents</text>
+
+        <rect x="0" y="140" width="98" height="65" rx="10" fill="#1C1C1E" stroke="#34C759" stroke-width="1.5"/>
+        <text x="10" y="167" class="mono" font-size="8" font-weight="700" fill="#34C759">AUDIO FILES</text>
+        <text x="10" y="187" class="mono" font-size="7" fill="#8E8E93">4 recordings</text>
+
+        <rect x="111" y="140" width="98" height="65" rx="10" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <text x="121" y="167" class="mono" font-size="8" font-weight="700" fill="#FDFCFA">PDFS &amp; REFS</text>
+        <text x="121" y="187" class="mono" font-size="7" fill="#8E8E93">2 PDFs</text>
+
+        <!-- Playback-Only Audio Modal Preview (No Save Option) -->
+        <rect x="-5" y="225" width="219" height="230" rx="16" fill="#262629" stroke="#34C759" stroke-width="1.5"/>
+        <circle cx="15" cy="245" r="4" fill="#34C759"/>
+        <text x="25" y="248" class="mono" font-size="8" font-weight="700" fill="#F7EEDB">Session_01_Ramulu.m4a</text>
+        
+        <rect x="10" y="265" width="199" height="60" rx="10" fill="#121212"/>
+        <text x="20" y="285" class="mono" font-size="8" fill="#8E8E93">01:42 / 04:32</text>
+        <rect x="20" y="295" width="179" height="4" rx="2" fill="#2C2C2E"/>
+        <rect x="20" y="295" width="68" height="4" rx="2" fill="#F7EEDB"/>
+
+        <circle cx="109" cy="355" r="18" fill="#F7EEDB"/>
+        <polygon points="106 348 116 355 106 362 106 348" fill="#121212"/>
+
+        <rect x="10" y="395" width="199" height="34" rx="8" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <text x="109" y="416" class="mono" font-size="9" font-weight="700" fill="#F7EEDB" text-anchor="middle">Done (No Save Button)</text>
+      </g>
+
+      <text x="132" y="555" class="mono" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">SCREEN 3</text>
+      <text x="132" y="575" class="sans" font-size="11" fill="#8E8E93" text-anchor="middle">File Directory</text>
+    </g>
+
+    <!-- Screen 4: Keep-Style Notes Grid & Live Note Modal -->
+    <g transform="translate(1450, 0)">
+      <rect x="0" y="0" width="265" height="520" rx="30" fill="#0E0E10" stroke="#3A3A3C" stroke-width="3"/>
+      <rect x="8" y="8" width="249" height="504" rx="24" fill="#121212"/>
+
+      <g transform="translate(20, 25)">
+        <text x="0" y="15" class="mono" font-size="9" fill="#8E8E93">‹ Hub</text>
+        <text x="104" y="15" class="mono" font-size="9" font-weight="700" fill="#F7EEDB" text-anchor="middle">notes.ikat</text>
+        <text x="0" y="45" class="serif" font-size="18" font-style="italic" fill="#F7EEDB">Notes &amp; Data</text>
+
+        <!-- Keep Grid Note 1: Spreadsheet -->
+        <rect x="0" y="65" width="98" height="110" rx="10" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <rect x="10" y="75" width="24" height="14" rx="4" fill="#34C759" fill-opacity="0.2"/>
+        <text x="22" y="85" class="mono" font-size="7" font-weight="700" fill="#34C759" text-anchor="middle">.xl</text>
+        <text x="10" y="110" class="mono" font-size="9" font-weight="700" fill="#F7EEDB">Yarn Count</text>
+        <text x="10" y="128" class="sans" font-size="7" fill="#8E8E93">84 ends/in reed, warp gauge...</text>
+
+        <!-- Keep Grid Note 2: Word Doc -->
+        <rect x="111" y="65" width="98" height="110" rx="10" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <rect x="121" y="75" width="34" height="14" rx="4" fill="#0A84FF" fill-opacity="0.2"/>
+        <text x="138" y="85" class="mono" font-size="7" font-weight="700" fill="#0A84FF" text-anchor="middle">word</text>
+        <text x="121" y="110" class="mono" font-size="9" font-weight="700" fill="#F7EEDB">Ramulu</text>
+        <text x="121" y="128" class="sans" font-size="7" fill="#8E8E93">Workshop ambient lighting...</text>
+
+        <!-- Note Modal Preview -->
+        <rect x="-5" y="195" width="219" height="240" rx="16" fill="#262629" stroke="#F04E23" stroke-width="1.5"/>
+        <text x="10" y="220" class="mono" font-size="8" font-weight="700" fill="#F7EEDB">NEW FIELD NOTE</text>
+        <rect x="10" y="235" width="199" height="26" rx="6" fill="#121212" stroke="#2C2C2E"/>
+        <text x="18" y="252" class="mono" font-size="8" fill="#FDFCFA">Alizarin Mordant Recipe</text>
+        
+        <rect x="10" y="270" width="199" height="65" rx="6" fill="#121212" stroke="#2C2C2E"/>
+        <text x="18" y="288" class="sans" font-size="8" fill="#8E8E93">Alum 12% with boiling water...</text>
+        
+        <rect x="10" y="345" width="32" height="22" rx="4" fill="#1C1C1E" stroke="#2C2C2E"/>
+        <text x="26" y="360" class="sans" font-size="8" font-weight="700" fill="#F7EEDB" text-anchor="middle">[ B ]</text>
+
+        <rect x="10" y="380" width="199" height="32" rx="8" fill="#F04E23"/>
+        <text x="109" y="401" class="mono" font-size="9" font-weight="700" fill="#121212" text-anchor="middle">Save to notes.ikat</text>
+      </g>
+
+      <text x="132" y="555" class="mono" font-size="11" font-weight="700" fill="#F7EEDB" text-anchor="middle">SCREEN 4</text>
+      <text x="132" y="575" class="sans" font-size="11" fill="#8E8E93" text-anchor="middle">Notes Studio</text>
+    </g>
+
+  </g>
+
+  <!-- Bottom Page Number & Academic Credits -->
+  <line x1="100" y1="1000" x2="1820" y2="1000" stroke="#2C2C2E" stroke-width="1"/>
+  <text x="100" y="1035" class="mono" font-size="11" fill="#8E8E93" letter-spacing="2">12 — UI DESIGN SHOWCASE &amp; FINAL SYSTEM AUDIT</text>
+  <text x="1820" y="1035" class="mono" font-size="11" fill="#8E8E93" text-anchor="end">FIGMA FRAME: 1920 × 1080</text>
+</svg>

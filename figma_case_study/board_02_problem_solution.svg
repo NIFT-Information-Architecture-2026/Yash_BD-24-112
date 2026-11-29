@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap');
+      .serif { font-family: 'Newsreader', serif; }
+      .sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .mono { font-family: 'Space Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#121212"/>
+
+  <!-- Top Header -->
+  <g transform="translate(100, 70)">
+    <rect x="0" y="0" width="180" height="32" rx="16" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="90" y="21" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">FIELD DIAGNOSTICS</text>
+    <text x="210" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">Phase 1: Problem Space &amp; Architectural Synthesis</text>
+    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">Pochampally Ikat Craft Benchmark</text>
+    <line x1="0" y1="50" x2="1720" y2="50" stroke="#2C2C2E" stroke-width="1"/>
+  </g>
+
+  <!-- Big Section Header -->
+  <g transform="translate(100, 160)">
+    <text x="0" y="30" class="mono" font-size="12" font-weight="700" fill="#F04E23" letter-spacing="3">THE DUALITY OF FIELDWORK</text>
+    <text x="0" y="80" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">The Problem vs. The Architectural Solution</text>
+    <text x="0" y="115" class="sans" font-size="16" fill="#8E8E93">How we transform chaotic rural craft fieldwork into structured, loss-free cultural documentation.</text>
+  </g>
+
+  <!-- Main Comparison Grid (Left: Problem, Center: VS, Right: Solution) -->
+  <g transform="translate(100, 310)">
+    
+    <!-- LEFT: PROBLEM CARD -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="790" height="630" rx="28" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+      <rect x="36" y="36" width="130" height="30" rx="15" fill="#F04E23" fill-opacity="0.15"/>
+      <text x="101" y="56" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">PROBLEM</text>
+
+      <text x="36" y="110" class="serif" font-size="32" font-style="italic" fill="#F7EEDB">The Multi-Source Fragmentation Crisis</text>
+      <text x="36" y="145" class="sans" font-size="14" fill="#8E8E93" width="718">
+        <tspan x="36" dy="0">Conventional field tools treat audio, photography, and written observations</tspan>
+        <tspan x="36" dy="22">as separate entities, causing irreversible disconnect in chaotic craft villages.</tspan>
+      </text>
+
+      <!-- Bullet Breakdown -->
+      <g transform="translate(36, 205)" class="sans" font-size="14" fill="#E5E5EA">
+        <!-- Bullet 1 -->
+        <g transform="translate(0, 0)">
+          <circle cx="12" cy="12" r="12" fill="#F04E23" fill-opacity="0.15"/>
+          <line x1="8" y1="8" x2="16" y2="16" stroke="#F04E23" stroke-width="2"/>
+          <line x1="16" y1="8" x2="8" y2="16" stroke="#F04E23" stroke-width="2"/>
+          <text x="36" y="17" font-weight="600" fill="#FDFCFA">Fragmented, Orphaned Media</text>
+          <text x="36" y="38" font-size="12" fill="#8E8E93">Audio recorded on phone, sketches in loose diaries, 400 unlabeled craft photos.</text>
+        </g>
+
+        <!-- Bullet 2 -->
+        <g transform="translate(0, 70)">
+          <circle cx="12" cy="12" r="12" fill="#F04E23" fill-opacity="0.15"/>
+          <line x1="8" y1="8" x2="16" y2="16" stroke="#F04E23" stroke-width="2"/>
+          <line x1="16" y1="8" x2="8" y2="16" stroke="#F04E23" stroke-width="2"/>
+          <text x="36" y="17" font-weight="600" fill="#FDFCFA">The "Unsaid &amp; Ambient" Blindspot</text>
+          <text x="36" y="38" font-size="12" fill="#8E8E93">Loom rhythmic clatter (>85 dB), artisan gestures, and workshop lighting are lost.</text>
+        </g>
+
+        <!-- Bullet 3 -->
+        <g transform="translate(0, 140)">
+          <circle cx="12" cy="12" r="12" fill="#F04E23" fill-opacity="0.15"/>
+          <line x1="8" y1="8" x2="16" y2="16" stroke="#F04E23" stroke-width="2"/>
+          <line x1="16" y1="8" x2="8" y2="16" stroke="#F04E23" stroke-width="2"/>
+          <text x="36" y="17" font-weight="600" fill="#FDFCFA">Regional Vernacular &amp; Dialect Barrier</text>
+          <text x="36" y="38" font-size="12" fill="#8E8E93">Master-artisans use Telugu craft idioms (Chitku, Asu) generic speech engines fail to parse.</text>
+        </g>
+
+        <!-- Bullet 4 -->
+        <g transform="translate(0, 210)">
+          <circle cx="12" cy="12" r="12" fill="#F04E23" fill-opacity="0.15"/>
+          <line x1="8" y1="8" x2="16" y2="16" stroke="#F04E23" stroke-width="2"/>
+          <line x1="16" y1="8" x2="8" y2="16" stroke="#F04E23" stroke-width="2"/>
+          <text x="36" y="17" font-weight="600" fill="#FDFCFA">High Tactile &amp; Environmental Friction</text>
+          <text x="36" y="38" font-size="12" fill="#8E8E93">Fine cotton lint, direct sunlight glare, and boiling dye vats break fragile multi-touch UIs.</text>
+        </g>
+
+        <!-- Bullet 5 -->
+        <g transform="translate(0, 280)">
+          <circle cx="12" cy="12" r="12" fill="#F04E23" fill-opacity="0.15"/>
+          <line x1="8" y1="8" x2="16" y2="16" stroke="#F04E23" stroke-width="2"/>
+          <line x1="16" y1="8" x2="8" y2="16" stroke="#F04E23" stroke-width="2"/>
+          <text x="36" y="17" font-weight="600" fill="#FDFCFA">Exhausting Post-Fieldwork Synthesis</text>
+          <text x="36" y="38" font-size="12" fill="#8E8E93">Days spent manually transcribing and matching photos to interview quotes.</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- CENTER: VS LIGHTNING BADGE -->
+    <g transform="translate(815, 270)">
+      <circle cx="45" cy="45" r="45" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="2"/>
+      <path d="M45 20l-12 28h14l-6 26 22-34h-14l6-20z" fill="#F04E23"/>
+      <text x="45" y="52" class="mono" font-size="14" font-weight="700" fill="#121212" text-anchor="middle"></text>
+    </g>
+
+    <!-- RIGHT: SOLUTION CARD -->
+    <g transform="translate(930, 0)">
+      <rect x="0" y="0" width="790" height="630" rx="28" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+      <rect x="36" y="36" width="130" height="30" rx="15" fill="#34C759" fill-opacity="0.15"/>
+      <text x="101" y="56" class="mono" font-size="11" font-weight="700" fill="#34C759" text-anchor="middle" letter-spacing="2">SOLUTION</text>
+
+      <text x="36" y="110" class="serif" font-size="32" font-style="italic" fill="#F7EEDB">The FieldScribe Dual-Track Companion</text>
+      <text x="36" y="145" class="sans" font-size="14" fill="#8E8E93">
+        <tspan x="36" dy="0">A standalone offline mobile system built around a 4-quadrant command hub,</tspan>
+        <tspan x="36" dy="22">binding photos, audio timestamps, and economic tallies at point-of-capture.</tspan>
+      </text>
+
+      <!-- Bullet Breakdown -->
+      <g transform="translate(36, 205)" class="sans" font-size="14" fill="#E5E5EA">
+        <!-- Bullet 1 -->
+        <g transform="translate(0, 0)">
+          <circle cx="12" cy="12" r="12" fill="#34C759" fill-opacity="0.15"/>
+          <polyline points="7 12 11 16 17 8" stroke="#34C759" stroke-width="2" fill="none"/>
+          <text x="36" y="17" font-weight="600" fill="#FDFCFA">4-Quadrant Hub-and-Spoke System</text>
+          <text x="36" y="38" font-size="12" fill="#8E8E93">Instant single-tap access to Visual Bank, Audio Prompter, Files, and Notes with zero nesting.</text>
+        </g>
+
+        <!-- Bullet 2 -->
+        <g transform="translate(0, 70)">
+          <circle cx="12" cy="12" r="12" fill="#34C759" fill-opacity="0.15"/>
+          <polyline points="7 12 11 16 17 8" stroke="#34C759" stroke-width="2" fill="none"/>
+          <text x="36" y="17" font-weight="600" fill="#FDFCFA">Google Pixel Recorder-Style Audio HUD</text>
+          <text x="36" y="38" font-size="12" fill="#8E8E93">Waveform/transcription toggle, prompter cards, pause freeze, and timestamp note logging.</text>
+        </g>
+
+        <!-- Bullet 3 -->
+        <g transform="translate(0, 140)">
+          <circle cx="12" cy="12" r="12" fill="#34C759" fill-opacity="0.15"/>
+          <polyline points="7 12 11 16 17 8" stroke="#34C759" stroke-width="2" fill="none"/>
+          <text x="36" y="17" font-weight="600" fill="#FDFCFA">Dual-Mode Camera (Photo / 15s Video)</text>
+          <text x="36" y="38" font-size="12" fill="#8E8E93">White circle shutter for macro photos; red square for weaving rhythm clips with side gallery drawer.</text>
+        </g>
+
+        <!-- Bullet 4 -->
+        <g transform="translate(0, 210)">
+          <circle cx="12" cy="12" r="12" fill="#34C759" fill-opacity="0.15"/>
+          <polyline points="7 12 11 16 17 8" stroke="#34C759" stroke-width="2" fill="none"/>
+          <text x="36" y="17" font-weight="600" fill="#FDFCFA">Unified Google Files &amp; Keep Notes Studio</text>
+          <text x="36" y="38" font-size="12" fill="#8E8E93">Playback-only audio player in files (no save option); rich note modal with bolding &amp; tags.</text>
+        </g>
+
+        <!-- Bullet 5 -->
+        <g transform="translate(0, 280)">
+          <circle cx="12" cy="12" r="12" fill="#34C759" fill-opacity="0.15"/>
+          <polyline points="7 12 11 16 17 8" stroke="#34C759" stroke-width="2" fill="none"/>
+          <text x="36" y="17" font-weight="600" fill="#FDFCFA">100% Offline-First Edge Storage</text>
+          <text x="36" y="38" font-size="12" fill="#8E8E93">Zero cloud dependency; all assets saved into isolated local craft clusters (e.g. audio.ikat).</text>
+        </g>
+      </g>
+    </g>
+
+  </g>
+
+  <!-- Bottom Page Number -->
+  <line x1="100" y1="1000" x2="1820" y2="1000" stroke="#2C2C2E" stroke-width="1"/>
+  <text x="100" y="1035" class="mono" font-size="11" fill="#8E8E93" letter-spacing="2">02 — PROBLEM VS. SOLUTION</text>
+  <text x="1820" y="1035" class="mono" font-size="11" fill="#8E8E93" text-anchor="end">FIGMA FRAME: 1920 × 1080</text>
+</svg>

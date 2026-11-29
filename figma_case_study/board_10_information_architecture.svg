@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap');
+      .serif { font-family: 'Newsreader', serif; }
+      .sans { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .mono { font-family: 'Space Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#121212"/>
+
+  <!-- Top Header -->
+  <g transform="translate(100, 70)">
+    <rect x="0" y="0" width="180" height="32" rx="16" fill="#F04E23" fill-opacity="0.15" stroke="#F04E23" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="90" y="21" class="mono" font-size="11" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="2">SYSTEM TAXONOMY</text>
+    <text x="210" y="21" class="sans" font-size="13" font-weight="600" fill="#8E8E93">4-Quadrant Hub-and-Spoke File Deposition Architecture</text>
+    <text x="1720" y="21" class="mono" font-size="12" fill="#D8C8B0" text-anchor="end">NIFT FC 2026</text>
+    <line x1="0" y1="50" x2="1720" y2="50" stroke="#2C2C2E" stroke-width="1"/>
+  </g>
+
+  <!-- Big Title -->
+  <g transform="translate(100, 150)">
+    <text x="0" y="30" class="mono" font-size="12" font-weight="700" fill="#F04E23" letter-spacing="3">INFORMATION ARCHITECTURE</text>
+    <text x="0" y="80" class="serif" font-size="52" font-style="italic" fill="#F7EEDB">Hierarchical Tree &amp; Hub-and-Spoke Model</text>
+    <text x="0" y="115" class="sans" font-size="16" fill="#8E8E93">Zero deep-nesting: single-tap transition between interview prompter, visual capture, and empirical triage.</text>
+  </g>
+
+  <!-- IA Diagram Tree Canvas (Like reference tree) -->
+  <g transform="translate(100, 290)">
+    <rect x="0" y="0" width="1720" height="690" rx="28" fill="#18181A" stroke="#2C2C2E" stroke-width="1.5"/>
+
+    <!-- LEVEL 1: SCREEN 1 DATABASE SELECTOR (Root Node) -->
+    <g transform="translate(860, 40)">
+      <rect x="-180" y="0" width="360" height="60" rx="18" fill="#1C1C1E" stroke="#F04E23" stroke-width="2"/>
+      <text x="0" y="26" class="mono" font-size="10" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="1">ROOT SCREEN 01</text>
+      <text x="0" y="46" class="sans" font-size="16" font-weight="700" fill="#FDFCFA" text-anchor="middle">Cluster Database Selector</text>
+
+      <!-- Side Node: + Add New Repo Modal -->
+      <line x1="180" y1="30" x2="260" y2="30" stroke="#2C2C2E" stroke-width="1.5"/>
+      <rect x="260" y="6" width="220" height="48" rx="14" fill="#121212" stroke="#2C2C2E"/>
+      <text x="370" y="27" class="mono" font-size="9" fill="#8E8E93" text-anchor="middle">MODAL ACTION</text>
+      <text x="370" y="42" class="sans" font-size="12" font-weight="600" fill="#F7EEDB" text-anchor="middle">+ Add New Repo / DB</text>
+    </g>
+
+    <!-- Connector Line from Root to Hub -->
+    <line x1="860" y1="100" x2="860" y2="150" stroke="#F04E23" stroke-width="2"/>
+
+    <!-- LEVEL 2: SCREEN 2 COMMAND HUB (Central Nexus) -->
+    <g transform="translate(860, 150)">
+      <rect x="-240" y="0" width="480" height="70" rx="20" fill="#262629" stroke="#F7EEDB" stroke-width="2"/>
+      <text x="0" y="28" class="mono" font-size="10" font-weight="700" fill="#F04E23" text-anchor="middle" letter-spacing="1">CENTRAL NEXUS: SCREEN 02</text>
+      <text x="0" y="52" class="serif" font-size="22" font-style="italic" fill="#F7EEDB" text-anchor="middle">Command Hub (Enlarged Status Bar)</text>
+    </g>
+
+    <!-- Horizontal Bus Line Connecting 4 Quadrants -->
+    <line x1="860" y1="220" x2="860" y2="260" stroke="#F7EEDB" stroke-width="2"/>
+    <line x1="215" y1="260" x2="1505" y2="260" stroke="#F7EEDB" stroke-width="2"/>
+
+    <!-- 4 Vertical Drop Lines to Quadrants -->
+    <line x1="215" y1="260" x2="215" y2="300" stroke="#F7EEDB" stroke-width="2"/>
+    <line x1="645" y1="260" x2="645" y2="300" stroke="#F7EEDB" stroke-width="2"/>
+    <line x1="1075" y1="260" x2="1075" y2="300" stroke="#F7EEDB" stroke-width="2"/>
+    <line x1="1505" y1="260" x2="1505" y2="300" stroke="#F7EEDB" stroke-width="2"/>
+
+    <!-- ==================== QUADRANT 1 ==================== -->
+    <g transform="translate(45, 300)">
+      <!-- Quadrant Header -->
+      <rect x="0" y="0" width="340" height="65" rx="16" fill="#1C1C1E" stroke="#F04E23" stroke-width="1.5"/>
+      <text x="170" y="26" class="mono" font-size="9" font-weight="700" fill="#F04E23" text-anchor="middle">QUADRANT 1 (TOP-LEFT)</text>
+      <text x="170" y="48" class="sans" font-size="15" font-weight="700" fill="#FDFCFA" text-anchor="middle">Visual Bank (gallery.ikat)</text>
+
+      <!-- Child Nodes -->
+      <g transform="translate(0, 85)" class="sans" font-size="12">
+        <line x1="170" y1="-20" x2="170" y2="0" stroke="#2C2C2E" stroke-width="1.5"/>
+
+        <rect x="20" y="0" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="26" font-weight="600" fill="#F7EEDB" text-anchor="middle">3x3 Rule of Thirds Grid</text>
+
+        <rect x="20" y="52" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="78" font-weight="600" fill="#F7EEDB" text-anchor="middle">White Shutter: Photo Snap</text>
+
+        <rect x="20" y="104" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="130" font-weight="600" fill="#F04E23" text-anchor="middle">Red Shutter: 15s Video REC</text>
+
+        <rect x="20" y="156" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="182" font-weight="600" fill="#F7EEDB" text-anchor="middle">Slide-Out Side Gallery Drawer</text>
+
+        <rect x="20" y="208" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="234" font-weight="600" fill="#8E8E93" text-anchor="middle">Return-to-Audio Sync Banner</text>
+      </g>
+    </g>
+
+    <!-- ==================== QUADRANT 2 ==================== -->
+    <g transform="translate(475, 300)">
+      <rect x="0" y="0" width="340" height="65" rx="16" fill="#1C1C1E" stroke="#D8C8B0" stroke-width="1.5"/>
+      <text x="170" y="26" class="mono" font-size="9" font-weight="700" fill="#D8C8B0" text-anchor="middle">QUADRANT 2 (TOP-RIGHT)</text>
+      <text x="170" y="48" class="sans" font-size="15" font-weight="700" fill="#FDFCFA" text-anchor="middle">Audio &amp; Prompter (audio.ikat)</text>
+
+      <g transform="translate(0, 85)" class="sans" font-size="12">
+        <line x1="170" y1="-20" x2="170" y2="0" stroke="#2C2C2E" stroke-width="1.5"/>
+
+        <rect x="20" y="0" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="26" font-weight="600" fill="#F7EEDB" text-anchor="middle">Pixel-Style Waveform HUD</text>
+
+        <rect x="20" y="52" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="78" font-weight="600" fill="#F7EEDB" text-anchor="middle">Live Timestamped Transcript</text>
+
+        <rect x="20" y="104" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="130" font-weight="600" fill="#F7EEDB" text-anchor="middle">Prompter Cards with &lt; &gt; Arrows</text>
+
+        <rect x="20" y="156" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="182" font-weight="600" fill="#F7EEDB" text-anchor="middle">Freeze-Frame Pause State</text>
+
+        <rect x="20" y="208" width="300" height="42" rx="10" fill="#121212" stroke="#F04E23"/>
+        <text x="170" y="234" font-weight="600" fill="#F04E23" text-anchor="middle">Audio Save &amp; Rename Preview Modal</text>
+      </g>
+    </g>
+
+    <!-- ==================== QUADRANT 3 ==================== -->
+    <g transform="translate(905, 300)">
+      <rect x="0" y="0" width="340" height="65" rx="16" fill="#1C1C1E" stroke="#34C759" stroke-width="1.5"/>
+      <text x="170" y="26" class="mono" font-size="9" font-weight="700" fill="#34C759" text-anchor="middle">QUADRANT 3 (BOTTOM-LEFT)</text>
+      <text x="170" y="48" class="sans" font-size="15" font-weight="700" fill="#FDFCFA" text-anchor="middle">File Directory (files.ikat)</text>
+
+      <g transform="translate(0, 85)" class="sans" font-size="12">
+        <line x1="170" y1="-20" x2="170" y2="0" stroke="#2C2C2E" stroke-width="1.5"/>
+
+        <rect x="20" y="0" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="26" font-weight="600" fill="#F7EEDB" text-anchor="middle">Folder 1: VISUAL GALL</text>
+
+        <rect x="20" y="52" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="78" font-weight="600" fill="#F7EEDB" text-anchor="middle">Folder 2: NOTES ARCHIVE</text>
+
+        <rect x="20" y="104" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="130" font-weight="600" fill="#34C759" text-anchor="middle">Folder 3: AUDIO FILES</text>
+
+        <rect x="20" y="156" width="300" height="42" rx="10" fill="#1C1C1E" stroke="#34C759" stroke-dasharray="3 3"/>
+        <text x="170" y="182" font-weight="700" fill="#34C759" text-anchor="middle">Playback-Only Modal (No Save)</text>
+
+        <rect x="20" y="208" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="234" font-weight="600" fill="#F7EEDB" text-anchor="middle">Folder 4: PDFS &amp; REFS</text>
+      </g>
+    </g>
+
+    <!-- ==================== QUADRANT 4 ==================== -->
+    <g transform="translate(1335, 300)">
+      <rect x="0" y="0" width="340" height="65" rx="16" fill="#1C1C1E" stroke="#64D2FF" stroke-width="1.5"/>
+      <text x="170" y="26" class="mono" font-size="9" font-weight="700" fill="#64D2FF" text-anchor="middle">QUADRANT 4 (BOTTOM-RIGHT)</text>
+      <text x="170" y="48" class="sans" font-size="15" font-weight="700" fill="#FDFCFA" text-anchor="middle">Notes &amp; Data (notes.ikat)</text>
+
+      <g transform="translate(0, 85)" class="sans" font-size="12">
+        <line x1="170" y1="-20" x2="170" y2="0" stroke="#2C2C2E" stroke-width="1.5"/>
+
+        <rect x="20" y="0" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="26" font-weight="600" fill="#F7EEDB" text-anchor="middle">Google Keep 2-Column Grid</text>
+
+        <rect x="20" y="52" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="78" font-weight="600" fill="#F7EEDB" text-anchor="middle">Yarn_Count.xl (Spreadsheet)</text>
+
+        <rect x="20" y="104" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="130" font-weight="600" fill="#F7EEDB" text-anchor="middle">Ramulu_Interview.word (Doc)</text>
+
+        <rect x="20" y="156" width="300" height="42" rx="10" fill="#121212" stroke="#F04E23"/>
+        <text x="170" y="182" font-weight="600" fill="#F04E23" text-anchor="middle">(+) Floating Note Creator Modal</text>
+
+        <rect x="20" y="208" width="300" height="42" rx="10" fill="#121212" stroke="#2C2C2E"/>
+        <text x="170" y="234" font-weight="600" fill="#8E8E93" text-anchor="middle">Rich Text Bolding [ B ] &amp; Tagging</text>
+      </g>
+    </g>
+
+  </g>
+
+  <!-- Bottom Page Number -->
+  <line x1="100" y1="1000" x2="1820" y2="1000" stroke="#2C2C2E" stroke-width="1"/>
+  <text x="100" y="1035" class="mono" font-size="11" fill="#8E8E93" letter-spacing="2">10 — INFORMATION ARCHITECTURE</text>
+  <text x="1820" y="1035" class="mono" font-size="11" fill="#8E8E93" text-anchor="end">FIGMA FRAME: 1920 × 1080</text>
+</svg>
