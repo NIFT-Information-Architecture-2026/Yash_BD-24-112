@@ -361,45 +361,46 @@
 <rect x="100" y="2758" width="680" height="12" fill="#2E2010"/>
 <rect x="100" y="2762" width="680" height="2" fill="#D4A017"/>
 <!-- Card number -->
-<text x="120" y="2748" font-family="'Space Mono', monospace" font-size="11" fill="#A07840" font-weight="bold">RESEARCHER  No.001</text>
+<text x="120" y="2748" font-family="'Space Mono', monospace" font-size="11" fill="#A07840" font-weight="bold">RESEARCH MENTOR  No.001</text>
 <!-- HP indicator -->
-<text x="680" y="2748" font-family="'Space Mono', monospace" font-size="12" fill="#D4A017" text-anchor="end" font-weight="bold">HP 90</text>
+<text x="680" y="2748" font-family="'Space Mono', monospace" font-size="12" fill="#D4A017" text-anchor="end" font-weight="bold">HP 100</text>
 <!-- Star rarity -->
 <text x="740" y="2748" font-family="'Space Mono', monospace" font-size="14" fill="#D4A017">★</text>
 
 <!-- Avatar area -->
 <rect x="120" y="2778" width="230" height="230" rx="8" fill="#16100A" stroke="#5C3D14" stroke-width="1"/>
-<!-- Stylized avatar placeholder (rings to suggest a person silhouette) -->
-<circle cx="235" cy="2848" r="38" fill="#2E2010" stroke="#D4A017" stroke-width="1"/>
-<text x="235" y="2857" font-family="Georgia, serif" font-size="28" fill="#D4A017" text-anchor="middle">👤</text>
-<rect x="140" y="2898" width="192" height="96" rx="4" fill="#2E2010" stroke="#5C3D14" stroke-width="0.5"/>
-<text x="236" y="2920" font-family="'Space Mono', monospace" font-size="8" fill="#6B5030" text-anchor="middle">FIELD RESEARCHER</text>
-<text x="236" y="2938" font-family="'Space Mono', monospace" font-size="8" fill="#6B5030" text-anchor="middle">Fashion Communication</text>
-<text x="236" y="2956" font-family="'Space Mono', monospace" font-size="8" fill="#6B5030" text-anchor="middle">NIFT Hyderabad</text>
-<text x="236" y="2974" font-family="'Space Mono', monospace" font-size="7" fill="#A07840" text-anchor="middle">Craft Cluster Fieldwork</text>
+<!-- Stylized avatar placeholder -->
+<circle cx="235" cy="2842" r="38" fill="#2E2010" stroke="#D4A017" stroke-width="1.2"/>
+<text x="235" y="2852" font-family="Georgia, serif" font-size="28" fill="#D4A017" text-anchor="middle">🔬</text>
+<rect x="140" y="2894" width="192" height="102" rx="4" fill="#2E2010" stroke="#5C3D14" stroke-width="0.5"/>
+<text x="236" y="2914" font-family="'Space Mono', monospace" font-size="8" fill="#D4A017" text-anchor="middle" font-weight="bold">PROFESSOR OAK</text>
+<text x="236" y="2932" font-family="'Space Mono', monospace" font-size="8" fill="#F5E6C8" text-anchor="middle">Field Research Mentor</text>
+<text x="236" y="2950" font-family="'Space Mono', monospace" font-size="8" fill="#6B5030" text-anchor="middle">Cultural Taxonomy Lab</text>
+<text x="236" y="2968" font-family="'Space Mono', monospace" font-size="8" fill="#6B5030" text-anchor="middle">NIFT FC 2026</text>
+<text x="236" y="2986" font-family="'Space Mono', monospace" font-size="7" fill="#A07840" text-anchor="middle">Pochampally Cluster Immersion</text>
 
 <!-- Type badges -->
-<rect x="366" y="2778" width="120" height="28" rx="14" fill="#C23B22"/>
-<text x="426" y="2796" font-family="'Space Mono', monospace" font-size="10" fill="#F5E6C8" text-anchor="middle" font-weight="bold">RESEARCHER</text>
-<rect x="498" y="2778" width="100" height="28" rx="14" fill="#3B82F6" opacity="0.9"/>
-<text x="548" y="2796" font-family="'Space Mono', monospace" font-size="10" fill="#F5E6C8" text-anchor="middle" font-weight="bold">CREATIVE</text>
+<rect x="366" y="2778" width="126" height="28" rx="14" fill="#C23B22"/>
+<text x="429" y="2796" font-family="'Space Mono', monospace" font-size="10" fill="#F5E6C8" text-anchor="middle" font-weight="bold">HEAD RESEARCH</text>
+<rect x="502" y="2778" width="108" height="28" rx="14" fill="#D4A017"/>
+<text x="556" y="2796" font-family="'Space Mono', monospace" font-size="10" fill="#16100A" text-anchor="middle" font-weight="bold">TAXONOMIST</text>
 <!-- Name -->
-<text x="366" y="2838" font-family="Georgia, serif" font-size="26" fill="#F5E6C8" font-weight="bold" font-style="italic">"The Ethnographer"</text>
+<text x="366" y="2838" font-family="Georgia, serif" font-size="26" fill="#F5E6C8" font-weight="bold" font-style="italic">Professor Oak / Lead Mentor</text>
 <!-- Measurements row -->
-<text x="366" y="2874" font-family="'Space Mono', monospace" font-size="10" fill="#A07840">HT: Final Yr UG  ·  WT: Field Pack 4.2 kg  ·  LOC: Pochampally</text>
+<text x="366" y="2874" font-family="'Space Mono', monospace" font-size="10" fill="#A07840">ROLE: Field Immersion Lead  ·  ARCHIVE: 4 Repos  ·  LOC: Pochampally</text>
 
 <!-- HP-bar trait stats -->
 <line x1="366" y1="2894" x2="760" y2="2894" stroke="#3D2A10" stroke-width="1"/>
 <!-- Trait 1: Documentation Speed -->
 <text x="366" y="2918" font-family="'Space Mono', monospace" font-size="10" fill="#A07840">Documentation Speed</text>
 <rect x="560" y="2906" width="186" height="12" rx="6" fill="#16100A" stroke="#3D2A10" stroke-width="0.5"/>
-<rect x="560" y="2906" width="140" height="12" rx="6" fill="#D4A017"/>
-<text x="754" y="2917" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030">75</text>
+<rect x="560" y="2906" width="158" height="12" rx="6" fill="#D4A017"/>
+<text x="754" y="2917" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030">85</text>
 <!-- Trait 2: Field Adaptability -->
 <text x="366" y="2944" font-family="'Space Mono', monospace" font-size="10" fill="#A07840">Field Adaptability</text>
 <rect x="560" y="2932" width="186" height="12" rx="6" fill="#16100A" stroke="#3D2A10" stroke-width="0.5"/>
-<rect x="560" y="2932" width="168" height="12" rx="6" fill="#D4A017"/>
-<text x="754" y="2943" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030">90</text>
+<rect x="560" y="2932" width="176" height="12" rx="6" fill="#D4A017"/>
+<text x="754" y="2943" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030">95</text>
 <!-- Trait 3: Eye Contact Priority -->
 <text x="366" y="2970" font-family="'Space Mono', monospace" font-size="10" fill="#A07840">Eye Contact Priority</text>
 <rect x="560" y="2958" width="186" height="12" rx="6" fill="#16100A" stroke="#3D2A10" stroke-width="0.5"/>
@@ -408,22 +409,22 @@
 <!-- Trait 4: Craft Knowledge -->
 <text x="366" y="2996" font-family="'Space Mono', monospace" font-size="10" fill="#A07840">Craft Knowledge</text>
 <rect x="560" y="2984" width="186" height="12" rx="6" fill="#16100A" stroke="#3D2A10" stroke-width="0.5"/>
-<rect x="560" y="2984" width="130" height="12" rx="6" fill="#D4A017"/>
-<text x="754" y="2995" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030">70</text>
+<rect x="560" y="2984" width="172" height="12" rx="6" fill="#D4A017"/>
+<text x="754" y="2995" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030">92</text>
 <!-- Trait 5: Synthesis Speed -->
 <text x="366" y="3022" font-family="'Space Mono', monospace" font-size="10" fill="#A07840">Synthesis Speed</text>
 <rect x="560" y="3010" width="186" height="12" rx="6" fill="#16100A" stroke="#3D2A10" stroke-width="0.5"/>
-<rect x="560" y="3010" width="112" height="12" rx="6" fill="#D4A017"/>
-<text x="754" y="3021" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030">60</text>
+<rect x="560" y="3010" width="160" height="12" rx="6" fill="#D4A017"/>
+<text x="754" y="3021" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030">86</text>
 
 <!-- Pokédex flavor text box -->
 <rect x="120" y="3050" width="640" height="140" rx="6" fill="#16100A" stroke="#3D2A10" stroke-width="1"/>
 <rect x="124" y="3054" width="632" height="132" rx="4" fill="none" stroke="#3D2A10" stroke-width="0.4"/>
-<text x="136" y="3078" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" font-style="italic">"Seeks to bridge oral tradition and empirical data</text>
-<text x="136" y="3098" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" font-style="italic"> without disrupting the rhythm of the craft studio.</text>
-<text x="136" y="3118" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" font-style="italic"> Known to operate one-handed in noisy pit-loom sheds</text>
-<text x="136" y="3138" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" font-style="italic"> while maintaining artisan rapport through eye contact."</text>
-<text x="720" y="3178" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030" text-anchor="end">Lv.6 — Fieldwork Cluster, Telangana</text>
+<text x="136" y="3078" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" font-style="italic">"Pioneers empirical field protocols that bridge living oral tradition with structured taxonomy.</text>
+<text x="136" y="3098" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" font-style="italic">Reminds young researchers: 'Never break eye contact with the artisan while the loom is running!'</text>
+<text x="136" y="3118" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" font-style="italic">Emphasizes one-handed tactile logging to capture oral histories without cognitive fragmentation,</text>
+<text x="136" y="3138" font-family="Georgia, serif" font-size="13" fill="#F5E6C8" font-style="italic">treating craft clusters as sacred living repositories of indigenous knowledge."</text>
+<text x="720" y="3178" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030" text-anchor="end">Lv.100 — Field Immersion Lab, NIFT</text>
 
 <!-- Card bottom corner marks -->
 <text x="120" y="3414" font-family="'Space Mono', monospace" font-size="9" fill="#6B5030">FieldScribe / Ethnix Edition</text>
